@@ -68,7 +68,7 @@ D = stair from kitchen; P = entry; A = exposed anchor (E5); Z = optional Famine 
                  [C4 OSSUARY]
                   dry ledge
                     |
-                15 ft throat
+                15 ft curved throat
                     |
               [C5 HEART CHAMBER]
                     |
@@ -121,6 +121,6 @@ D = stair from kitchen; P = entry; A = exposed anchor (E5); Z = optional Famine 
 
 C = Choirheart's four occupied squares; N = Name (B6); B = Breath (K6); S = Silence (E2). Each plate also has its hand-windlass, bedrock anchor and raised-position catch in the same square. The catch is behind a hinged iron guard (adjacent action to open or attack AC 17 HP 25; closed guard gives total cover); the ratchet handle remains accessible. The bell hangs mouth-down over the central C squares; its circular stone cradle surrounds the fissure below. The chains lead out to the three plates. They are overhead and do not impede floor movement. Z = Famine Dead emergence points (B3, K3, B10; use nearest free niche for one optional reinforcement). Party begins at E12, F12, G12 and immediately adjacent open squares as needed. The edges of the chamber and plates are raised above the water. Every floor square is normal terrain unless marked as a temporary Root Eruption barrier or the adventure explicitly describes a collapse; toll 4 affects the village, not terrain here.
 
-The growth's attacks extend 20 ft from occupied space, leaving peripheral approaches available. Place spore warning circles and tactical pressure markers where they can be avoided by changing position. For Root Eruption choose an empty square within 20 ft, leaving at least two usable spaces adjacent to the active station and an open retreat. Remove the root by the start of the next round or if destroyed. Never block all routes. The north, east and west exits are walls. The party can use the same map for all approaches.
+Ordinary attacks extend 20 ft from occupied space, leaving peripheral approaches available until the telegraphed extended tendril becomes available at two-thirds HP. Place spore warning circles and tactical pressure markers where they can be avoided by changing position. For Root Eruption choose an empty square within 20 ft, leaving at least two usable spaces adjacent to the active station and an open retreat. Remove the root by the start of the next round or if destroyed. Never block all routes. The north, east and west exits are walls. The curved throat to C4 blocks line of sight from the Ossuary proper; reveal this before ranged tactics. At two-thirds HP, one telegraphed extended tendril can reach 40 ft in line of sight, replacing a normal attack. Mark HP-threshold spore patches using the same cap as phase patches, and the one shared undead wave only once. The party can use the same map for all approaches.
 
-**Player mapping:** Draw the cave outline and entrances first. Reveal chamber features when lit, including visibly active spore patches, plates and chain releases, not the secret route until found. Hand out the warding verse when the archive or Ossuary is investigated.
+**Player mapping:** Draw the cave outline and entrances first. Reveal chamber features when lit, including visibly active spore patches, plates and chain releases, not the secret route until found. Hand out the warding verse when the archive or Ossuary is investigated; offer the mechanical diagram in useful sections or in full if the party requests it or struggles. A discarded smaller burial bell is in the Ossuary; it is not the original seal in C5.

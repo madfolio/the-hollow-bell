@@ -15,7 +15,7 @@ These are story seeds, not fully statted adventures. Use the first one-shot's pa
 ### If the players sealed the bell
 - Sister Elin requests a formal watch at the quarry; a visiting antiquarian disputes the original ward.
 - One marked chain grows warm on the night of a full moon. A fragment from the old famine archive names two other villages that received similar gifts.
-- Voss, if redeemed, volunteers to guard the gate and becomes a key recurring witness.
+- If Voss confessed and the villagers/party permit it as restitution, he can volunteer to guard the gate and become a recurring witness; honour their decision and do not guarantee forgiveness.
 
 ### If the players destroyed the heart
 - The abbot of the regional order learns that the group ended the local node and sends an emissary who claims that the Mercy is owed for the ancient gift of food. The group can challenge that claim using the surviving priest's record.
@@ -43,7 +43,11 @@ These are story seeds, not fully statted adventures. Use the first one-shot's pa
 - Ending (destroyed / sealed / evacuation / retreat / other):
 - Pulse count:
 - Greythorn residents saved:
-- Voss fate:
+- Voss fate / confession / accountability:
+- Martin Crowe recovered or evacuated:
+- Elin's maintenance decision disclosed:
+- Early-anchor relief used:
+- Character connections resolved:
 - Tom fate:
 - Mara fate / anchor disconnected:
 - Supper-Bonds cleared / sleepers:

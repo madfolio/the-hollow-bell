@@ -4,7 +4,7 @@ Give each piece only when it is discovered. These slips are meant to be cut apar
 
 ## Handout: the riddle of the bell
 
-*Give to the party at the inn, after they decide whether to eat; or reveal it inscribed on the stone beside the hearth or on an iron token if they bypass the hostess. The [fireplace illustration](adventure.md#the-riddle-of-the-bell) shows the old blessing (Keep thy **NAME**. Guard thy **BREATH**. Honour the **SILENCE**.), highlighting the three oath words in order; keep the practical solution below for the DM.*
+*Give to the party at the inn, after they decide whether to eat; or reveal it inscribed on the stone beside the hearth or on an iron token if they bypass the hostess. The [fireplace illustration](adventure.md#the-riddle-of-the-bell) shows the old blessing (Keep thy **NAME**. Guard thy **BREATH**. Honour the **SILENCE**.), highlighting the three oath words in order; let players interpret the physical meaning and keep the practical solution below for the DM.*
 
 > What was given you first, yet no other may claim?  
 > Give it freely while another bears the weight.
@@ -66,29 +66,43 @@ Give each piece only when it is discovered. These slips are meant to be cut apar
 >
 > Three nights ago. It asked for bodies to complete her return. I could have refused. I did not.
 >
-> I will not let her go a second time.
+> The voice told me to lay six places for the returning dead, with relics from the old graves. Hester shall have the place beside mine. I will not let her go a second time.
 
 ## Handout: Hester's letter
 
 > My dear Voss,
 >
-> I could never call you Abel with a straight face after our wedding. I shall be home before the lamps are lit. Save me a little bread.
+> I could never call you Abel with a straight face after our wedding. Remember the little boat I carved beneath our kitchen table that night? If you have forgotten, feel for it. I shall be home before the lamps are lit. Save me a little bread.
 >
 > Yours, H.
+
+## Handout: the chapel's accounts
+
+*Give if the party searches the accounts or Elin chooses to confess.*
+
+> Last harvest: chain-maintenance purse transferred to the winter bread fund, by my hand. The keeper reports the bell secure. — E. Marsh
+>
+> Inspection: no movement, catches secure. — A. Voss
+>
+> Inspection: no movement, catches secure. — A. Voss
+
+*DM: the reports are identical; Voss's private ledger confirms that he signed without inspecting the seal. Elin's spending did not raise the bell.*
 
 ## Handout: the miller's ledger
 
 > Odo, Bren, Jessa, Dain: taken below. Thomas did not return.
 >
+> The inspection reports remain signed and unaltered; no one will go up while the gate is in my charge.
+>
 > Tom saw me taking the others. The voice wants him held at the mill. Mara went to it willingly, believing she could buy his freedom. He is to stay until she has fed the next guests.
 >
-> The root beneath her hearth keeps her obedient. She can withdraw the vital filaments only if she believes Tom is safe. If the heart stops first, she will fall unconscious and the slack filaments can be cut; someone must care for her. Tell her nothing of her brother. She must believe he is still in our hands.
+> The root beneath her hearth keeps her obedient. She can withdraw the vital filaments only if she believes Tom is safe. If the heart stops first, she will fall unconscious and the slack filaments can be cut; someone must care for her. Tell her nothing of her brother. She must believe he is still in our hands. Its strength draws through her anchor; cutting it will starve the heart of part of its power.
 >
 > One man can wind it up; two hands must renew each oath as the weight lowers. First windlass: the Name plate takes the first load. Next shut the breathing vent before the second windlass moves. The last brake is linked to the bell's rim.
 
 ## Handout: the binding diagram
 
-*Recovered in the Ossuary or reconstructed by Bren. Give the players this mechanical clue without a check.*
+*Recovered in the Ossuary or reconstructed by Bren. First describe the visible plate symbols and let players interpret the riddle. If asked, or if they struggle, provide the relevant line or full diagram without a check. Do not withhold the warning about a violent release.*
 
 ```text
                    SILENCE (3)

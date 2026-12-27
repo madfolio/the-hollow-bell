@@ -10,7 +10,7 @@ Give every NPC a recognizable mannerism, a want and a secret. Most are human adu
 
 - Wants: rescue the missing and keep the village alive.
 - Knows: the original funeral bell was lowered over a fissure in the burial cavern and the three oath chains held it in place; her predecessor's archive describes the ward. She knows the oath words and Hester's private habit of calling Abel 'Voss', not how to operate the windlasses. She initially knows only the sanitized famine story. When the Gravewalkers rise, she recognizes the dead but insists their souls have not returned and directs villagers into the chapel.
-- Secret: she cut the binding chains' maintenance funding a year ago to buy food during a poor harvest. She fears she made the disaster possible, but Voss deliberately raised the bell.
+- Secret: she cut the binding chains' maintenance funding a year ago to buy food during a poor harvest. She trusted Voss's falsified inspections after generations of calm. She fears she made the disaster possible, but Voss deliberately raised the bell. She may confess after the graveyard, the accounts may expose it, or Voss may weaponise it to deflect blame.
 - First line: “We cannot afford to bury anyone else. And we cannot afford to leave them unburied.”
 - If pressed: confesses, gives the verse and supplies, offers to escort Tom to safety.
 - Stats: AC 11, HP 12, speed 30; STR 10, DEX 12, CON 12, INT 13, WIS 15, CHA 12. Medicine +4, Religion +3, Insight +4, passive Perception 12. Staff +2, 1d6 bludgeoning. Not an adventuring cleric; no combat spellcasting.
@@ -21,11 +21,11 @@ Give every NPC a recognizable mannerism, a want and a secret. Most are human adu
 
 **Look:** unwashed linen, bloody knuckles from breaking stones, a wedding ribbon tied to his wrist. **Voice:** desperate politeness; always refers to his late wife in the present tense.
 
-- Wants: to hear his wife Hester say his real pet name again.
+- Wants: to hear his wife Hester say his real pet name again and bring her back. He appears concerned for Tom, offers the party help and genuinely protects a civilian at the graveyard if present.
 - Knows: the cave was opened, the heart is beneath the bell, the three binding plates and windlasses exist. He raised the original funeral bell from its cradle four days ago, after hearing Hester a week ago. See [the timeline](lore.md#timeline).
 - Secret: knowingly delivered captives to the Mercy and holds Tom to enforce Mara's obedience; he hopes to regain Hester in bodily form. He is infected but still capable of choosing.
 - First line: “Come inside. Don't leave the door open. It lets the loneliness in.”
-- Break point: incontrovertible proof (Hester's letter alongside the voice calling him Abel) makes him break down, confess and offer help without a check; he is not automatically forgiven. Lesser evidence may require a check.
+- Break point: the nickname discrepancy, the letter and verifiable little boat carved beneath their table, the imitation's wrong answer and its slip into Thomas's voice jointly break him. Other decisive evidence also works; do not demand a particular checklist. He offers aid without a check, but his fate is up to the villagers and party. Lesser evidence may require a check. His inspections were falsified; the six teeth on his plates are famine-era relics in a symbolic ritual of promised resurrection.
 - Stats and actions: [Keeper](bestiary.md#abel-voss).
 
 ## Mara Reed — the Last Host
@@ -37,7 +37,7 @@ Give every NPC a recognizable mannerism, a want and a secret. Most are human adu
 - Before the opening: Mara surrendered herself two nights ago when the Mercy promised to free her brother Tom. It broke that promise and controls her through a cellar anchor; Tom remains captive at the mill. Her mind is conscious and intermittently breaks through.
 - Wants: Mara desperately wants Tom safe. The Mercy uses her to bind travellers and lure them below.
 - Knows: the hearth-law, riddle, quarry and her tether. She cannot explain freely while Tom is threatened.
-- Secret: the hearth-law requires a real escape from the Supper-Bond. If Tom is rescued and Mara sees proof, her emotional leverage breaks and she can withdraw her vital filaments. Early rescue allows her to warn the party about the catastrophic spores, fire/radiant suppression of regeneration, and guarded catches. If the heart stops while she is still tethered, she collapses unconscious, stable and recoverable after the anchor falls inert.
+- Secret: the hearth-law requires a real escape from the Supper-Bond. If Tom is rescued and Mara sees proof, her emotional leverage breaks and she can withdraw her vital filaments. Early rescue corroborates Voss's deliberate betrayal, lets her give warnings about catastrophic spores, fire/radiant and guarded catches, halves heart regeneration and skips one unspent accelerated toll (scheduled tolls unchanged). If the heart stops while she is still tethered, she collapses unconscious, stable and recoverable after the anchor falls inert.
 - First line: “No one leaves my house hungry. There is a place for everyone.”
 - Tells: never eats her own food; the silent patrons are inert fungal forms; her expression glitches, and she briefly whispers a warning in her own voice. 
 - If attacked: normal human injury; telegraph the difference between her and the colony. The Mercy lashes from her body or retreats. Do not kill her by default.
@@ -50,7 +50,7 @@ Give every NPC a recognizable mannerism, a want and a secret. Most are human adu
 **Look:** mud-stained apron, a pitch-dark lantern, one mitten missing. **Voice:** terse until someone shows kindness.
 
 - Wants: get Tom and herself safely away; she suspects something is controlling the innkeeper.
-- Knows: saw Voss fetch a lantern and cart, and heard Tom near the mill race; knows a hidden cellar door. She saw Mara disappear towards the quarry and return changed two nights ago. She has not eaten the stew; she remembers Hester calling her husband 'Voss'.
+- Knows: begins the adventure by asking travellers to find Tom even if they refused supper. Saw Voss fetch a lantern and covered cart, and heard Tom near the mill race; knows a hidden cellar door. She initially trusts the keeper, but is worried. She saw Mara disappear towards the quarry and return changed two nights ago. She has not eaten the stew; she remembers Hester calling her husband 'Voss'.
 - Secret: the other silent patrons do not seem to breathe. She has stayed outside with the horses and is afraid to go into the common room.
 - First line: “If she offers you supper, say you have already eaten.”
 - Stats: AC 11, HP 8, speed 30; STR 11, DEX 12, CON 12, INT 10, WIS 12, CHA 10. Animal Handling +3, Perception +3. Avoids combat; club +2 to hit, 1d4 bludgeoning.
@@ -61,11 +61,15 @@ Give every NPC a recognizable mannerism, a want and a secret. Most are human adu
 
 **Look:** split thumbnail, rope marks on his wrists. **Voice:** very quiet; panics when the wheel creaks.
 
-- Wants: to escape and save his sister. He gives the party a carved wooden wren and message as proof he is safe; Elin or Ena can confirm his release.
+- Wants: to escape and save his sister. He gives the party a carved wooden fox and message as proof he is safe; Elin or Ena can confirm his release.
 - Knows: four captives are in the Ossuary; their voices rose together; he witnessed the captive transfers before Voss held him at the mill.
-- Secret: Voss begged Tom to call him by his wife's pet name. Tom refused; the thing under the mill called him ‘Abel’ again, even though Voss wanted ‘my dear Voss’.
+- Secret: Voss begged Tom to call him by his wife's pet name. Tom refused; the thing under the mill called him ‘Abel’ again, even though Voss wanted ‘my dear Voss’. He witnessed transfers and his binding by Voss, but does not know the full bargain.
 - First line: “Don't answer when something says your name down there.”
 - Stats: AC 10, HP 7 (starts at 4), speed 30 once freed; STR 14, DEX 10, CON 11, INT 10, WIS 12, CHA 10. Athletics +4, carpenter's tools +4. Unarmed +4, 3 bludgeoning.
+
+## Martin Crowe — earlier guest of The Wheatsheaf
+
+A travelling peddler who ate Mara's stew earlier this afternoon; he is not one of the six missing locals. A golden thread under his nail marks the Supper-Bond, distinct from White Bloom. He collapses in the square, briefly wakes to warn the heroes to assert their own identities, and sleeps under Elin's care until the source stops. If necessary she evacuates him; he wakes after rest and treatment. AC 10, HP 5 (stable, unconscious at 0 HP during the magical stupor), noncombatant. No automatic death or assimilation before dawn.
 
 ## The four in the Ossuary
 
@@ -73,24 +77,24 @@ Give every NPC a recognizable mannerism, a want and a secret. Most are human adu
 
 *Show this image only after the party discovers the captives; it is atmosphere rather than a literal tactical map.*
 
-Use one commoner profile for each: AC 10, HP 5 (starts at 1), speed 30 after waking; all ability scores 10, proficiency +2 if their trade is relevant. Unconscious captives are stable; they are not combatants.
+Use one commoner profile for each: AC 10, HP 5 (Dain starts at 1; the other three are stable at 0 HP in magical stasis), speed 30 after waking; all ability scores 10, proficiency +2 if their trade is relevant. Unconscious captives are stable; they are not combatants.
 
 | NPC | Want | Useful knowledge | First words |
 |---|---|---|---|
-| Odo Fen, ferryman | Reach his boat and evacuate the valley | Knows an old high crossing to the next town | “The river is going the wrong way.” |
-| Bren Hale, smith | Return to the forge | Can explain the binding windlasses and read the diagram | “Iron doesn't sing like that.” |
+| Odo Fen, ferryman (Bram's cousin if played) | Reach his boat and evacuate the valley | Knows an old high crossing to the next town | “The river is going the wrong way.” |
+| Bren Hale, smith (Rowan's former comrade if played) | Return to the forge | Can explain the binding windlasses and read the diagram | “Iron doesn't sing like that.” |
 | Jessa Vale, herbalist | Treat the sick | Recognizes this is a supernatural affliction rather than an ordinary illness | “It grows towards a voice.” |
 | Dain Holt, shepherd | Get everyone out | Knows the Culvert and the quarry trail; conscious and can guide captives | “Get them off the wall before it hears us.” |
 
 ## Thomas Wren — missing sexton
 
-Dead before the adventure begins. His diary provides a safe route and his personal token is on a Husk in the nave. His family crest is a wren on a key. His death is a consequence of the opening, not a twist that can invalidate a rescue.
+Dead before the adventure begins. His diary provides a safe route and his personal token is on a Husk in the nave. His identifying key bears a wren-shaped crest; it is distinct from Tom's carved wooden fox. His death is a consequence of the opening, not a twist that can invalidate a rescue.
 
 ## Hester Voss — the dead wife
 
 <img src="images/portraits/hester.jpg" width="200" alt="Portrait of Hester Voss" />
 
-She died six months ago of an ordinary illness and was buried in the present-day chapel graveyard. The Mercy had quietly extended roots beneath the graveyard as its seal weakened; through them it absorbed fragments of Hester's memories and later learned more from Voss. Any apparent Hester in the cave is an incomplete imitation. She habitually used “Voss” as a joking pet name. The imitation calls him Abel. Her death was not caused by the Mercy, and her soul is not imprisoned in it.
+She died six months ago of an ordinary illness and was buried in the present-day chapel graveyard. The Mercy had quietly extended roots beneath the graveyard as its seal weakened; through them it absorbed fragments of Hester's memories and later learned more from Voss. Any apparent Hester in the cave is an incomplete imitation. She habitually used “Voss” as a joking pet name. The imitation calls him Abel, mistakes the boat she carved beneath their table for a white rose and slips into Thomas's voice. Her letter and the carving are independent evidence. Her death was not caused by the Mercy, and her soul is not imprisoned in it.
 
 ## The Mercy Below / Choirheart
 

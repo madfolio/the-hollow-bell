@@ -4,7 +4,7 @@
 
 *Thief · Human · Criminal · The unseen hand*
 
-You made a living finding what other people hid. Your last employer paid you in a coin cut from an ancient bell. You came to Greythorn seeking its maker.
+Tom Reed once repaired your troublesome lock. His note mentions a hidden cellar door beside the mill race. You owe him a favour and came to return it.
 
 - **Bond:** You never betray someone who trusts you.
 - **Flaw:** Curiosity is often more compelling than caution.

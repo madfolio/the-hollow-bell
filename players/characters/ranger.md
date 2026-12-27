@@ -4,7 +4,7 @@
 
 *Hunter · Human · Outlander · The pathfinder*
 
-Your kin once drove sheep along the ridge above Greythorn. The animals would never cross the old quarry. A cousin sent you a frightened letter, then nothing.
+Odo Fen, your cousin, ferries people through Greythorn. His last letter mentions a dry upper shelf beside a quarry stream, avoiding the dusty passage. Then he fell silent.
 
 - **Bond:** No village should be forgotten because it lies far from the king's roads.
 - **Flaw:** You distrust most institutions and prefer what you can see with your own eyes.

@@ -4,7 +4,7 @@
 
 *School of Evocation · Human · Sage · The forbidden scholar*
 
-You translated a fragment of a manuscript that referred to voices sealed beneath the hills. Your tutor told you to burn it. Instead you kept a copy.
+Thomas Wren sent you a forbidden manuscript fragment. It describes roots vibrating stone and iron to mimic dead voices. He asked you to visit Greythorn, then fell silent.
 
 - **Bond:** Knowledge should be used to protect, not exploit.
 - **Flaw:** You find it difficult to ignore a mystery that might cost you dearly.

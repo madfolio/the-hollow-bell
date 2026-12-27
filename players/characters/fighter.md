@@ -4,7 +4,7 @@
 
 *Battle Master · Human · Soldier · The scarred shield*
 
-Once a foot soldier in the border wars, you walked away from a lord who abandoned his wounded. You have seen ordinary cruelty; you want to know what is worse.
+Bren Hale, Greythorn's smith, once saved your life in the border wars. He told you old windlasses can hold a load raised by one person, but need cooperation to lower safely.
 
 - **Bond:** No comrade is left behind.
 - **Flaw:** You instinctively put yourself between danger and others.

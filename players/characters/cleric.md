@@ -4,7 +4,7 @@
 
 *Life Domain · Human · Acolyte · The last light*
 
-You tended the sick in a village whose chapel fell silent after an inexplicable winter. Greythorn's bell makes you uneasy. You believe no one should die alone.
+Elin trained alongside you. Her old letter recalls a hearth blessing: no enchanted supper may hold a guest without a way home. You came to help her through winter.
 
 - **Bond:** A promise to protect the defenceless.
 - **Flaw:** You take responsibility for suffering you cannot prevent.

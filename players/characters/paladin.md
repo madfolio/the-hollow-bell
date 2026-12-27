@@ -4,7 +4,7 @@
 
 *Oath of Devotion · Human · Noble · The oath in the dark*
 
-Your family's land lies just beyond the valley. You carry a rusted token from an ancestor who swore to protect these hills. You have no idea why the token bears a bell.
+Your ancestor helped guard Greythorn. Their rusted iron token bears a bell and three words: Name, Breath, Silence. Your family still owes the village protection.
 
 - **Bond:** All people deserve protection, not only nobles.
 - **Flaw:** You expect others to treat promises as absolutely as you do.
