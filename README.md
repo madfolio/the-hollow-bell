@@ -7,15 +7,16 @@ Black winter rain has cut off the upland village of Greythorn. For three nights 
 ## Start here
 
 **DM only — contains spoilers.**
+- [DM running guide](dm/running-guide.md) — one-page-style session tracker, clock and combat reference.
 - [Run the adventure](dm/adventure.md) — scene-by-scene story, clues, decisions, encounters and endings.
-- [The Long Hunger: canonical lore](dm/lore.md) — the 107-year-old famine, the bargain, the bell's construction, the binding oaths and Voss's timeline.
+- [The Long Hunger: canonical lore](dm/lore.md) — the 107-year-old famine, the gift and false debt, the bell's construction, the binding oaths and Voss's timeline.
 - [Creatures and hazards](dm/bestiary.md) — original monsters, supernatural spore rules and scaling.
 - [Cast of characters](dm/cast.md) — NPC motives, secrets and quick stats.
 - [Discovery handouts](dm/handouts.md) — printable clues to reveal during play.
 - [Cave map](dm/cave-map.md) — keyed map and tactical chamber layouts.
 - [Beyond the bell](dm/extensions.md) — branching follow-up adventures and campaign record.
 
-**Player-safe — share only these links with players.**
+**Player-safe — distribute the player files rather than the private repository links unless players already have access; do not share the DM files.**
 - [Player introduction](players/briefing.md)
 - [Choose a character](players/characters.md)
 - [Printable character sheets (PDF)](players/character-sheets.pdf) — six A4 pages, one per adventurer.
@@ -25,4 +26,4 @@ The setting uses candles, iron, hand tools, horse travel and old faiths, not ind
 
 All locations, characters, narrative, monsters and setting lore are original. Standard D&D 5e terminology is used for compatibility; the cave-specific rules are explicitly marked homebrew. No official character artwork or maps are reproduced.
 
-**Version:** 1.3 — the Last Host's sinister supper, the riddle of the bell, the Supper-Bond and revised opening. Encounter difficulty is an estimate; use the scaling advice and adjust to your group's experience.
+**Version:** 1.4 — the false famine debt, Mara's hostage rescue, four timed tolls, sequential cooperative bindings and consequential endings. Encounter difficulty is an estimate; use the scaling advice and adjust to your group's experience.

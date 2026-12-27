@@ -22,7 +22,7 @@ Current HP: _____  Temp HP: _____  Hit dice spent: ☐ ☐ ☐  Inspiration: ☐
 
 Death saves: success ☐ ☐ ☐ · failure ☐ ☐ ☐
 
-White Bloom infection (scenario): 0 / 1 / 2 / 3
+White Bloom infection (scenario): 0 / 1 / 2 / 3 · Supper-Bond: ☐
 
 ## Proficient skills
 - Athletics +5
@@ -38,6 +38,8 @@ Unlisted skills use the corresponding ability modifier.
 |Longsword (one-handed) | +5 | 1d8+3 slashing|
 |Light crossbow (80/320 ft; 20 bolts) | +4 | 1d8+2 piercing|
 |Javelin (30/120 ft; 3) | +5 | 1d6+3 piercing|
+
+Crossbow requires two hands: use an action to doff your shield first (AC −2 until re-equipped).
 
 ## Class features
 - Defense fighting style: +1 AC while armored (included).

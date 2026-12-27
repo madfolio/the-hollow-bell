@@ -22,7 +22,7 @@ Current HP: _____  Temp HP: _____  Hit dice spent: ☐ ☐ ☐  Inspiration: ☐
 
 Death saves: success ☐ ☐ ☐ · failure ☐ ☐ ☐
 
-White Bloom infection (scenario): 0 / 1 / 2 / 3
+White Bloom infection (scenario): 0 / 1 / 2 / 3 · Supper-Bond: ☐
 
 ## Proficient skills
 - Athletics +3

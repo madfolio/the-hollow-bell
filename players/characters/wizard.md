@@ -22,7 +22,7 @@ Current HP: _____  Temp HP: _____  Hit dice spent: ☐ ☐ ☐  Inspiration: ☐
 
 Death saves: success ☐ ☐ ☐ · failure ☐ ☐ ☐
 
-White Bloom infection (scenario): 0 / 1 / 2 / 3
+White Bloom infection (scenario): 0 / 1 / 2 / 3 · Supper-Bond: ☐
 
 ## Proficient skills
 - Arcana +5
@@ -47,7 +47,7 @@ Unlisted skills use the corresponding ability modifier.
 
 ## Spellcasting
 
-**Spell save DC 13 · spell attack +5.** Spellbook (10): prepared spells plus Detect Magic, Find Familiar, Identify, and Feather Fall. The first three are rituals; no familiar begins summoned. Mage Armor gives AC 15 for 8 hours; not pre-cast.
+**Spell save DC 13 · spell attack +5.** Spellbook (11): six prepared spells (Mage Armor, Magic Missile, Shield, Misty Step, Scorching Ray, Shatter) plus Detect Magic, Find Familiar, Identify, Feather Fall and Burning Hands. The first three are rituals; no familiar begins summoned. Mage Armor gives AC 15 for 8 hours; not pre-cast.
 
 - Level 1 slots: ☐ ☐ ☐ ☐ 
 - Level 2 slots: ☐ ☐ 
@@ -66,7 +66,9 @@ A = action · BA = bonus action · R = reaction · concentration: only one at a 
 - **Detect Magic** — A; self; concentration 10 min (ritual). Sense magic within 30 ft, action to see aura/school, some barriers block.
 - **Find Familiar** — 1 hour (ritual adds 10 min); 10 gp consumed materials required, not in starting gear. Summon spirit in animal form; can scout and deliver touch spells, not attack.
 - **Identify** — 1 min (ritual adds 10 min); touch; requires pearl worth 100 gp, not carried. Learn magic item properties/spells affecting creature.
-- **Feather Fall** — R; 60 ft when falling. Up to five falling creatures descend 60 ft/round for 1 min, landing safely.
+- **Feather Fall (unprepared)** — R; 60 ft when falling. Up to five falling creatures descend 60 ft/round for 1 min, landing safely.
+
+**Burning Hands (unprepared)** — additionally recorded in the spellbook; you previously copied Shatter into it. Only the six prepared spells and eligible rituals are available tonight.
 
 ## Equipment
 Quarterstaff, dagger, spellbook, arcane focus, component pouch, ink, parchment, lantern, oil, 10 gp, healing draught, torch. Languages: Common, Draconic, Elvish, Dwarvish.

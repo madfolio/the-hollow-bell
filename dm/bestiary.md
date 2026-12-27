@@ -4,45 +4,54 @@ All creatures and the spore mechanic are original homebrew compatible with 2014 
 
 ## The Supper-Bond (homebrew)
 
-The Last Host's magical hospitality pact is a separate curse from White Bloom: a willing mouthful of her fictional golden mushroom stew marks the guest. No real substance or preparation is involved in this mechanic. A guest who only touches, smells or refuses it is not marked; do not use an ability check to decide whether a character accepts the meal. A previously protected character with a specific immunity to curses is exempt at the DM's discretion; protection from poison or immunity to ordinary disease alone does not prevent the magical vow.
+The Mercy's magical hospitality pact through Mara is a separate curse from White Bloom: a willing mouthful of her fictional golden mushroom stew marks the guest. No real substance or preparation is involved in this mechanic. A guest who only touches, smells or refuses it is not marked; do not use an ability check to decide whether a character accepts the meal. A previously protected character with a specific immunity to curses is exempt at the DM's discretion; protection from poison or immunity to ordinary disease alone does not prevent the magical vow.
 
-**On accepting:** Write “Supper-Bond” beside the character's name on the DM tracker. No damage or condition. Describe a faint golden thread below a fingernail, and a whispered name from an empty place at the inn.
+**On accepting:** Write “Supper-Bond” beside the character's name on the DM tracker. Gain 3 temporary HP (normal non-stacking rules); no damage or condition. Describe a faint golden thread below a fingernail, and a whispered name from an empty place at the inn.
 
-**Progression:** Use only the main four-pulse clock. Every marked hero feels the following once at each existing pulse; never roll additional pulses or impose additional infection levels for eating.
+**Progression:** Use only the main four-toll clock. Every marked hero feels the following once at each existing pulse; never roll additional pulses or impose additional infection levels for eating.
 
 | Pulse | Supper-Bond effect |
 |---|---|
 | 1 | The character hears their own voice humming from somewhere nearby. |
 | 2 | Their shadow appears to breathe a moment after they do. |
 | 3 | Their reflection silently mouths “come home.” |
-| 4 | A bound hero who has not identified all three riddle answers must make a DC 12 Wisdom save once or be restrained as golden threads appear. The hero repeats the save at the end of each turn, ending the restraint on success. An adjacent ally can use an action to tear the threads and end it without a check. Revealing/recognizing Name, Breath and Silence also ends the restraint. It never repeats. The bond itself persists until the source is stopped. |
+| 4 | A bound hero must make a DC 12 Wisdom save once (advantage if Name has been renewed) or be restrained as golden threads appear. The hero repeats the save at the end of each turn, ending the restraint on success. An adjacent ally can use an action to tear the threads and end it without a check. It never repeats. The bond itself persists until the source is stopped. |
 
-**Solving the riddle:** Name, Breath, Silence; recognition of all three answers (including learning them from Elin, the handouts or the inscribed plates) protects the party from pulse 4's restraint. Recognition alone does not break the bond: they must restore the three-oath seal or destroy the Choirheart. Use the existing binding actions and victory paths. No extra ritual or rolls required. A bound adventurer need not personally activate every chain; the party can act together.
+**Solving the riddle:** Name, Breath, Silence; the answers and practical sequence guide the party through the binding actions. Recognition alone does not break the bond: they must restore the three-oath seal or destroy the Choirheart. Use the existing binding actions and victory paths. No extra ritual or rolls required. A bound adventurer need not personally activate every chain; the party can act together.
 
 **Treatment:** This is a magical vow, not a poison or ordinary disease. Lesser Restoration, Lay on Hands, ward-cloths and ordinary healing do not remove it. Remove Curse, if somehow available, does break the individual bond (not the village's wider danger). Detect Magic can recognize its aura. Distance from the inn or quarry alone has no effect.
 
 **Dawn:** If the source remains active, a still-bound guest is assimilated into the colony in the epilogue. They retain normal player control until then. If permanent PC loss was not agreed in advance, their body instead falls into a supernatural sleep while their mind is absorbed; possible rescue becomes a sequel. Destroying or resealing the heart before dawn immediately clears all marked heroes. Do not change the curse countdown because of failed checks, missed clues, or the optional rest.
 
-## The Last Host
+## The Last Host (Mara Reed)
 
-*Medium aberration, intelligent fungal simulacrum, malicious*
+*Medium human, living and controlled by the Mercy*
 
 AC 12 | HP 24 (18 for 3 PCs, 30 for 6 PCs) | Speed 30 ft  
 STR 12 (+1), DEX 12 (+1), CON 14 (+2), INT 14 (+2), WIS 14 (+2), CHA 16 (+3)  
-Saves Wis +4, Cha +5; Deception +5, Insight +4, Perception +4; darkvision 60 ft, passive Perception 14  
-Immune poison damage and poisoned condition; speaks Common; understands only information the colony has acquired. Not undead.
+Saves Wis +4, Cha +5; Deception +5, Insight +4, passive Perception 14. Common. Not undead.
 
-**Filament lash.** Melee spell attack +4 to hit, reach 10 ft, one target. Hit 1d6+2 bludgeoning (average 5). No additional infection or compelled meal.
+**Filament lash.** +4 to hit, reach 10 ft, one target, 1d6+2 bludgeoning. No infection, grapple or compelled meal.
 
-**Borrowed face.** Her apparently human form is a physical mimic. Detect Magic reveals a supernatural aura; close inspection of her wounded body reveals its fungal composition. No independent human victim is inside. When reduced to 0 HP it collapses into inert mycelium.
+**Living prisoner.** Detect Magic reveals the supernatural control. She is human; show pain and a brief independent plea before a fight. Normal grappling, restraint and nonlethal melee damage apply. She prefers retreat, using Disengage towards the cellar after two rounds or below half HP. Killing her kills a recoverable person without ending anyone else's bond. If unconscious, stabilize her normally; she must awaken and recognize proof that Tom is safe before the anchor can be safely severed.
 
-**Tactics:** She prefers deception, a meal, and an escape rather than combat. She fights only if trapped; after two rounds or below half HP she uses Disengage and moves towards the cellar passage. If she escapes, do not add her to any later combat. She cannot impose a Supper-Bond through an attack. Use the normal escape route or destroy her if blocked. Killing the host ends that local threat but does not end the curse or the Mercy's other abilities.
+## Mara's cellar anchor
+
+*Stationary fungal growth, not undead*
+
+AC 11 | HP 18 (3–4 PCs), 22 (5), 26 (6) | Speed 0; immune poison and psychic damage. The anchor occupies one 5-ft square. 
+
+**Protected filaments.** Before Tom is freed and Mara recognizes proof of his safety, tell the players that the anchor's pale strands retract from any damage and immediately re-knot. It cannot be destroyed by HP damage until Mara withdraws her own vital filaments. When she recognizes proof, describe the strands turning brittle; the anchor can now be destroyed normally. 
+
+**Defensive lash.** On initiative 10, +4 to hit, reach 10 ft, 1d6+2 bludgeoning against one standing threat. One Famine Dead may defend the anchor for a healthy 5–6-person party; otherwise the anchor alone. No extra exposure save.
+
+**Severed:** At 0 HP after the condition is met, Mara becomes stable at 1 HP, conscious and no longer controlled. Elin or Ena can care for her. No attack is required against Mara herself.
 
 ## Supernatural spores (homebrew)
 
-The Mercy is a fictional supernatural sentient fungus; its White Bloom dust is magical and not a real-world hazard. The magically nourishing mushrooms it once gave famine survivors were a separate, noninfectious fruiting form; all present-day ivory growths are unsafe to consume in the fiction. The Last Host's golden meal is a deliberate supernatural reprise of the famine offering: the separate Supper-Bond, not ordinary spore infection. It can kill adventurers and is visible as ivory drifting particles. Explain these rules before a player commits to a hazardous route.
+The Mercy is a fictional supernatural sentient fungus; its White Bloom dust is magical and not a real-world hazard. The magically nourishing mushrooms it once gave famine survivors were a separate fruiting form, initially nutritious but linked to its slow assimilation of diners; all present-day ivory growths are unsafe to consume in the fiction. The Last Host's golden meal is a deliberate supernatural reprise of the famine offering: the separate Supper-Bond, not ordinary spore infection. It can kill adventurers and is visible as ivory drifting particles. Explain these rules before a player commits to a hazardous route.
 
-**Exposure:** DC 13 Constitution save. On a failure take 2d6 poison damage and gain one level of the fictional *White Bloom* infection. On success take half damage and gain no infection. A character who neither breathes nor has physical contact with the dust is immune to exposure. Divine Health protects against ordinary disease, but does not prevent this explicitly magical curse-like infection; this is a scenario-specific rule. Ward-cloths grant advantage on the save while worn over mouth and nose; they require a free interaction to put on or remove. They are consecrated fictional gear supplied at the chapel. The spores do not spread via player-to-player contact.
+**Exposure:** DC 13 Constitution save. On a failure take 2d6 poison damage and gain one level of the fictional *White Bloom* infection. On success take half damage and gain no infection. A character who neither breathes nor has physical contact with the dust is immune to exposure. Divine Health protects against ordinary disease, but does not prevent this explicitly magical curse-like infection; this is a scenario-specific rule. Protection from Poison grants resistance to poison damage and advantage on exposure saves; it does not remove infection levels. Ward-cloths grant advantage on the save while worn over mouth and nose; they require a free interaction to put on or remove. They are consecrated fictional gear supplied at the chapel. The spores do not spread via player-to-player contact.
 
 | Infection | Effect |
 |---|---|
@@ -80,7 +89,7 @@ Immune: poison damage, poisoned condition. Languages: understands Common; speaks
 
 *Medium undead, unaligned — homebrew skeletal infantry*
 
-The remains of Greythorn's 107-year-old famine dead and the volunteers who entered the cavern. White filaments thread their bones; scraps of coarse cloth and ancient burial tokens cling to their limbs. They can bend in ways that living bodies cannot.
+The remains of Greythorn's 107-year-old famine dead and the people secretly assimilated during the famine. White filaments thread their bones; scraps of coarse cloth and ancient burial tokens cling to their limbs. They can bend in ways that living bodies cannot.
 
 AC 12 | HP 11 | Speed 30 ft  
 STR 10 (+0), DEX 14 (+2), CON 12 (+1), INT 5 (−3), WIS 10 (+0), CHA 5 (−3)  
@@ -97,14 +106,14 @@ Vulnerability: bludgeoning damage. Immunity: poison damage and poisoned conditio
 
 *Medium undead, unaligned — mature root Husk*
 
-AC 12 | HP 18 (4d8) | Speed 25 ft  
+AC 12 | HP 18 | Speed 25 ft  
 STR 14 (+2), DEX 10 (+0), CON 12 (+1), INT 5 (−3), WIS 10 (+0), CHA 5 (−3)  
 Saves Con +3; Perception +2; darkvision 60 ft, passive Perception 12  
 Immunities: poison damage; poisoned condition. Languages: understands Common, echoes fragments only.
 
 **Echo.** As a free narrative effect once per encounter, speaks in a captive's voice to draw attention; it has no mechanical compulsion.
 
-**Root-hand.** Melee weapon attack +4 to hit, reach 5 ft, one target. Hit 1d6+2 bludgeoning (average 5). The target may use its reaction to pull away harmlessly from the tendrils; no added grapple.
+**Root-hand.** Melee weapon attack +4 to hit, reach 5 ft, one target. Hit 1d6+2 bludgeoning (average 5).
 
 **Death puff.** When reduced to 0 HP, dust seeps from it. Telegraph this after the first Husk is seen breathing dust. Creatures within 5 ft make a DC 12 Con save, taking 1d4 poison on failure, none on success. No infection level from this puff.
 
@@ -127,28 +136,30 @@ Not a major combat encounter. He is redeemable. Surrenders under half HP if offe
 
 *Large aberration, rooted in place*
 
-AC 14 | HP 72 (see scaling) | Speed 0 ft  
+AC 14 | HP by party size below | Speed 0 ft  
 STR 16 (+3), DEX 8 (−1), CON 16 (+3), INT 13 (+1), WIS 14 (+2), CHA 16 (+3)  
-Saves Con +5, Wis +4; darkvision 60 ft, passive Perception 12  
-Immune poison damage and poisoned condition; resistant necrotic. Languages Common, telepathy within this chamber (no forced mind reading).
+Saves Con +5, Wis +4; darkvision 60 ft, passive Perception 12. Immune poison damage and poisoned; resistant necrotic. Common, telepathy within chamber (no mind reading).
 
-**Root reach.** Two tendril attacks as one action. Each +5 to hit, reach 20 ft from the occupied space, one target, 1d6+3 bludgeoning (average 6). Can strike two different targets. Once the **Name** binding is marked or released, it can make only one tendril attack per action.
+**Root reach.** One tendril attack (3–4 PCs), two (5–6), +5 to hit, reach 20 ft from its space, 1d6+3 bludgeoning (average 6) each. Target standing threats, never downed creatures. 
 
-**False reunion (recharge 5–6; starts available).** Instead of tendrils: up to two creatures within 30 ft that can hear make DC 13 Wisdom saves. Failure: frightened of the Choirheart until the end of their next turn; success: no effect. Once **Silence** is marked or released, this action is disabled and any ongoing fear ends.
+**Regeneration.** At the start of its turn recover 6/8/10/12 HP for 3/4/5/6 heroes, unless it has taken fire or radiant damage since its previous turn. At 0 HP it dies, releasing the catastrophic cloud. Describe visibly closing wounds, and how fire or radiant damage inhibits them. Direct damage is possible but deliberately expensive.
 
-**Spore pulse (environmental action at initiative 20, losing ties).** At initiative 20 point out a 10-ft-radius patch of visibly swirling dust on the map. At initiative 20 next round, creatures in that patch that were warned test exposure, then choose a new patch. A creature can gain at most one infection level per round and at most two from this action over the entire finale. Once **Breath** is marked or released, all pending patches disperse and this action ends. Never place the patch over all paths to a binding.
+### Three-phase siege
 
-**Bindings:** Three oath plates stand beside the anchored chain windlasses. See [lore](lore.md#how-the-raised-bell-works-in-the-final-chamber) and the adventure. Restoring an oath or forcing its raised-position catch has the listed immediate effect. When all three bindings are marked/released, the bell descends and the boss is neutralized; GM does not need to play out its HP. Ordinary iron does not confer a special advantage against this creature.
+Use the current binding, not three separate HP pools. One completed binding per round maximum; next phase begins next round. Correct cooperative task actions require no roll. See [the finale](adventure.md#c5-the-heart-chamber--a-three-phase-siege).
 
-**Tactics:** It speaks first; it wants communion, not the deaths of useful hosts. Use the first round to telegraph a spore patch and attacks. Never conceal the location of the bindings. It targets standing creatures, not downed PCs. At half HP its voice loses all resemblance to the dead.
+- **Name:** On initiative 20, one hero (two for 5–6) who can hear within 30 ft makes a DC 12 Wisdom save (DC 13 for 5–6). Failure: 1d6 psychic damage and frightened until end of their next turn. Silence blocks the audible effect for those inside it. Once Name is bound, ongoing fear ends.
+- **Breath:** Telegraph a 10-ft-radius visible patch immediately at phase start; at initiative 20, beginning next round after the warning, resolve the patch (normal White Bloom exposure) and announce another. Never cover every path to a binding. Maximum two exposures per character in this finale, excluding the single final destruction cloud. Once during this phase, a hit with a tendril may restrain instead of damaging; an action and DC 12 Strength or Dexterity check, or destroying the root (AC 12, HP 6), frees the hero. Closing Breath releases these restraints and disperses pending patches. 
+- **Silence:** At phase start, 1/2/2/3 Famine Dead for 3/4/5/6 PCs emerge at the burial niches, share initiative 10. On the following round, if still unbound and party healthy, one additional Famine Dead may emerge; maximum one reinforcement. No new spore patches or fear. The dead fall inert when the heart is sealed or destroyed.
+- A forced catch does not count as renewal; the heart stays in its current phase. If all catches are forcibly released the bell crushes it, producing the destruction ending. Do not reset a properly renewed binding.
 
 ### Encounter scaling (use actual number of PCs)
 
-| Party | Graveyard | Nave | Optional Ossuary (only if nave skipped) | Finale |
-|---|---|---|---|---|
-| 3 | 2 Gravewalkers | 1 Husk (14 HP) + 1 Famine Dead | 2 Famine Dead | Choirheart HP 45, only one tendril attack even before Name, no additional Husks. Name reduces its attack reach to 10 ft. |
-| 4 | 3 Gravewalkers | 1 Husk + 2 Famine Dead | 2 Famine Dead | Choirheart HP 56, two attacks, no additional Husks. |
-| 5 | 3 Gravewalkers | 1 Husk + 2 Famine Dead | 2 Famine Dead | Choirheart HP 72, one Husk at entrance if party has plenty of HP. |
-| 6 | 4 Gravewalkers | 1 Husk + 3 Famine Dead | 3 Famine Dead | Choirheart HP 84, one Husk at entrance; second Husk on round 3 only if party is clearly winning and table time permits. |
+| Party | Graveyard | Nave | Optional Ossuary if nave skipped | Cellar | Finale HP / regeneration / tendrils / first wave |
+|---|---|---|---|---|---|
+| 3 | 2 Gravewalkers | 1 Husk (14 HP) + 1 Famine Dead | 2 Famine Dead | Anchor 18 HP | 105 / 6 / 1 / 1 |
+| 4 | 3 Gravewalkers | 1 Husk + 2 Famine Dead | 2 Famine Dead | Anchor 18 HP | 135 / 8 / 1 / 2 |
+| 5 | 3 Gravewalkers | 1 Husk + 2 Famine Dead | 2 Famine Dead | Anchor 22 HP | 170 / 10 / 2 / 2 |
+| 6 | 4 Gravewalkers | 1 Husk + 3 Famine Dead | 3 Famine Dead | Anchor 26 HP | 205 / 12 / 2 / 3 |
 
-All counts are estimates, not guaranteed balance; choose lower counts if the party is depleted before a fight. For all sizes: if many PCs arrive with infection 2 or low HP, no added Husks and offer the chalk treatment before combat. If a tactical stalemate lasts four rounds, reiterate the bindings and give a vivid hint. Do not inflate HP mid-fight. This is designed as a dangerous but solvable finale, not a mathematically guaranteed balanced encounter. No playtest has been conducted.
+Use the optional cellar Famine Dead only for healthy 5–6 PC parties. No unexpected extra Husks in the finale. Choose lower monster counts before initiative if the party is depleted; never secretly inflate HP. Keep clues available and announce hazards. The difficulty is deliberately unforgiving but signposted; these numbers are estimates, not playtested balance.

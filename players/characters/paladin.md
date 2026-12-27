@@ -22,7 +22,7 @@ Current HP: _____  Temp HP: _____  Hit dice spent: ☐ ☐ ☐  Inspiration: ☐
 
 Death saves: success ☐ ☐ ☐ · failure ☐ ☐ ☐
 
-White Bloom infection (scenario): 0 / 1 / 2 / 3
+White Bloom infection (scenario): 0 / 1 / 2 / 3 · Supper-Bond: ☐
 
 ## Proficient skills
 - History +1
@@ -46,6 +46,8 @@ Unlisted skills use the corresponding ability modifier.
 - Divine Health: immune to ordinary disease (White Bloom is supernatural and not prevented by Divine Health; table rule).
 - Channel Divinity (1/short rest): Sacred Weapon (action, 1 minute, +2 to attacks with held weapon, emits bright light 20 ft then dim 20 ft, counts magical); or Turn the Unholy (action, fiends/undead within 30 ft Wis DC 12 or flee for 1 min, ends if harmed).
 
+For spells with somatic but no material components, free a hand (sheathe a weapon); a shield-mounted holy symbol serves as focus for eligible material components.
+
 ## Spellcasting
 
 **Spell save DC 12 · spell attack +4.** Oath spells always prepared: Protection from Evil and Good, Sanctuary. Three other prepared spells. Slots shared with Divine Smite.
@@ -57,7 +59,7 @@ A = action · BA = bonus action · R = reaction · concentration: only one at a 
 - **Bless** — A; 30 ft; concentration 1 min. Up to 3 creatures add 1d4 to attacks and saves.
 - **Cure Wounds** — A; touch. Heal 1d8 + casting modifier (cleric +3; ranger/paladin +2); cleric adds Life bonus.
 - **Shield of Faith** — BA; 60 ft; concentration 10 min. Target gets +2 AC.
-- **Protection from Evil and Good** — A; touch; concentration 10 min. Listed creature types have disadvantage attacking target and cannot charm, frighten or possess it. Uses a small amount of holy water (consumed; supplied).
+- **Protection from Evil and Good** — A; touch; concentration 10 min. Aberrations, celestials, elementals, fey, fiends and undead have disadvantage attacking target and cannot charm, frighten or possess it. Uses a small amount of holy water (consumed; supplied).
 - **Sanctuary** — BA; 30 ft; 1 min. Attacker targeting warded creature must make Wis save or choose another target/lose attack; ends if warded creature attacks, casts harmful spell or deals damage.
 
 ## Equipment

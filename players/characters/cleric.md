@@ -22,7 +22,7 @@ Current HP: _____  Temp HP: _____  Hit dice spent: ☐ ☐ ☐  Inspiration: ☐
 
 Death saves: success ☐ ☐ ☐ · failure ☐ ☐ ☐
 
-White Bloom infection (scenario): 0 / 1 / 2 / 3
+White Bloom infection (scenario): 0 / 1 / 2 / 3 · Supper-Bond: ☐
 
 ## Proficient skills
 - Insight +5
@@ -38,9 +38,13 @@ Unlisted skills use the corresponding ability modifier.
 |Mace | +4 | 1d6+2 bludgeoning|
 |Light crossbow (80/320 ft; 20 bolts) | +2 | 1d8 piercing|
 
+Crossbow requires two hands: use an action to doff your shield first (AC −2 until re-equipped).
+
 ## Class features
 - Disciple of Life: healing from a levelled spell restores an extra 2 + spell level HP per target.
 - Channel Divinity (1/short rest): Preserve Life distributes 15 HP among creatures within 30 ft, each up to half maximum HP (not undead/constructs); or Turn Undead (action, undead within 30 ft make Wis DC 13 save or flee for 1 minute, ending for a target when harmed).
+
+For spells with somatic but no material components, free a hand (sheathe a weapon); a shield-mounted holy symbol serves as focus for eligible material components.
 
 ## Spellcasting
 
@@ -66,7 +70,7 @@ A = action · BA = bonus action · R = reaction · concentration: only one at a 
 - **Sanctuary (1st)** — BA; 30 ft; 1 min. Attacker targeting warded creature must make Wis save or choose another target/lose attack; ends if warded creature attacks, casts harmful spell or deals damage.
 
 ## Equipment
-Chain mail, shield bearing a sunburst, mace, light crossbow & 20 bolts, holy symbol, vestments, prayer book, healer's kit (10 uses), 50 ft rope, 10 gp, healing draught, torch. Languages: Common, Celestial.
+Chain mail, shield bearing a sunburst, mace, light crossbow & 20 bolts, holy symbol, vestments, prayer book, healer's kit (10 uses), 50 ft rope, 10 gp, healing draught, torch. Languages: Common, Celestial, Elvish, Dwarvish.
 
 Healing draught used: ☐
 

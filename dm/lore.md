@@ -1,90 +1,75 @@
-# The Long Hunger — history of Greythorn (DM only)
+# The Long Hunger — canonical history of Greythorn (DM only)
 
-This is the canonical history of the one-shot. Reveal as much as the party investigates; no historical detail is required to win.
+## 107 years ago: the false miracle
 
-## 107 years ago: the bargain
+Three successive harvests failed. Frozen soil forced Greythorn to bury its dead in the abandoned quarry. The priest rang the chapel's iron funeral bell for every burial, until so many died that he stopped.
 
-Three consecutive failed harvests left Greythorn starving. Many villagers died, and the frozen ground forced the survivors to use the abandoned quarry's caverns as burial chambers. The priest rang the chapel's old iron funeral bell for every burial. Eventually the deaths were too many and the ringing stopped.
+Then the bell rang on its own. The bereaved heard their dead calling from the stone. Beneath the quarry lay the Mercy Below: an ancient, sentient fungal colony whose vast mycelium carries a collective consciousness. It can absorb fragments of memory from the dead; assimilating a living person adds their knowledge and personality to its collective intelligence. The Mercy cannot read an unconnected adventurer's thoughts.
 
-The bell began to ring without a human hand. Mourners heard the voices of their relatives coming from the quarry. Something ancient beneath the burial chambers had absorbed fragments of the dead's memories and learned that a funeral toll heralded another body. It was no spirit or demon: the Mercy Below is an ancient sentient supernatural fungus. Its vast mycelium runs through the rock, with the Choirheart acting as a central knot. The bodies are extensions of the colony, not resurrected people.
+Golden, honey-coloured mushrooms appeared at the cave mouth. They were delicious and supernaturally nourishing. The starving villagers welcomed the food as a miracle. There was no upfront bargain, annual sacrifice or knowingly offered human victim: the Mercy offered the mushrooms freely while their subtle magic gradually connected the eaters to its colony. It drew some of the increasingly bound villagers underground, where they joined it and did not return. The surviving record remembers three lost villagers; they were not willing, informed sacrificial offerings.
 
-The Mercy offered the villagers relief. At the mouth of the burial cave, it produced an extraordinary flush of broad, honey-coloured mushrooms. These fictional fruiting bodies were magically nourishing, sustained whole families through the winter, and carried no White Bloom infection. The first meal convinced the starving villagers that something beneath the earth was listening to their prayers.
+The Mercy genuinely believed it was ending hunger, loneliness and loss. It regarded accepting nourishment as accepting belonging. Its claimed debt is its own twisted interpretation of gratitude, not a legitimate contract with the village or its descendants. The old priest discovered the disappearances and understood the mushrooms' second purpose.
 
-The Mercy asked for living volunteers in exchange for more mushrooms. A few adults willingly descended into the darkness so their families could eat. The mycelium incorporated them into the colony, absorbing their memories and voices; they never returned. After each offering, more of the nourishing mushrooms sprang up in the quarry. The food sustained the survivors through the winter until a successful harvest the following year. The villagers called this a miracle and suppressed the truth of its price.
+He removed the original funeral bell from the chapel, took out its clapper, and lowered it mouth-down over the deepest fissure into a carved stone cradle. He and two surviving villagers bound it with three iron chains and three oaths. No more mushrooms appeared. The remaining people survived through dwindling stores, hunting and spring's eventual harvest. They suppressed the account of the disappearances, preserving only the miracle. A smaller replacement bell was installed in the chapel.
 
-The historical food was not the same as the modern ivory fruiting growths and lethal magical dust. The nourishing mushrooms were a deliberately produced gift, not a claim about any real-life fungus. Since the bell has been lifted, the active colony is spreading White Bloom. The Last Host now offers a deliberate reprise of the golden harvest: her delicious stew binds those who willingly eat it to the colony by a supernatural covenant, not by ordinary poison or spore infection. The present priority is expansion, not saving the village from hunger.
+## The Mercy's mind
 
-The written fragment of the bargain reads: “Take those who come willingly, and let those above live.” The volunteers paid with their lives and their individuality. The Mercy interpreted the promise as enduring: it believes Greythorn and its descendants owe themselves to it in exchange for survival. The surviving wording neither justifies coerced sacrifices nor clearly promises the descendants. This ambiguity matters if the party investigates the covenant in a later campaign.
+Its fundamental desire is **companionship**. It sincerely believes being separate is the source of grief, solitude and suffering. It does not consider assimilation murder; it sees it as a permanent cure for loneliness. Every absorbed person contributes memories and skills, so it grows more intelligent with each assimilation. Its many remembered voices sometimes overlap and confuse one individual's private habits with another's. It can sound perfectly familiar and still be wrong about an intimate detail. It cannot restore a dead person's soul.
 
-The priest saw what had happened and broke with the bargain. He and two other villagers removed the funeral bell from the chapel, took out its clapper, and lowered it mouth-down into a circular stone cradle over the fissure in the deepest cavern. They swore three binding oaths, each represented by a chain.
+A living, infected person can still be saved. A living controlled host is more deeply connected, but can be freed if their personal anchor is severed first. Fully dead or long-assimilated people are no longer independently recoverable in this adventure. Animated corpses are undead driven by fungal filaments, not living captives.
 
-Afterwards, the village installed a smaller replacement bell in the chapel. The original has remained underground ever since.
+## Why the bell works
 
-## Why this bell can seal the tomb
+The funeral bell once heralded each burial; the Mercy learned to use its resonance to call mourners. Turning that very bell into a vessel over the fissure, removing its clapper and swearing opposite oaths weaponized the connection against the colony. It is a magic seal specific to this bell, not a general weakness to iron.
 
-The old bell is not just any iron object. Its previous role as the funeral bell made its sound the means by which the Mercy reached the living. Turning the bell into a vessel over the fissure, removing the clapper, and binding it with opposite oaths turned that connection against the creature.
+The bell's flared rim fits its stone cradle. Three anchored chains and hand-operated windlasses control its height and tension. The weight must be transferred in sequence: Name stabilizes the bell, Breath closes the living air channel, and Silence engages the iron brake so the bell can seat without vibrating. The chains are intact even when raised; their raised-position catches can be released under control. Forcing them breaks the mechanism rather than completing the ward.
 
-The bell's flared rim seats exactly into a carved stone cradle. The chains are anchored into the cavern's bedrock and controlled by three nearby hand-operated windlasses. With the bell seated, their tension keeps the rim pressed into the cradle; the binding oaths magically suppress the Mercy's ability to reach, infect and speak to the living.
+| Binding | Ancient oath | Practical action |
+|---|---|---|
+| Name | The dead shall not steal the identity of the living. | One hero freely asserts their identity at the plate; another ratchets the first windlass while the oath holds. |
+| Breath | The dead shall not take the breath of the living. | One hero clears or closes the pulsing fungal vent; another ratchets the second windlass. |
+| Silence | The dead shall not call the living into the earth. | One hero holds the iron brake or suppresses the vibration; another ratchets the final windlass and lowers the bell. |
 
-| Chain and oath | Purpose |
-|---|---|
-| Name — The dead shall not steal the identity of the living. | Suppresses its power to take and incorporate individual identities. |
-| Breath — The dead shall not take the breath of the living. | Contains its supernatural spores and prevents the spread of White Bloom. |
-| Silence — The dead shall not call the living into the earth. | Silences its supernatural call. |
+These are the solutions to the riddle, not merely three passwords. Full instructions and cooperative combat actions are in [the finale](adventure.md#c5-the-heart-chamber--a-three-phase-siege).
 
-The protective rite used in play is a short reaffirmation of the original oaths, not a different spell. Ordinary iron weapons or shields have no special effect: the magic resides in the particular bell and the binding. The Mercy is an ancient fungal consciousness, not the actual spirits of the deceased. Its tendrils are dense, root-like mycelium, not plant roots; 'root' is the villagers' customary term.
+The seal was never perfect. Over a century, dormant root-like mycelium crept beneath today's chapel graveyard. It could absorb fragments of the newly buried and occasionally whisper, but could not freely animate corpses, issue powerful calls or spread its binding spores while properly contained.
 
-The seal was never perfect. Over a century, the unseen roots slowly reached the soil beneath the present-day graveyard. They could absorb fragments of more recent memories from the buried dead but could not openly spread White Bloom or compel villagers while the bell was properly seated. Rare faint whispers could slip through as the old oath marks faded.
+## Abel Voss — deliberate betrayal
 
-## The Last Candle and the old law of hospitality
+Abel Voss is 52, the local miller and hereditary keeper of the quarry gate. Hester died six months ago of ordinary illness and was buried in the present chapel graveyard. The Mercy copied some of Hester's memories through the roots beneath her grave. It reproduces her voice uncannily but mixes up details: she always addressed her husband privately as “Voss” (or “my dear Voss”), whereas the imitation calls him Abel. A letter in his mill supplies this fact; Elin and Ena also remember the habit. The imitation does not possess her soul.
 
-Mara Reed was the real human innkeeper until two nights ago. She had seen an imitation of her late father during the seal's weakening, and when the full call began it lured her to the quarry with the golden mushrooms of the old famine tale. She accepted the offer willingly, believing she would see her father again. Instead the Mercy absorbed her individuality and uses her human form as its Last Host. Most villagers have ignored the change or been too frightened to challenge a familiar face. She is not counted among the six visibly missing people because her likeness returned to the inn.
+Abel heard the voice and knowingly raised the bell despite the warnings in the records. He is not merely an innocent dupe: once he realized the fungus needed people, he agreed to provide captives, believing enough offerings would persuade the Mercy to return Hester physically. He knows they are in danger, but has chosen his own desire over their safety. He can still repent, but must admit what he did and act to repair it.
 
-The Last Host tempts guests with nourishing golden mushrooms and a promise of belonging. This deliberately repeats the pattern of the Long Hunger: offer what someone needs, then declare that acceptance means they belong to the colony. Unlike the original food gift, her supper carries a magical bond that will draw the eater into the Mercy by dawn. It is neither a real-world poison nor the present-day White Bloom infection.
+## Mara Reed — prisoner, not a willing villain
 
-The priest's old ward was reinforced by a law of hospitality carved above the inn's hearth: an invited guest who voluntarily shares food must also be offered a genuine path to leave. Even with the bell raised, a remnant of that protection remains on the hearth. It compels the Last Host to reveal the riddle of the bell, whose answers are **Name, Breath and Silence**. She tells it willingly and mockingly in the belief that her guests are too frightened or ignorant to survive the quarry. It is a true path, not a trick: renew all three bindings by resealing the bell, or destroy the source, and the bond is broken.
+Mara was the human innkeeper of The Last Candle and Tom's sister. Tom discovered Voss moving people to the quarry and was captured. The Mercy explicitly demanded Tom as leverage over Mara. It told her that accepting a deep connection to its colony would guarantee her brother's release. She went to the quarry and surrendered herself to save him. Instead, it kept Tom as a hostage and made Mara serve enchanted stew to new guests.
 
-Guests are not bound merely by entering, accepting shelter, or giving their names; they must choose to eat the enchanted meal. No involuntary consumption or irreversible transformation happens before dawn. Marked heroes can investigate, fight and make choices as usual. The [Supper-Bond rules](bestiary.md#the-supper-bond-homebrew) describe the magical clock and remedies. The Last Host is one projection of the Choirheart, so killing her locally does not sever a pact rooted in the cavern.
+Mara's own consciousness remains alive but suppressed. The colony exploits her memories, hospitality and physical body. Its command can briefly slip: she may whisper a warning through clenched teeth before her smile returns. She is not a simulacrum and is not lost beyond rescue. The Mercy threatens Tom whenever she resists.
 
-## Why the dead walk
+A visible network of filaments joins her to a **local anchor** beneath the inn's kitchen cellar. The Choirheart depends on this node to control Mara from the quarry. Mara's body now also depends on the network for its stability. Freeing Tom and providing proof that he is safe allows her to resist long enough to retract the filaments from her vital organs; the adventurers must then physically destroy the cellar anchor while the withdrawn strands are vulnerable. If they destroy it prematurely while she is still fully controlled, protected filaments re-knot and the node resumes control; warn them before they try. Once disconnected she is weak but independently alive.
 
-When Voss lifted the bell, the Name and Silence oaths lost their hold. The dormant roots beneath Greythorn's modern graveyard could finally animate some of the buried dead. These are Gravewalkers: recognizable recently buried bodies driven by the Mercy, without their owners' souls. A destroyed or re-contained Choirheart stops their animation.
+If they destroy or reseal the Choirheart while Mara is still connected, she dies when that link collapses. Stopping the main source does not automatically save a deeply connected host. This distinction is clearly discoverable at the mill and cellar. Rescue neither requires Tom to fight nor obliges the party to return him to danger: his own message or a distinctive token and a trustworthy witness can suffice.
 
-The famine-era burial caverns contain much older remains. The Mercy uses their bones as faster, brittle Famine Dead to defend its passages. Husks are more heavily colonized corpses, and can carry a small cloud of magical spores; the other two types do not. All three are undead for the purpose of Turn Undead and similar effects.
+The Last Candle's hearth still bears the original priest's magical law of hospitality: a guest who willingly accepts an enchanted meal must be offered a genuine way to escape its claim. The Mercy cannot erase this surviving law from the fireplace. It therefore makes Mara recite the riddle, expecting its victims to come to the quarry out of fear and submit. The original famine "gift" was manipulation; the present stew is a deliberately concentrated magical Supper-Bond. Eating is a character's choice, not an involuntary check. Its bond is separate from lethal White Bloom spores. No real fungus, poison or preparation is represented by these fictional properties.
 
-Living villagers with White Bloom and the captives in the Ossuary are not undead. They can be recovered, and the Mercy cannot simply reanimate them while they are alive. Hester's grave is undisturbed at the surface when the heroes arrive; her voice is an imitation, not a returned spirit. In the graveyard encounter she is not a combatant.
-
-## Abel and Hester Voss: the events leading to tonight
-
-Abel Voss is **52 years old**. He is a miller and the hereditary caretaker of the disused quarry; he knows the gate, windlasses and routes, but was never taught the full history. Hester is his recently deceased wife, not someone from the famine.
+## Timeline
 
 | When | Event |
 |---|---|
-| 107 years ago | The Long Hunger; the bargain; the original bell is sealed in the quarry. |
-| Six months ago | Hester dies of an ordinary illness. She is buried in the present-day chapel graveyard above the creeping roots. |
-| Three weeks ago | Abel discovers an old account of the famine in the chapel archive, mentioning the dead speaking beneath the quarry. He mistakes it for evidence that their souls survive there. |
-| One week ago | He visits the sealed bell and hears a faint imitation of Hester. The weakening seal allows a whisper, not the full call. |
-| Four days ago | He opens the outer quarry gate, raises the bell using its three windlasses, and locks it in a suspended position. Its rim leaves the cradle, breaking the protective seal. He brings a small fragment of pale root back to the mill, where it grows and broadcasts the same false voice. |
-| The past three nights | The exposed Choirheart vibrates the clapperless bell. Villagers are called towards the quarry; six go missing, including Tom (held at the mill) and Thomas (dead in the cave). Two nights ago Mara is assimilated and her familiar shape returns to the inn as the Last Host. |
-| Tonight | The adventurers arrive at The Last Candle and are offered the golden harvest stew. The next four escalating pulses threaten to carry the Mercy's spores into the village watercourse; guests who accept its supper-bond have until dawn to break it. |
+| 107 years ago | The Long Hunger: the Mercy gives food freely, secretly assimilates diners; the priest discovers the truth and seals the original funeral bell. |
+| Six months ago | Hester dies; her grave lies above the dormant root network. |
+| Three weeks ago | Voss discovers the old account of the dead speaking and the warning about the seal. |
+| One week ago | He visits the sealed bell and hears the faint false Hester. |
+| Four days ago | He raises the bell with the quarry windlasses. He takes a living root fragment to the mill, allowing the false voice to follow him. |
+| Three nights ago onward | The Mercy's renewed call draws people away; Voss helps it collect them. Six disappear: Thomas, Tom, Odo, Bren, Jessa and Dain. |
+| Two nights ago | Tom, who witnessed the captive transfers, is taken as leverage. Mara accepts the Mercy's offer to save him; the colony suppresses her identity, establishes the cellar anchor, and uses her as its host. Tom is returned to Voss's mill to make it harder for her to defy the threat. |
+| Tonight | Travellers arrive as the colony prepares to spread. The four major tolls occur at fixed intervals from dusk; the Choirheart accelerates them during the finale. At the fourth toll, mycelium opens the sluice and spreads into Greythorn. |
 
-Hester is dead. Any appearance or voice is an imitation constructed from imperfect fragments of memories absorbed through her grave and things Abel has revealed. It sounds uncannily like her but addresses him as “Abel,” whereas Hester habitually called him “Voss.” This is clue, not proof that any real person has been resurrected.
+## Endings and consequences
 
-Abel's grief motivates him; the Mercy did not cause Hester's ordinary illness. He has since become partially infected, but still has agency and may be redeemed.
+- **Reseal before the fourth toll:** the local emergency ends. Ordinary White Bloom and Supper-Bonds cease; the dead fall inert; Greythorn survives. The imprisoned Mercy lives and could return in a future generation. Mara lives only if her anchor was severed safely first.
+- **Reseal after the fourth toll:** the colony is contained, but roots have already reached the watercourse; evacuate the affected dwellings and cleanse them before resettlement.
+- **Destroy the Choirheart:** the local colony dies permanently. The violent collapse releases a catastrophic burst of supernatural spores into the valley even if the fourth toll has not occurred. Greythorn must be evacuated until the fictional contamination is cleared. Other remote nodes may exist, but do not undo destruction of this one. Mara dies unless previously disconnected. 
+- **Failure/retreat:** bound heroes who do not break the link by dawn are assimilated (or fall into a recoverable supernatural sleep if the table chose that ending). Unbound heroes can evacuate and return during a sequel.
 
-## How the raised bell works in the final chamber
-
-Voss has hoisted the bell clear of its cradle; the three windlasses are locked by raised-position catches on the chain assemblies. The underlying chains remain anchored to the rock. Root growth has pushed into the bell's mouth and now vibrates it directly, like a living throat. There is no clapper.
-
-Each binding plate stands beside the corresponding windlass. A spoken, chalked oath restores its protection and magically releases that windlass's catch under controlled tension. A forced release or attack on a sacrificial catch can lower that part of the bell without restoring its oath. The three releases together lower the bell into the cradle; at least one reaffirmed oath guides the descent. Once the rim seats, the still-anchored chains conduct the restored ward to all three bindings. Forcing all three at once (without any reaffirmed oath) drops the bell uncontrolled, crushing the heart and breaking the stone cradle. These are the three victory paths in the [adventure](adventure.md#c5-the-heart-chamber).
-
-Treat the old bargain and the sealing ritual as different things: defeating the local heart or restoring the ward ends the immediate danger. The party is not required to honour a predatory ancient bargain, solve the whole network's history, or continue to another adventure.
-
-## What the villagers know
-
-- Elin knows the bell is the original funeral bell and has the ritual, but initially knows only the sanitized account of a famine and a miraculous spring. She recognizes the ancient hospitality bond when the adventurers describe the signs; she can explain the ward but cannot remove the vow herself.
-- Voss knows the lifting mechanisms and the account of voices; he does not understand the entity's interpretation of the bargain.
-- The full bargain can be found as a damaged record in the chapel archives or read among the original inscriptions in the Ossuary. Neither discovery is essential to restoring the seal.
-- The Mercy itself remembers the bargain and speaks as though it is still owed the people above. Its testimony is biased: it genuinely mistakes erasing individuality for mercy.
-
-For further adventures, see [Beyond the Hollow Bell](extensions.md).
+See [the adventure](adventure.md), [DM running guide](running-guide.md) and [extensions](extensions.md).

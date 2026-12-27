@@ -6,20 +6,19 @@ Give each piece only when it is discovered. These slips are meant to be cut apar
 
 *Give to the party at the inn, after they decide whether to eat; or reveal it inscribed on the hearth or an iron token if they bypass the hostess. Do not provide the answers on the same slip.*
 
-> I am the first thing you are given,  
-> Yet knowing me need not give you away.
+> What was given you first, yet no other may claim?  
+> Give it freely while another bears the weight.
 >
-> I leave you when you speak,  
-> Yet I return with every living moment.
+> What leaves you in speech, yet returns while you live?  
+> Close the mouth that breathes where no lungs lie.
 >
-> I am what waits when the bell is still,  
-> Neither voice nor echo can live in me.
+> What remains when no echo can answer a voice?  
+> Hold the trembling iron while another lowers it.
 >
-> Find all three beneath the stone;  
-> Give them back their ancient place,  
-> And what was eaten shall not claim you.
+> First, second, third — no hand can do it alone.  
+> Return the bell to its bed and reclaim what was your own.
 
-*GM instruction: the answers are Name, Breath, Silence. Reveal only when discovered through player reasoning or the warding verse/inscribed plates. Recognition is not sufficient to permanently cure the bond; stop the Choirheart or reseal the bell.*
+*DM: Name, Breath, Silence. Recognition alone is not enough; enact each task with a second hero at its windlass, in order. Discovery of the verse, diagram or physical plates provides fallback clues.*
 
 ## Handout: the warding verse
 
@@ -43,11 +42,13 @@ Give each piece only when it is discovered. These slips are meant to be cut apar
 
 *Optional clue. Give when the party searches the chapel archive or reads the old Ossuary inscription. The surviving document is damaged; the following is legible.*
 
-> In the third winter of the Hunger, golden mushrooms sprang from the stones of the quarry. We filled baskets where the fields had filled none; our children ate and lived. Three names were scored from the living roll, though no graves were dug for them. After each went below, the mushrooms grew again.
+> In the third winter of the Hunger, golden mushrooms sprang from the stones. We filled baskets where the fields had filled none. Our children ate and lived. The voice demanded nothing.
 >
-> “Take those who come willingly, and let those above live.”
+> Then three disappeared. I found them beneath the quarry, alive but speaking with one borrowed tongue. No one had promised them. The thing said our gratitude was a vow.
 >
-> The priest struck the clapper from our old bell. We swore the three oaths and laid the bell across the breach. May our children never learn what we bought with their lives.
+> I removed the clapper from our old bell. We swore the three oaths and lowered it across the breach. Let no child of ours mistake such mercy for kindness.
+>
+> — The priest's account, 107 years ago
 
 ## Handout: Voss's diary
 
@@ -61,4 +62,43 @@ Give each piece only when it is discovered. These slips are meant to be cut apar
 >
 > Four days ago. I turned the three windlasses until the bell lifted clear. It rang without a clapper. I brought a little white root home; it sings in her voice.
 >
+> Three nights ago. It asked for bodies to complete her return. I could have refused. I did not.
+>
 > I will not let her go a second time.
+
+## Handout: Hester's letter
+
+> My dear Voss,
+>
+> I could never call you Abel with a straight face after our wedding. I shall be home before the lamps are lit. Save me a little bread.
+>
+> Yours, H.
+
+## Handout: the miller's ledger
+
+> Odo, Bren, Jessa, Dain: taken below. Thomas did not return.
+>
+> Tom saw me taking the others. The voice wants him held at the mill. Mara went to it willingly, believing she could buy his freedom. He is to stay until she has fed the next guests.
+>
+> The root beneath her hearth keeps her obedient. The vital filaments must be withdrawn before we cut the knot or close the bell. Tell her nothing of her brother. She must believe he is still in our hands.
+>
+> First windlass: the Name plate takes the first load. Next shut the breathing vent before the second windlass moves. The last brake is linked to the bell's rim.
+
+## Handout: the binding diagram
+
+*Recovered in the Ossuary or reconstructed by Bren. Give the players this mechanical clue without a check.*
+
+```text
+                   SILENCE (3)
+                brake + windlass
+                       |
+     NAME (1) ---- [raised bell] ---- BREATH (2)
+  oath + windlass   [stone bed]     shutter + windlass
+```
+
+> One voice names itself, another takes the load.
+> One closes the living vent, another takes the load.
+> One stills the iron, another takes the load.
+> Only in this order shall the bell seat safely.
+>
+> Break the catches without the vows, and the breath of the deep shall escape.
