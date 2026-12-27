@@ -2,9 +2,45 @@
 
 All creatures and the spore mechanic are original homebrew compatible with 2014 5e. Use normal initiative, action economy, saves, and damage rules except where specified. Monsters use average damage if you prefer brisk combat.
 
+## The Supper-Bond (homebrew)
+
+The Last Host's magical hospitality pact is a separate curse from White Bloom: a willing mouthful of her fictional golden mushroom stew marks the guest. No real substance or preparation is involved in this mechanic. A guest who only touches, smells or refuses it is not marked; do not use an ability check to decide whether a character accepts the meal. A previously protected character with a specific immunity to curses is exempt at the DM's discretion; protection from poison or immunity to ordinary disease alone does not prevent the magical vow.
+
+**On accepting:** Write “Supper-Bond” beside the character's name on the DM tracker. No damage or condition. Describe a faint golden thread below a fingernail, and a whispered name from an empty place at the inn.
+
+**Progression:** Use only the main four-pulse clock. Every marked hero feels the following once at each existing pulse; never roll additional pulses or impose additional infection levels for eating.
+
+| Pulse | Supper-Bond effect |
+|---|---|
+| 1 | The character hears their own voice humming from somewhere nearby. |
+| 2 | Their shadow appears to breathe a moment after they do. |
+| 3 | Their reflection silently mouths “come home.” |
+| 4 | A bound hero who has not identified all three riddle answers must make a DC 12 Wisdom save once or be restrained as golden threads appear. The hero repeats the save at the end of each turn, ending the restraint on success. An adjacent ally can use an action to tear the threads and end it without a check. Revealing/recognizing Name, Breath and Silence also ends the restraint. It never repeats. The bond itself persists until the source is stopped. |
+
+**Solving the riddle:** Name, Breath, Silence; recognition of all three answers (including learning them from Elin, the handouts or the inscribed plates) protects the party from pulse 4's restraint. Recognition alone does not break the bond: they must restore the three-oath seal or destroy the Choirheart. Use the existing binding actions and victory paths. No extra ritual or rolls required. A bound adventurer need not personally activate every chain; the party can act together.
+
+**Treatment:** This is a magical vow, not a poison or ordinary disease. Lesser Restoration, Lay on Hands, ward-cloths and ordinary healing do not remove it. Remove Curse, if somehow available, does break the individual bond (not the village's wider danger). Detect Magic can recognize its aura. Distance from the inn or quarry alone has no effect.
+
+**Dawn:** If the source remains active, a still-bound guest is assimilated into the colony in the epilogue. They retain normal player control until then. If permanent PC loss was not agreed in advance, their body instead falls into a supernatural sleep while their mind is absorbed; possible rescue becomes a sequel. Destroying or resealing the heart before dawn immediately clears all marked heroes. Do not change the curse countdown because of failed checks, missed clues, or the optional rest.
+
+## The Last Host
+
+*Medium aberration, intelligent fungal simulacrum, malicious*
+
+AC 12 | HP 24 (18 for 3 PCs, 30 for 6 PCs) | Speed 30 ft  
+STR 12 (+1), DEX 12 (+1), CON 14 (+2), INT 14 (+2), WIS 14 (+2), CHA 16 (+3)  
+Saves Wis +4, Cha +5; Deception +5, Insight +4, Perception +4; darkvision 60 ft, passive Perception 14  
+Immune poison damage and poisoned condition; speaks Common; understands only information the colony has acquired. Not undead.
+
+**Filament lash.** Melee spell attack +4 to hit, reach 10 ft, one target. Hit 1d6+2 bludgeoning (average 5). No additional infection or compelled meal.
+
+**Borrowed face.** Her apparently human form is a physical mimic. Detect Magic reveals a supernatural aura; close inspection of her wounded body reveals its fungal composition. No independent human victim is inside. When reduced to 0 HP it collapses into inert mycelium.
+
+**Tactics:** She prefers deception, a meal, and an escape rather than combat. She fights only if trapped; after two rounds or below half HP she uses Disengage and moves towards the cellar passage. If she escapes, do not add her to any later combat. She cannot impose a Supper-Bond through an attack. Use the normal escape route or destroy her if blocked. Killing the host ends that local threat but does not end the curse or the Mercy's other abilities.
+
 ## Supernatural spores (homebrew)
 
-The Mercy is a fictional supernatural sentient fungus; its White Bloom dust is magical and not a real-world hazard. The magically nourishing mushrooms it once gave famine survivors were a separate, noninfectious fruiting form; all present-day ivory growths are unsafe to consume in the fiction. It can kill adventurers and is visible as ivory drifting particles. Explain these rules before a player commits to a hazardous route.
+The Mercy is a fictional supernatural sentient fungus; its White Bloom dust is magical and not a real-world hazard. The magically nourishing mushrooms it once gave famine survivors were a separate, noninfectious fruiting form; all present-day ivory growths are unsafe to consume in the fiction. The Last Host's golden meal is a deliberate supernatural reprise of the famine offering: the separate Supper-Bond, not ordinary spore infection. It can kill adventurers and is visible as ivory drifting particles. Explain these rules before a player commits to a hazardous route.
 
 **Exposure:** DC 13 Constitution save. On a failure take 2d6 poison damage and gain one level of the fictional *White Bloom* infection. On success take half damage and gain no infection. A character who neither breathes nor has physical contact with the dust is immune to exposure. Divine Health protects against ordinary disease, but does not prevent this explicitly magical curse-like infection; this is a scenario-specific rule. Ward-cloths grant advantage on the save while worn over mouth and nose; they require a free interaction to put on or remove. They are consecrated fictional gear supplied at the chapel. The spores do not spread via player-to-player contact.
 

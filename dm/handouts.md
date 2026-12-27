@@ -2,6 +2,25 @@
 
 Give each piece only when it is discovered. These slips are meant to be cut apart or read aloud.
 
+## Handout: the riddle of the bell
+
+*Give to the party at the inn, after they decide whether to eat; or reveal it inscribed on the hearth or an iron token if they bypass the hostess. Do not provide the answers on the same slip.*
+
+> I am the first thing you are given,  
+> Yet knowing me need not give you away.
+>
+> I leave you when you speak,  
+> Yet I return with every living moment.
+>
+> I am what waits when the bell is still,  
+> Neither voice nor echo can live in me.
+>
+> Find all three beneath the stone;  
+> Give them back their ancient place,  
+> And what was eaten shall not claim you.
+
+*GM instruction: the answers are Name, Breath, Silence. Reveal only when discovered through player reasoning or the warding verse/inscribed plates. Recognition is not sufficient to permanently cure the bond; stop the Choirheart or reseal the bell.*
+
 ## Handout: the warding verse
 
 *Give this to players only when they discover it in the chapel or Ossuary.*

@@ -1,6 +1,6 @@
 # The people of Greythorn — DM reference
 
-Give every NPC a recognizable mannerism, a want and a secret. All are human adults; adjust names and pronouns if preferred. The Mercy is the exception. Use these numbers only when rolling is necessary.
+Give every NPC a recognizable mannerism, a want and a secret. Most are human adults; adjust names and pronouns if preferred. The Mercy and its Last Host are exceptions. Use these numbers only when rolling is necessary.
 
 ## Sister Elin Marsh — village priest
 
@@ -24,21 +24,34 @@ Give every NPC a recognizable mannerism, a want and a secret. All are human adul
 - Break point: hearing an imitation fail to match how Hester addressed him.
 - Stats and actions: [Keeper](bestiary.md#abel-voss).
 
-## Mara Reed — innkeeper
+## Mara Reed — the Last Host
 
-**Look:** broad-shouldered, hair cut with a kitchen knife, her son's old coat over her apron. **Voice:** blunt; fills silence with practical questions.
+**Look:** the remembered body of the innkeeper, broad-shouldered and warm-eyed, her hair braided with pale fungal blooms. Her smile goes on for half a moment too long. **Voice:** charming, intimate, hospitable; asks questions as though the answers are already part of the room.
 
-- Wants: her brother Tom returned alive.
-- Knows: Voss has been carrying supplies to the mill; the hidden cellar entrance.
-- Secret: saw her missing father at the inn window last winter although he died ten years ago. She kept silent.
-- First line: “Did Elin send you? Good. Sit down for one minute, and then get up and do something useful.”
-- Stats: AC 12, HP 11, speed 30; STR 12, DEX 14, CON 12, INT 10, WIS 13, CHA 12. Insight +3, Persuasion +3, passive Perception 11. Club +3, 1d4+1.
+- Before the opening: Mara was a human innkeeper, Tom's sister, who missed her father (dead ten years). Last winter she saw a false image of him in the weakened seal's influence. Two nights ago, after the bell was raised and the voice promised a reunion, she willingly ate the golden fungal fruit and surrendered herself to the Mercy. Her independent human life ended; her present form is a fungal simulacrum using her body and memories. She is not a recoverable living victim.
+- Wants: bind the travellers to the Mercy and coax them into the quarry. Wants Tom to join her, not to be returned safely, though she still performs Mara's concern for her brother.
+- Knows: the old bell, the famine bargain, the Supper-Bond and its release clause. Knows Voss has Tom at the mill. Claims she does not know where Tom is.
+- Secret: every seemingly personal kindness is adapted from the colony's stolen memories. The meal is a symbolic renewal of the old famine bargain. The hearth-law requires a genuine release clause for guests who voluntarily accept her hospitality.
+- First line: “No one leaves my house hungry. There is a place for everyone.”
+- Tells: never eats her own food; the false patrons echo one another; she cannot answer a question about Mara's private memories beyond what the fungus absorbed. She may become cruel if the group refuses to eat, but cannot bind a guest who refuses.
+- If challenged: taunts, offers the riddle or tries to persuade them to go to the quarry. Under attack her skin unravels into filaments and she retreats if able.
+- Stats and actions: [The Last Host](bestiary.md#the-last-host). Destroying her local form does not break a Supper-Bond.
+
+## Ena Pike — stable hand at The Last Candle
+
+**Look:** mud-stained apron, a pitch-dark lantern, one mitten missing. **Voice:** terse until someone shows kindness.
+
+- Wants: get Tom and herself safely away; she suspects the innkeeper is no longer human.
+- Knows: saw Voss fetch a lantern and cart, and heard Tom near the mill race; knows a hidden cellar door. She saw Mara disappear towards the quarry and return changed two nights ago. She has not eaten the stew.
+- Secret: the other silent patrons do not seem to breathe. She has stayed outside with the horses and is afraid to go into the common room.
+- First line: “If she offers you supper, say you have already eaten.”
+- Stats: AC 11, HP 8, speed 30; STR 11, DEX 12, CON 12, INT 10, WIS 12, CHA 10. Animal Handling +3, Perception +3. Avoids combat; club +2 to hit, 1d4 bludgeoning.
 
 ## Tom Reed — abducted carpenter
 
 **Look:** split thumbnail, rope marks on his wrists. **Voice:** very quiet; panics when the wheel creaks.
 
-- Wants: to get to his sister and warn the others.
+- Wants: to warn the others and find his sister, not knowing she has already been assimilated. If told the truth, he is devastated but can help Elin get other villagers to safety.
 - Knows: four captives are in the Ossuary; their voices rose together.
 - Secret: Voss begged Tom to call him by his wife's pet name. Tom refused, and the thing under the mill said it anyway.
 - First line: “Don't answer when something says your name down there.”
@@ -69,7 +82,7 @@ She died six months ago of an ordinary illness and was buried in the present-day
 
 - Wants: all living things to merge; interprets grief as a fault to be corrected. It believes the living descendants owe themselves to it under the bargain made 107 years ago.
 - Knows: what the absorbed dead remembered and what infected villagers have spoken; not the private thoughts of uninfected heroes.
-- Secret: this organism is one node in an older network. Destroying it ends Greythorn's crisis, not necessarily all supernatural trouble.
+- Secret: this organism is one node in an older network; the Last Host is one of its human-shaped extensions. Destroying it ends Greythorn's crisis, not necessarily all supernatural trouble.
 - First line: “There is room. There has always been room.”
 - Bargain: promises companionship and the voices of the dead. Cannot restore the dead to life. Remembers offering its honey-coloured nourishing mushrooms in exchange for the famine volunteers joining its mycelium, and thinks their promise binds everyone who came after them; the surviving text does not establish that.
 - Full stats: [Choirheart](bestiary.md#choirheart).

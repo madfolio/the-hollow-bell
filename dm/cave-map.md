@@ -18,7 +18,7 @@
                         south road / flooded bridge
 ```
 
-The chapel graveyard lies directly behind the chapel (north side), enclosed by a low stone wall and a gate into the village square. Walking between village sites is a few minutes. Mill to quarry is 15 minutes uphill. There is no hidden requirement to reach a particular site first.
+The Last Candle has a main door onto the village lane, a common room with six tables, a hearth bearing the ancient inscription and a kitchen with an old root-tangled cellar passage. The stable stands beside the inn and Ena remains outside. The cellar passage is a narrow service way into the hillside roots, not a safe alternate entrance to the quarry. The chapel graveyard lies directly behind the chapel (north side), enclosed by a low stone wall and a gate into the village square. Walking between village sites is a few minutes. Mill to quarry is 15 minutes uphill. There is no hidden requirement to reach a particular site first.
 
 ## Tactical graveyard
 

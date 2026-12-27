@@ -27,6 +27,10 @@ These are story seeds, not fully statted adventures. Use the first one-shot's pa
 - The heroes can return to Greythorn to finish the job, if they want.
 - Odo can guide them across the flooded valley.
 
+### If a supper-bound hero was assimilated
+- If the group agreed to the supernatural-sleep outcome, the Iron Vigil knows of another bell whose ward may help retrieve a mind from the network. The sleeping hero can become the focus of a voluntary rescue adventure; agree whether the player plays a temporary hero or a replacement character.
+- If the Last Host survived an unsuccessful session, people on the high road report a travelling hostess offering supper to refugees. Use this only if players want a recurring antagonist.
+
 ### Recurring factions
 - **The Iron Vigil:** an order of bell founders and watchmen. Some sincerely protect people; others conceal the truth.
 - **The Wreath of Ash:** wandering healers who mistook the Mercy's voices for miracles.

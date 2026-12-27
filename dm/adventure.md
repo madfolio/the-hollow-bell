@@ -8,6 +8,8 @@
 
 Six months ago, Hester Voss died of an ordinary illness. Her grieving husband Abel, 52, heard an imitation of her voice beneath the quarry: the weakened seal had allowed roots to reach her grave. Four days ago, he raised the bell with the old quarry windlasses and took a small root fragment to his mill. His wife's voice was never her soul. The lifted bell now rings as the creature vibrates it from below. See [the canonical history and timeline](lore.md) for the full explanation.
 
+Mara Reed, the innkeeper of The Last Candle, is now an extension of the Mercy. She uses the same golden nourishing mushrooms that tempted the famine survivors, twisted into a magical hospitality pact. Travellers who eat her stew are marked for assimilation by dawn unless they solve the bell's riddle and restore the seal, or destroy the Choirheart. Refusing the meal avoids this separate curse, but the village remains in danger.
+
 Now each subterranean toll sends infected villagers towards the cave. At the fourth toll, the Mercy will open the stone watercourse into the village. Kill or silence its heart before that happens; rescue the captives if possible. The village can survive without defeating every monster.
 
 The horror is that the organism sincerely believes individuality is a disease. It remembers the dead and wants everyone to be together, forever. It believes the descendants of the famine survivors owe it their lives under the old bargain. This is its interpretation, not a rightful claim. The living are not obliged to honour it.
@@ -15,8 +17,8 @@ The horror is that the organism sincerely believes individuality is a disease. I
 ### Before play
 
 - Share only the [player briefing](../players/briefing.md) and [sheets](../players/characters.md). Each player picks one hero. Names/pronouns can change; motives are optional.
-- Ask what level of body horror, loss of loved ones, confinement and religious horror is welcome. Agree a pause signal. Fade to black whenever requested; describe atmosphere instead.
-- Set out a four-toll counter (four coins). Three tolls have already occurred on previous nights; tonight's counter is four **new** pulses. Do not confuse the two.
+- Ask what level of body horror, loss of loved ones, confinement, betrayal of hospitality, loss of identity and religious horror is welcome. Establish whether permanent character assimilation is acceptable as a bad ending. Agree a pause signal. Fade to black whenever requested; describe atmosphere instead.
+- Set out a four-toll counter (four coins). Three tolls have already occurred on previous nights; tonight's counter is four **new** major supernatural pulses. The distant sound at arrival and incidental echoes are atmospheric, not additional pulses.
 - Have [cast](cast.md), [bestiary](bestiary.md), [map](cave-map.md) and the [lore timeline](lore.md) open.
 - Give each hero 1 healing draught (action, heals 2d4+2 HP) and one ordinary torch in addition to listed gear. Maximum one short rest tonight; see clock.
 - Tell players that encounters can be escaped or negotiated, and reckless choices have consequences. Describe obvious dangers before demanding saves.
@@ -25,8 +27,8 @@ The horror is that the organism sincerely believes individuality is a disease. I
 
 | Table time | Scene | Aim |
 |---|---|---|
-| 0:00–0:15 | Arrival | Hook, first impossible event |
-| 0:15–0:55 | Village investigation and graveyard | Discover quarry, ward and Voss; first undead fight |
+| 0:00–0:25 | The Last Candle | Meeting, meal, curse and riddle |
+| 0:25–0:55 | Village investigation and graveyard | Discover quarry, ward and Voss; first undead fight |
 | 0:55–1:15 | Mill and causeway | Rescue, confrontation or chase |
 | 1:15–1:55 | Cave approach and Spore Nave | Spore hazard and famine dead; alternate route |
 | 1:55–2:05 | Break | Reset |
@@ -34,7 +36,7 @@ The horror is that the organism sincerely believes individuality is a disease. I
 | 2:35–3:25 | The bell chamber | Climax |
 | 3:25–3:40 | Escape and epilogue | Consequences, sequel hooks |
 
-Allow twenty minutes of slack for six players. The graveyard and Spore Nave are the two intended combat set pieces before the boss, each about 15–25 minutes. The mill confrontation and optional Ossuary skirmish are not additional mandatory fights. Use average monster damage and one initiative roll per monster type. If the group is behind schedule, let the dead retreat or be contained rather than adding more waves. **At 2:05 table time**, regardless of progress, give the nearest NPC a direct clue to the quickest path to the heart. At 2:45, start the finale. With only 3 hours, run the graveyard at its smaller specified size (or narrate the village barricading it), skip the mill fight (Voss escapes), omit the optional Ossuary skirmish, and use the Culvert or shorten the nave fight. Place the captives and seal clues in the cave's first dry chamber if necessary, then go straight to the heart.
+Allow twenty minutes of slack for six players. The graveyard and Spore Nave are the two intended combat set pieces before the boss, each about 15–25 minutes. The mill confrontation, optional innkeeper confrontation and optional Ossuary skirmish are not additional mandatory fights. Keep the inn scene to 20–25 minutes; never require the players to solve the full riddle immediately. If the group is short on time, Elin meets them outside the inn and offers her supplies there. Use average monster damage and one initiative roll per monster type. If the group is behind schedule, let the dead retreat or be contained rather than adding more waves. **At 2:05 table time**, regardless of progress, give the nearest NPC a direct clue to the quickest path to the heart. At 2:45, start the finale. With only 3 hours, run the graveyard at its smaller specified size (or narrate the village barricading it), skip the mill fight (Voss escapes), omit the optional Ossuary skirmish, and use the Culvert or shorten the nave fight. Place the captives and seal clues in the cave's first dry chamber if necessary, then go straight to the heart.
 
 ### Fourth-night pulse clock (in-world)
 
@@ -47,13 +49,76 @@ Start at 0/4. Tick once when the party first arrives at the quarry; once when th
 | 3 | The bell repeats names it has heard the heroes speak, in the borrowed voices of Greythorn's dead. |
 | 4 | The sluice cracks. A white stream enters the watercourse. If stopped later tonight, evacuation can still save many, but Greythorn cannot be safely inhabited until cleansed. |
 
-A destroyed heart or completed seal halts the clock. Continue until the party decides what to do about the captives and the village.
+A destroyed heart or completed seal halts the clock and breaks the [Supper-Bond](bestiary.md#the-supper-bond-homebrew). If anyone ate the innkeeper's stew, mark their names, track the same four pulses (no second clock), and tell them the extra consequence if the source remains active at dawn. Continue until the party decides what to do about the captives and the village.
 
 ## I. Greythorn at dusk
 
 > The road turns from mud to black slate. Greythorn stands in the valley like a village carved from wet ash. No smoke rises from the chimneys. Each door carries a little bundle of dried rowan and a strip of linen. A bell sounds somewhere far below your feet. A woman at the roadside looks up. “Tell me you heard that.”
 
-**Sister Elin Marsh**, village priest, offers 50 gp total from parish funds, food, shelter and whatever aid she can give if the adventurers find the missing and stop the bell. Their safest way out of the valley is a flooded bridge; they can leave if they wish, but the ferryman is missing and the river will not subside until dawn.
+A painted sign swings over the only house with lit windows: **The Last Candle**. The river has flooded the south road and the ferryman has vanished; the village offers the best available shelter until morning. Invite the adventurers to introduce themselves as they approach the inn. They may choose to go elsewhere, in which case run the alternative below.
+
+### Prologue: A supper at The Last Candle
+
+> The door opens before you knock. A woman, her hair braided with tiny white flowers, stands in the candlelight. The warmth is extraordinary after the freezing road. Somewhere behind her, a pot sings quietly over the fire.
+>
+> “Travellers! Come in. No one leaves my house hungry. Sit wherever you please. There is a place for everyone.”
+>
+> She serves a stew whose scent is unlike anything you have tasted: rich, earthy and comforting. Golden mushrooms glisten in the bowls. Behind her stand six painted figures on the chimney breast, three above ground and three descending into darkness. The woman smiles as though she has known you for years.
+
+**Mara Reed, the Last Host** ([NPC details](cast.md#mara-reed--the-last-host), [stats](bestiary.md#the-last-host)), is an alluring, ancient-feeling hostess who wears the real innkeeper's face and uses her memories. The real Mara surrendered herself to the colony two nights ago. The Mercy's extension is intelligent, manipulative and deeply convinced that it can end loneliness by absorbing everyone. She wants the party alive, marked, and eventually assimilated; she is neither a random killer nor an ally with bad judgement. She can pretend to be human, but no longer is.
+
+Let the players settle in, introduce their characters, ask about the village, inspect the room, and decline or accept the meal individually. Mara asks each guest's name, their reason for travelling, and what meal reminds them of home. The Mercy can only use what was said aloud or fragments it actually absorbed; it cannot read the heroes' thoughts. She offers a free meal, a dry bed and a story about the village's miraculous famine harvest.
+
+**Show the warnings before anyone eats:** every bowl has an old iron token stamped with a bell under its rim; tonight's guests sit too still and raise their spoons in perfect unison. At the hearth is the faded inscription *“What is yours cannot be given away by hunger alone.”* Allow DC 12 Insight to notice Mara watching the guests instead of eating, DC 12 Arcana or Religion to recognize a supernatural hospitality rite, or Detect Magic to reveal a binding aura around the bowls. Anyone who examines the food closely sees the odd golden filaments moving against the steam. A useful inspection succeeds in warning them even on a failed check, though a failed check doesn't reveal why.
+
+**The supper:** anyone who willingly takes a mouthful receives a [Supper-Bond](bestiary.md#the-supper-bond-homebrew) (not White Bloom, no HP damage, no involuntary saving throw). It is a completely fictional curse; do not describe how to prepare or administer it. At once the eater notices a tiny golden thread beneath their fingernail and hears their name spoken from an empty seat. The food is delicious precisely because the Mercy remembers the comfort and nourishment it offered during the famine. Do not narrate that a character eats, drinks or accepts a bargain without their player's choice.
+
+Once the guests have made their choices, Mara puts down her ladle, and every candle flickers at once.
+
+> “You have shared my table. So did the people of this valley, when their children were starving. The bargain was never forgiven. You will feel four great tolls before morning. At dawn, if you have not broken its promise, there will be no difference between you and I.”
+>
+> She lays a small iron token on the table.
+>
+> “There is a way out, of course. The old law of the hearth insists I tell you.”
+
+If nobody eats, replace the first line with: “Wisely done. Others shared my table when their children were starving. They are still here, in one way or another.” She still reveals the riddle to taunt the unbound heroes and steer them to the quarry. If some ate, address only those characters as bound, not the whole party. Do not imply that Elin or the remaining ordinary villagers are bound simply by living here.
+
+#### The riddle of the bell
+
+Give the group the [riddle handout](handouts.md#handout-the-riddle-of-the-bell) and read:
+
+> I am the first thing you are given,  
+> Yet knowing me need not give you away.
+>
+> I leave you when you speak,  
+> Yet I return with every living moment.
+>
+> I am what waits when the bell is still,  
+> Neither voice nor echo can live in me.
+>
+> Find all three beneath the stone;  
+> Give them back their ancient place,  
+> And what was eaten shall not claim you.
+
+**DM answer:** Name, Breath, Silence. These are the three original binding oaths, not ingredients, magical keys or answers to three ability checks. The final instruction is to reaffirm the oaths at the old bell and lower it into its cradle. Solving the riddle means recognizing all three words; speaking the answers aloud alone does not end the pact. A successful seal breaks it. Destroying the source (including by dropping the bell) also breaks it, as the power enforcing it ceases.
+
+Why Mara offers the clues: the original priest's ward still echoes in an old hearth-law of hospitality carved above the inn's fire. The colony can coerce or deceive, but an invited supper carries a genuine release clause. Mara expects her guests to despair and fail; she cannot rescind the words once the meal is accepted. The Mercy has learned to imitate humans, not to understand or outwit the ancient ward on its own.
+
+**Hints, freely available:**
+- If stuck, give them the chimney painting and the three faint words on the iron token's back: a scratched initial N, B, S. A player may use DC 12 Religion or History for one additional clue, never to gate progress.
+- Mara repeats each relevant line on request, or deliberately offers a wrong answer such as “obedience.” Her false answer does nothing.
+- Elin's warding verse in the chapel explicitly names Name, Breath and Silence. The Ossuary holds another copy. Once the players learn the three words from either source, mark the riddle solved even if they could not solve it unaided. In the final chamber the plates are labelled, and their inscription gives the release clauses.
+- If the party bypasses the inn entirely, stable hand Ena points out the riddle scratched into a fallen inn sign token outside the chapel. They can proceed without the bond. If Mara flees or dies, the same handout is carved into the hearth and the token lies on the table.
+
+**What Mara will say:** the old bell is hidden in the quarry; Abel Voss “heard someone he loved”; she presses the party to visit him so he can take them below. On further questioning she boasts that the golden harvest saved Greythorn and calls the transformation a mercy. A DC 12 Insight check reveals that the missing Tom's name brings a strange smile, not fear. She lies about knowing where he is, but Ena has witnessed the truth.
+
+**If they attack:** Mara gives a warning and backs into the kitchen, her skin unraveling into pale fungal filaments. She fights only if cornered; use her stat block. The false patrons are inert extensions, not additional combatants. At half HP or after two rounds, she tries to withdraw through the root-tangled cellar (disengages, then escapes if not blocked). If killed she collapses into mycelium; this does not destroy the distant Choirheart or remove a bond already accepted. The riddle and clue remain available. Do not turn this into a mandatory extra set-piece fight.
+
+**If they leave or refuse:** The door is not locked, and innocent guests are free to leave. An unbound group can investigate because Elin needs help and the village is endangered. A bound hero can leave the inn or valley, but distance alone cannot break the supernatural link before dawn. Do not use the curse to take away control of a character during the adventure. Mara does not accompany or pursue them.
+
+### Outside the inn: Elin's appeal
+
+**Sister Elin Marsh**, the village priest, intercepts the party as they leave the inn (or meets them in the square if they bypass it). She offers 50 gp total from parish funds, food, shelter and whatever aid she can give if the adventurers find the missing and stop the bell. If a hero is marked, she recognizes the old vow and promises they can resist it until dawn; she explains the three-oath ward and the same four-pulse deadline. Her sanctuary offers safe ordinary food, but she cannot permanently break the supper curse.
 
 A man crosses the village square carrying a candle upside-down. He stands still in front of the dry well, whispers “I know where you sleep,” and collapses. Examining him reveals a branching white mark beneath his tongue. He breathes, but cannot be woken. The well water smells of wet wool. Don't roll initiative here unless someone deliberately attacks.
 
@@ -66,11 +131,11 @@ Essential information is free when players actually inspect the relevant locatio
 | Place | What players learn without a check | Successful check |
 |---|---|---|
 | Chapel and bell archive | Old burial quarry north of village; the seal was the original iron funeral bell with its clapper removed and three binding chains. A painted famine memorial shows baskets of golden mushrooms, called the Mercy's harvest. Elin produces the [warding verse](handouts.md#handout-the-warding-verse). | DC 12 Religion or History: the three clauses match three iron bindings in the heart chamber; the old ward is usable by anyone. Searching the old famine accounts reveals the [bargain fragment](handouts.md#handout-the-famine-record), without another check. |
-| Inn, The Last Candle | Mara Reed heard her missing brother Tom's voice calling from the mill race. Voss ordered a cart and lantern from the inn yesterday. | DC 12 Insight: she fears Voss, not the adventurers. She gives a spare oil flask and tells them the mill has a hidden cellar door. |
+| Inn, The Last Candle | Stable hand Ena Pike (outside by the inn's stable, not assimilated) saw Voss order a cart and lantern, and heard Tom calling from the mill race. She tells the party about its hidden cellar door. Mara's riddle is available at the hearth or on the iron token. | DC 12 Insight: Ena is terrified of Mara's transformation; reassurance earns a spare oil flask and her account of the inn's sudden change. No check is needed to find the mill. |
 | Abandoned Thomas house | A trail of white dust leads to the mill. In a diary, Thomas describes hearing the dead speaking from a crack by the old quarry. | DC 13 Investigation: a sketch shows a dry bypass around the Spore Nave. Mark it on the map. |
 | Well and infirmary | The unconscious villager carries the same strange mark as a second patient. Elin notes the dust reacts to the ringing. | DC 12 Medicine or Nature: identify the supernatural infection; rinsing and covering a face with warded cloth helps. Hand out the spore rules aloud as soon as they meet the hazard. |
 
-**Clue redundancy:** The route to the quarry is known by Elin, Mara, the tracks and the diary. The verse is duplicated in the Ossuary. The heart's weakness is inscribed on the iron bindings themselves. The party can complete the adventure if they miss any single clue.
+**Clue redundancy:** The route to the quarry is known by Elin, the Last Host, Ena, the tracks and the diary. The verse is duplicated in the Ossuary. The heart's weakness is inscribed on the iron bindings themselves. The party can complete the adventure if they miss any single clue.
 
 **Gear at the chapel:** Elin supplies six reusable ward-cloths (see [hazard rules](bestiary.md#supernatural-spores-homebrew)), a pouch of consecrated chalk sufficient to mark three bindings, a lantern, and three separate consecrated treatment doses (see the hazard rules). A DC 12 Persuasion check or a convincing plan earns two extra healing draughts for the group.
 
@@ -166,13 +231,13 @@ See [map](cave-map.md) for positions. The creature emerging from below is the **
 
 Roll initiative if hostilities begin or a hero approaches a binding. Pulse 3 occurs on arrival.
 
-**Three victory paths** (describe all visible targets and bindings; players can improvise):
+**Three victory paths** (describe all visible targets and bindings; players can improvise). All three end the Supper-Bond as well as the main threat. The inscribed plates explicitly provide the riddle's three answers, so bound heroes can still complete the ancient test even if they struggled with the riddle at the inn:
 
 1. **Kill the Choirheart.** Its HP, actions, and spores are in the [bestiary](bestiary.md#choirheart). When defeated, its root shrivels, the bell stops and infection stops progressing. The source is destroyed.
 2. **Reseal the bell.** Any hero adjacent to a plate spends one action to chalk it and speak its corresponding line. With the verse/diagram known, no check is needed. Otherwise DC 13 Religion, Arcana or an appropriate tool check; failure consumes the action but reveals the line, so the next attempt automatically succeeds. No need to speak at actual table if a player prefers. Name, Breath and Silence can be completed in any order, by separate characters or one character over rounds. Each success blights a boss ability (see stat block) and magically releases the corresponding windlass catch under controlled tension; when all three are marked, the bell descends into its cradle and seals the Choirheart. Plates are not enemies; attacks don't erase marks. Heroes can hit the monster while others work on the ritual.
 3. **Bring the bell down by force.** Each of the three raised-position catches (sacrificial links in the chain assemblies, not the bedrock anchors) can be attacked (AC 15, 12 HP, immune poison/psychic) or forced open using the adjacent windlass with an action and DC 14 Athletics or thieves' tools. The first and second releases have the same effect as sealing their corresponding plates: the tilted bell physically constrains the growth. Mixing ritual and forced releases is valid. When all three bindings are marked or released, at least one reaffirmed oath guides the descent; when the bell seats, the intact anchored chains conduct the restored ward to all three bindings; use the reseal ending. If all three were forced, the unchecked bell drops, crushing the heart but fracturing the cradle. A rush of water initiates the escape complication below.
 
-**Round limit:** At the end of round 5, if the party has not stopped the creature, advance pulse 4. There is no automatic party death or unwinnable state; stop the source now and consider evacuation.
+**Round limit:** At the end of round 5, if the party has not stopped the creature, advance pulse 4. Apply the Supper-Bond's brief restraint only to bound heroes who have not recognized the riddle's answers, as described in the hazard rules. There is no automatic party death or unwinnable state on pulse 4; they have until dawn to break the link. Stop the source now and consider evacuation.
 
 **Voss:** If he was persuaded to help, he appears at the chamber entrance and uses his first safe action to complete one indicated binding (the DM picks an unoccupied one). If he went hostile, he instead watches from the entrance, horrified by his wife's voice; an appeal and DC 13 Persuasion switches him to helping on his next turn. If dead or elsewhere, no effect.
 
@@ -180,12 +245,12 @@ Roll initiative if hostilities begin or a hero approaches a binding. Pulse 3 occ
 
 ## IV. Escape and endings (10–20 min)
 
-Once stopped, spores go inert, remote animated corpses collapse as their roots lose the Choirheart's control, and any current infection can be treated. Neither destroying nor resealing the heart restores the dead to life; surviving infected villagers remain recoverable. If the cradle fractured, run a quick group escape challenge: each hero describes helping someone or navigating the flooding passage. DC 12 Athletics, Acrobatics, Survival or another plausible skill. If at least half succeed, everyone reaches the mouth safely. Otherwise everyone reaches the mouth but each failing character takes 1d6 bludgeoning damage (never target stable captives; a hero at 0 HP may be carried). Let a clever use of rope/flight/magic count as success.
+Once stopped, spores go inert, remote animated corpses collapse as their roots lose the Choirheart's control, the Supper-Bond disappears from all surviving marked heroes, and any current infection can be treated. If the Last Host remained active, she collapses into inert fungal growth in the inn. The real Mara cannot be restored by the seal. Neither destroying nor resealing the heart restores the dead to life; surviving infected villagers remain recoverable. If the cradle fractured, run a quick group escape challenge: each hero describes helping someone or navigating the flooding passage. DC 12 Athletics, Acrobatics, Survival or another plausible skill. If at least half succeed, everyone reaches the mouth safely. Otherwise everyone reaches the mouth but each failing character takes 1d6 bludgeoning damage (never target stable captives; a hero at 0 HP may be carried). Let a clever use of rope/flight/magic count as success.
 
 - **Heart destroyed, clock under four:** Dawn breaks over Greythorn. The village can live. Elin rings the smaller replacement chapel bell once, and this time it is only a bell.
 - **Heart sealed:** The village survives; a watch must guard the quarry. The root cannot speak tonight, but its whispers may return in another generation. Ask who takes responsibility for the seal.
 - **Fourth pulse occurred:** The source may be stopped, but the village water is unsafe within the fiction. Elin leads the villagers to the high road. Each freed captive survives; the homes must remain abandoned until cleansed.
-- **Party flees/source remains active:** A grim failure with survivors; choose who gets evacuated, and whether to warn the next town. Don't punish the players with a compulsory sequel.
+- **Party flees/source remains active:** A grim failure with survivors; choose who gets evacuated, and whether to warn the next town. Bound heroes who never broke their link are taken into the Mercy when dawn breaks (only narrate this in the epilogue, after their final decisions). If permanent PC loss was not agreed at the start, they instead fall into a deep supernatural sleep, their minds joined to the colony; a later rescue is possible. Unbound heroes can escape and need not be compelled to continue. Don't punish the players with a compulsory sequel.
 - **Unsettling last image (optional):** The next morning, a distant chapel bell tolls twice. A survivor says it has never had a bell.
 
 Reward 50 gp total, sanctuary, and gratitude if the village was saved. For a continuing campaign, level all survivors to 4, regardless of which justified outcome they chose. Record the outcome in [Beyond the Bell](extensions.md). Ask each player one question: what did their hero leave in the dark, willingly or otherwise?
