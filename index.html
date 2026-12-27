@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171512">
+<meta name="description" content="The Hollow Bell: an illustrated folk-horror D&amp;D 5e one-shot for 3–6 level-three adventurers. One evening in Greythorn.">
+<meta property="og:title" content="The Hollow Bell">
+<meta property="og:description" content="No one leaves The Wheatsheaf hungry. A folk-horror D&amp;D adventure for one evening.">
+<meta property="og:type" content="website">
+<title>The Hollow Bell — A folk-horror adventure</title>
+<style>
+:root{color-scheme:dark;--bg:#141310;--paper:#e8dcc3;--muted:#bcb09a;--gold:#d6ad69;--rule:#4b4032;--panel:#201c17;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:1rem}body{margin:0;background:var(--bg);color:var(--paper);font:16px/1.6 var(--sans)}a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:5px}a:hover{color:#fff1ce}img{display:block;max-width:100%}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1}button,summary{font:inherit}.skip{position:absolute;left:16px;top:-100px;z-index:10;background:var(--paper);color:var(--bg);padding:8px 16px}.skip:focus{top:10px}
+.wrap{width:min(1180px,calc(100% - 72px));margin-inline:auto}
+.hero{position:relative;isolation:isolate;min-height:720px;display:flex;flex-direction:column;overflow:hidden;background:#161411}
+.hero-image{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:62% 48%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(17,15,13,.97) 0%,rgba(17,15,13,.89) 26%,rgba(17,15,13,.57) 51%,rgba(17,15,13,.04) 100%),linear-gradient(0deg,var(--bg),transparent 27%),linear-gradient(180deg,rgba(13,12,10,.55),transparent 26%)}
+header{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:26px 0;border-bottom:1px solid #d4b69430}.wordmark{font:22px var(--serif);letter-spacing:.025em;color:#f5e6ca}.nav{display:flex;gap:26px;align-items:center;font-size:13px;color:#eee2cf}.nav a{white-space:nowrap}
+.hero-inner{padding:91px 0 75px;display:flex;flex:1;align-items:center}.hero-copy{max-width:650px}.kicker{font-size:12px;letter-spacing:.21em;text-transform:uppercase;color:var(--gold);font-weight:650;margin-bottom:17px}.hero h1{font-size:clamp(66px,9.1vw,135px);letter-spacing:-.052em;line-height:.84;color:#f7ebd0;text-shadow:0 5px 40px #0d0b08}.hero h1 span{display:block;font-size:.61em;letter-spacing:-.035em;line-height:1.1}.tagline{margin-top:29px;font:italic clamp(19px,2.3vw,27px)/1.35 var(--serif);color:#f2d39a}.lede{max-width:500px;margin-top:20px;font-size:16px;line-height:1.7;color:#e6dcc9}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:11px 19px;font-size:13px;font-weight:650;letter-spacing:.02em;border:1px solid #a6814c;transition:background .18s,color .18s,border-color .18s}.btn.primary{background:#d6ad69;color:#1c170f;border-color:#d6ad69}.btn.primary:hover{background:#f0ca87;color:#1c170f}.btn.secondary{background:#1714109c;color:#f0dec1}.btn.secondary:hover{border-color:#efd49f;background:#2f251a}.btn .arrow{font-size:16px;line-height:1}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);padding:0 0 28px;gap:0;position:relative}.stat{padding:14px 24px;border-top:1px solid #aa936964;border-right:1px solid #aa93694a;display:flex;flex-direction:column;gap:2px}.stat:first-child{padding-left:0}.stat:last-child{border-right:0}.stat strong{font:23px/1.4 var(--serif);color:#efddbb}.stat span{font-size:12px;color:var(--muted);letter-spacing:.015em}
+main{padding-bottom:60px}.section{padding:74px 0;border-top:1px solid var(--rule)}.section h2{font-size:clamp(36px,4.3vw,57px);color:#f2e4ca;letter-spacing:-.03em}.section-copy{color:var(--muted);max-width:590px;margin-top:12px}.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:66px;align-items:center}.opening-art{position:relative;border:1px solid var(--rule);background:var(--panel)}.opening-art img{aspect-ratio:16/10;object-fit:cover}.opening-art figcaption{padding:12px 16px;color:#bfb39b;font-size:12px;border-top:1px solid var(--rule)}figure{margin:0}.opening-copy p{color:var(--muted);margin-top:20px}.opening-copy a{display:inline-flex;margin-top:22px;color:var(--gold);font-weight:650;font-size:14px;border-bottom:1px solid #846b43;padding-bottom:3px}.opening-copy a:hover{color:#f7dba5}
+.section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:28px}.section-head .btn{flex-shrink:0}.characters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.character{display:flex;flex-direction:column;background:var(--panel);border:1px solid #4c3d2e;overflow:hidden;transition:border-color .18s,transform .18s}.character:hover{border-color:#c39a59;transform:translateY(-3px)}.character img{width:100%;aspect-ratio:1.44;object-fit:cover;object-position:center 38%;border-bottom:1px solid var(--rule)}.character-body{padding:19px 20px 18px;display:grid;gap:5px;flex:1}.character-class{font-size:10px;text-transform:uppercase;letter-spacing:.18em;font-weight:650;color:var(--gold)}.character h3{font-size:26px;color:#f4e3c9}.character-footer{border-top:1px solid var(--rule);margin-top:10px;padding-top:11px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px;color:#c7b89c}.character-footer .sheet{color:var(--gold);font-size:13px;font-weight:600}
+.dm{border:1px solid var(--rule);background:linear-gradient(110deg,#231d16,#1c1914);padding:27px 32px}.dm summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:20px;cursor:pointer}.dm summary::-webkit-details-marker{display:none}.dm summary:after{content:"+";color:var(--gold);font-size:28px;line-height:1;font-weight:300}.dm[open] summary:after{content:"−"}.dm h2{font-size:33px}.dm .warning{display:block;margin-top:7px;color:#cfaa79;font-size:13px}.dm-links{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:0 28px;border-top:1px solid var(--rule)}.dm-links a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid var(--rule);font-size:14px}.dm-links a span{color:var(--gold)}.dm-links p{grid-column:1/-1;font-size:13px;color:var(--muted);margin:15px 0 0}
+footer{border-top:1px solid var(--rule);padding:25px 0 36px;color:var(--muted);font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.footer-inner a{color:var(--gold)}
+@media(max-width:820px){.wrap{width:calc(100% - 40px)}.hero{min-height:670px}.hero-inner{padding:80px 0 48px}.nav{gap:15px;font-size:12px}.intro-grid{gap:28px}.section{padding:52px 0}.characters{gap:12px}.character h3{font-size:21px}.character-body{padding:15px}.character-footer{font-size:11px}.character-footer .sheet{font-size:11px}.stat{padding:14px 13px}.stat strong{font-size:20px}}
+@media(max-width:600px){.wrap{width:calc(100% - 32px)}header{padding:19px 0;gap:14px}.wordmark{font-size:19px}.nav{gap:13px}.nav a:first-child{display:none}.hero{min-height:0}.hero-image{object-position:66% center}.hero::after{background:linear-gradient(90deg,rgba(17,15,13,.9) 0%,rgba(17,15,13,.72) 50%,rgba(17,15,13,.33)),linear-gradient(0deg,var(--bg),transparent 42%),linear-gradient(180deg,rgba(13,12,10,.58),transparent 26%)}.hero-inner{padding:74px 0 43px}.hero h1{font-size:clamp(61px,15vw,92px)}.hero .tagline{margin-top:22px;font-size:21px}.hero .lede{font-size:14px;line-height:1.7;margin-top:16px}.actions{margin-top:22px;gap:9px}.btn{padding:10px 13px;font-size:12px;min-height:44px}.stats{grid-template-columns:1fr 1fr;padding-bottom:24px}.stat{padding:12px 14px}.stat:nth-child(odd){padding-left:0}.stat:nth-child(even){border-right:0}.stat strong{font-size:20px}.stat span{font-size:11px}.section{padding:39px 0}.intro-grid{grid-template-columns:1fr;gap:23px}.opening-art{order:2}.section-head{display:block;margin-bottom:22px}.section-head .btn{margin-top:18px}.characters{grid-template-columns:1fr 1fr;gap:11px}.character img{aspect-ratio:1.03;object-position:50% 35%}.character-body{padding:11px 10px}.character h3{font-size:20px}.character-class{font-size:9px;letter-spacing:.09em}.character-footer{flex-wrap:wrap;gap:4px;margin-top:6px;padding-top:8px}.character-footer .sheet{font-size:11px}.dm{padding:21px 18px}.dm h2{font-size:29px}.dm-links{grid-template-columns:1fr}.dm-links a{font-size:13px}.section-copy,.opening-copy p{font-size:14px}main{padding-bottom:38px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.character{transition:none}.character:hover{transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<section class="hero" aria-labelledby="title">
+<img class="hero-image" src="dm/images/scenes/greythorn.jpg" alt="Rain falls over a remote stone village with a warmly lit inn and an old church." fetchpriority="high">
+<header class="wrap">
+<a class="wordmark" href="#title">The Hollow Bell</a>
+<nav class="nav" aria-label="Main navigation"><a href="#premise">The village</a><a href="#characters">Characters</a><a href="#dm">For the DM</a></nav>
+</header>
+<div class="hero-inner wrap">
+<div class="hero-copy">
+<p class="kicker">An illustrated folk-horror adventure</p>
+<h1 id="title"><span>The</span>Hollow Bell</h1>
+<p class="tagline">No one leaves The Wheatsheaf hungry.</p>
+<p class="lede">Winter has cut Greythorn off from the world. For three nights a bell has sounded beneath the old quarry. You arrive on the fourth night, and the only welcoming light burns at an inn.</p>
+<div class="actions"><a class="btn primary" href="https://github.com/madfolio/the-hollow-bell/blob/main/players/briefing.md">Read the player briefing <span class="arrow" aria-hidden="true">→</span></a><a class="btn secondary" href="#characters">Choose your character</a></div>
+</div>
+</div>
+<div class="stats wrap" aria-label="Adventure details">
+<div class="stat"><strong>3–6 players</strong><span>Six ready-to-play heroes</span></div>
+<div class="stat"><strong>Level 3</strong><span>Start with a character sheet</span></div>
+<div class="stat"><strong>One evening</strong><span>Approx. four hours</span></div>
+<div class="stat"><strong>5e (2014)</strong><span>Original folk-horror setting</span></div>
+</div>
+</section>
+<main class="wrap" id="main">
+<section id="premise" class="section intro-grid" aria-labelledby="premise-title">
+<div class="opening-copy">
+<h2 id="premise-title">Welcome to Greythorn.</h2>
+<p>The road has washed away. The villagers speak in whispers. Somewhere beneath the frozen valley, an old bell rings without a visible hand to toll it.</p>
+<p>Find shelter, investigate the village and decide whom to trust. Bring your dice, your companions, and a willingness to explore. Not every danger can be defeated with a sword.</p>
+<a href="https://github.com/madfolio/the-hollow-bell/blob/main/players/briefing.md">Your introduction to the adventure &nbsp; →</a>
+</div>
+<figure class="opening-art"><img src="dm/images/scenes/wheatsheaf.jpg" alt="The innkeeper holds out a bowl of golden mushroom stew by a roaring fire." loading="lazy"><figcaption>The Wheatsheaf Inn, Greythorn.</figcaption></figure>
+</section>
+<section id="characters" class="section" aria-labelledby="character-title">
+<div class="section-head"><div><h2 id="character-title">Choose your adventurer.</h2><p class="section-copy">Six original characters, each with a connection to Greythorn. Select a sheet to find your own reason for coming to the village.</p></div><a class="btn secondary" href="players/character-sheets.pdf">Print all six sheets (PDF) <span aria-hidden="true">↓</span></a></div>
+<div class="characters">
+<a class="character" href="https://github.com/madfolio/the-hollow-bell/blob/main/players/characters/cleric.md"><img src="players/images/portraits/cleric.jpg" alt="Agnes Wick" loading="lazy"><div class="character-body"><span class="character-class">Cleric · Life Domain</span><h3>Agnes Wick</h3><div class="character-footer"><span>AC 18 · HP 24</span><span class="sheet">View sheet →</span></div></div></a>
+<a class="character" href="https://github.com/madfolio/the-hollow-bell/blob/main/players/characters/fighter.md"><img src="players/images/portraits/fighter.jpg" alt="Rowan Blackwood" loading="lazy"><div class="character-body"><span class="character-class">Fighter · Battle Master</span><h3>Rowan Blackwood</h3><div class="character-footer"><span>AC 19 · HP 28</span><span class="sheet">View sheet →</span></div></div></a>
+<a class="character" href="https://github.com/madfolio/the-hollow-bell/blob/main/players/characters/rogue.md"><img src="players/images/portraits/rogue.jpg" alt="Nell Rook" loading="lazy"><div class="character-body"><span class="character-class">Rogue · Thief</span><h3>Nell Rook</h3><div class="character-footer"><span>AC 15 · HP 24</span><span class="sheet">View sheet →</span></div></div></a>
+<a class="character" href="https://github.com/madfolio/the-hollow-bell/blob/main/players/characters/paladin.md"><img src="players/images/portraits/paladin.jpg" alt="Sir Idren Thorn" loading="lazy"><div class="character-body"><span class="character-class">Paladin · Devotion</span><h3>Sir Idren Thorn</h3><div class="character-footer"><span>AC 18 · HP 28</span><span class="sheet">View sheet →</span></div></div></a>
+<a class="character" href="https://github.com/madfolio/the-hollow-bell/blob/main/players/characters/wizard.md"><img src="players/images/portraits/wizard.jpg" alt="Merrin Ash" loading="lazy"><div class="character-body"><span class="character-class">Wizard · Evocation</span><h3>Merrin Ash</h3><div class="character-footer"><span>AC 12 · HP 20</span><span class="sheet">View sheet →</span></div></div></a>
+<a class="character" href="https://github.com/madfolio/the-hollow-bell/blob/main/players/characters/ranger.md"><img src="players/images/portraits/ranger.jpg" alt="Bram Fen" loading="lazy"><div class="character-body"><span class="character-class">Ranger · Hunter</span><h3>Bram Fen</h3><div class="character-footer"><span>AC 15 · HP 28</span><span class="sheet">View sheet →</span></div></div></a>
+</div>
+</section>
+<section id="dm" aria-label="Dungeon Master resources">
+<details class="dm">
+<summary><div><h2>Behind the screen</h2><span class="warning">DM resources · Major spoilers beyond this point.</span></div></summary>
+<div class="dm-links">
+<a href="https://github.com/madfolio/the-hollow-bell/blob/main/dm/story-notes.md">Story at a glance <span>→</span></a>
+<a href="https://github.com/madfolio/the-hollow-bell/blob/main/dm/adventure.md">Full illustrated adventure <span>→</span></a>
+<a href="https://github.com/madfolio/the-hollow-bell/blob/main/dm/running-guide.md">Running guide and tracker <span>→</span></a>
+<a href="dm/at-table.pdf">At-table reference (PDF) <span>↓</span></a>
+<a href="dm/finale-reference.pdf">Finale round guide and cards (PDF) <span>↓</span></a>
+<a href="https://github.com/madfolio/the-hollow-bell/blob/main/dm/bestiary.md">Creatures and hazards <span>→</span></a>
+<a href="https://github.com/madfolio/the-hollow-bell/blob/main/dm/cave-map.md">Maps and encounter layouts <span>→</span></a>
+<a href="https://github.com/madfolio/the-hollow-bell/blob/main/dm/handouts/README.md">Individual discovery handouts <span>→</span></a>
+<a href="dm/handouts/greythorn-handouts.pdf">Print discovery handouts (PDF) <span>↓</span></a>
+<a href="https://github.com/madfolio/the-hollow-bell/blob/main/dm/extensions.md">Continue the campaign <span>→</span></a>
+<p>Set boundaries for horror with your group before play. The material includes supernatural dread, fictional infection, body horror, grief and loss of identity.</p>
+</div>
+</details>
+</section>
+</main>
+<footer><div class="wrap footer-inner"><span>The Hollow Bell · Version 1.8 · An original homebrew adventure compatible with D&amp;D 5e (2014).</span><a href="https://github.com/madfolio/the-hollow-bell">View the GitHub repository (spoilers) →</a></div></footer>
+</body>
+</html>
