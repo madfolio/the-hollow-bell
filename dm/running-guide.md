@@ -1,6 +1,6 @@
 # DM running guide — The Hollow Bell 1.6
 
-Keep this beside the [adventure](adventure.md). Full [lore](lore.md), [hazards and stats](bestiary.md), [handouts](handouts.md), [maps](cave-map.md).
+Keep this beside the [adventure](adventure.md). If you need the narrative rather than rules, use [story at a glance](story-notes.md). Full [lore](lore.md), [hazards and stats](bestiary.md), [handouts](handouts.md), [maps](cave-map.md).
 
 ## Start of session
 

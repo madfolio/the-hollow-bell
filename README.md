@@ -7,6 +7,7 @@ Black winter rain has cut off the upland village of Greythorn. For three nights 
 ## Start here
 
 **DM only — contains spoilers.**
+- [Story at a glance — DM notes](dm/story-notes.md) — concise plot, likely scene progression and possible resolutions; read this first.
 - [DM running guide](dm/running-guide.md) — one-page-style session tracker, clock and combat reference.
 - [Run the illustrated adventure](dm/adventure.md) — scene-by-scene story, clues, decisions, encounters and endings.
 - [The Long Hunger: canonical lore](dm/lore.md) — the 107-year-old famine, the gift and false debt, the bell's construction, the binding oaths and Voss's timeline.

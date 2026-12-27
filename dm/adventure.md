@@ -10,7 +10,7 @@ Abel Voss, 52, knowingly raised the bell four days ago because it copied his dea
 
 The heroes begin at the inn, where the Mercy offers the golden harvest anew. Anyone who chooses to eat is bound by a curse. Four major tolls mark its spread; at the fourth, it breaches the village watercourse. The party must solve the three-part riddle and cooperate to reseal the bell. Brutally destroying the Choirheart is possible but extremely dangerous, and releases a catastrophic spore cloud. The Mercy sincerely believes individuality causes grief and wants to end it. Every assimilated person adds to its shared intelligence.
 
-See [canonical lore](lore.md) for the agreed history and [the DM running guide](running-guide.md) for the one-page-style encounter/clock reference.
+For a spoiler-filled bullet-point overview of the whole plot and possible endings, read [story at a glance](story-notes.md). See [canonical lore](lore.md) for the agreed history and [the DM running guide](running-guide.md) for the one-page-style encounter/clock reference.
 
 ## Before play
 
