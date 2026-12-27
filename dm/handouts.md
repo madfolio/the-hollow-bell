@@ -1,6 +1,6 @@
 # Printable discovery handouts
 
-Give each piece only when it is discovered. These slips are meant to be cut apart or read aloud.
+Give each piece only when it is discovered. These slips are meant to be cut apart or read aloud. [Print the complete aged handout pack](handouts/greythorn-handouts.pdf) or send individual **player-safe** files from the [discovery index](handouts/README.md) only at the appropriate reveal. Do not share this DM page or the entire pack with players in advance.
 
 ## Handout: the riddle of the bell
 
@@ -48,7 +48,7 @@ Give each piece only when it is discovered. These slips are meant to be cut apar
 >
 > I blessed the hearths of our village. Let no enchanted meal hold its guest without a true way home.
 >
-> I removed the clapper from our old bell. We swore the three oaths and lowered it across the breach. Let no child of ours mistake such mercy for kindness.
+> I blessed the bread that we freely shared and marked each iron plate with its crumbs; the consecrated chalk also carried the blessing. I removed the clapper from our old bell. We swore the three oaths and lowered it across the breach. Let no child of ours mistake such mercy for kindness.
 >
 > — The priest's account, 107 years ago
 
@@ -96,7 +96,7 @@ Give each piece only when it is discovered. These slips are meant to be cut apar
 >
 > Tom saw me taking the others. The voice wants him held at the mill. Mara went to it willingly, believing she could buy his freedom. He is to stay until she has fed the next guests.
 >
-> The root beneath her hearth keeps her obedient. She can withdraw the vital filaments only if she believes Tom is safe. If the heart stops first, she will fall unconscious and the slack filaments can be cut; someone must care for her. Tell her nothing of her brother. She must believe he is still in our hands. Its strength draws through her anchor; cutting it will starve the heart of part of its power.
+> The root beneath her hearth keeps her obedient. I believe her taken beyond recall; if pressed I may let Tom go. His return might quiet their questions. She can withdraw the vital filaments only if she believes Tom is safe. If the heart stops first, she will fall unconscious and the slack filaments can be cut; someone must care for her. Tell her nothing of her brother. She must believe he is still in our hands. Its strength draws through her anchor; killing her leaves the stored power intact. Only her own withdrawal and the cutting of the exposed knot will starve the heart of part of its power.
 >
 > One man can wind it up; two hands must renew each oath as the weight lowers. First windlass: the Name plate takes the first load. Next shut the breathing vent before the second windlass moves. The last brake is linked to the bell's rim.
 
@@ -112,9 +112,10 @@ Give each piece only when it is discovered. These slips are meant to be cut apar
   oath + windlass   [stone bed]     shutter + windlass
 ```
 
+> Crumble the sacramental bread upon each plate, or mark it with blessed chalk.
 > One voice names itself, another takes the load.
 > One closes the living vent, another takes the load.
 > One stills the iron, another takes the load.
 > Only in this order shall the bell seat safely.
 >
-> The raised catches are behind hinged iron guards. Break the exposed catches without the vows, and the breath of the deep shall escape.
+> The raised catches are behind hinged iron guards. Break the exposed catches without the vows, and the breath of the deep shall escape unless its swelling sac and every outlet are securely contained.

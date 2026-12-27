@@ -9,12 +9,13 @@ Black winter rain has cut off the upland village of Greythorn. For three nights 
 **DM only — contains spoilers.**
 - [Story at a glance — DM notes](dm/story-notes.md) — concise plot, likely scene progression and possible resolutions; read this first.
 - [At-table quick reference](dm/at-table.md) — scene/clue/combat lookup; [two-sided printable PDF](dm/at-table.pdf).
+- [Finale round guide and phase cards](dm/finale-reference.md) — [printable four-page PDF](dm/finale-reference.pdf).
 - [DM running guide](dm/running-guide.md) — session tracker, clock and combat reference.
 - [Run the illustrated adventure](dm/adventure.md) — scene-by-scene story, clues, decisions, encounters and endings.
 - [The Long Hunger: canonical lore](dm/lore.md) — the 107-year-old famine, the gift and false debt, the bell's construction, the binding oaths and Voss's timeline.
 - [Creatures and hazards](dm/bestiary.md) — original monsters, supernatural spore rules and scaling.
 - [Illustrated cast of characters](dm/cast.md) — NPC portraits, motives, secrets and quick stats.
-- [Discovery handouts](dm/handouts.md) — printable clues to reveal during play.
+- [Discovery handouts](dm/handouts.md) — DM reveal instructions; [individual player-safe digital handouts](dm/handouts/README.md) and [printable pack](dm/handouts/greythorn-handouts.pdf).
 - [Cave map](dm/cave-map.md) — keyed map and tactical chamber layouts.
 - [Beyond the bell](dm/extensions.md) — branching follow-up adventures and campaign record.
 
@@ -28,4 +29,4 @@ The setting uses candles, iron, hand tools, horse travel and old faiths, not ind
 
 Scene art and portraits are original atmospheric illustrations; the tactical maps and written mechanics take precedence if incidental details differ. All locations, characters, narrative, monsters and setting lore are original. Standard D&D 5e terminology is used for compatibility; the cave-specific rules are explicitly marked homebrew. No official character artwork or maps are reproduced.
 
-**Version:** 1.7 — veteran DM review revision: Tom-first opening, gradual Voss betrayal, meaningful early Mara rescue, independent Choirheart desperation thresholds, White Bloom emergency handling, four-hour core with optional extensions, individual character clues and at-table reference. Original setting, art and oath solution retained. Difficulty and session times are estimates, not live playtest results.
+**Version:** 1.8 — final veteran DM review decisions: timed captive refuge/evacuation, progressive post-toll spread, credible containment of violent destruction, fair telegraphed attacks, sacramental bread with chalk alternative, Thomas's confirmed death, clarified Mara/Voss/Martin lore, individual illustrated player handouts, finale cards and expanded maps. Original setting and homebrew creatures. Desk reviewed; live playtest still pending.

@@ -13,6 +13,8 @@
 - With two survivors, he lowers the original funeral bell over the **Choirheart**, the Mercy's local centre, and seals it using three iron chains bound by the oaths of Name, Breath and Silence.
 - The village survives. The true history is gradually forgotten; the Mercy remains dormant and its roots slowly spread beneath the graveyard.
 
+The sacrament of freely given nourishment (crumbled consecrated bread; consecrated chalk is an alternative) renews the three oaths at the plates.
+
 ## Recent events
 
 - **Six months ago:** Abel Voss's wife, Hester, dies of an ordinary illness. Roots beneath her grave absorb fragments of her memories.
@@ -33,7 +35,7 @@
 - Mara briefly resists the Mercy's control and attempts to warn them.
 - Because of the ancient hearth ward, the Mercy must disclose a genuine way out: the riddle of the bell. The fireplace lintel bears the blessing “Keep thy **NAME**. Guard thy **BREATH**. Honour the **SILENCE**.”; the party must discover how to enact them.
 - Bound heroes must break the curse before dawn. The fourth toll threatens the village but is not instant assimilation.
-- Ena gives the first concrete objective: find Tom, regardless of who ate. Martin Crowe, an earlier guest, collapses and briefly warns the adventurers; Elin tends him.
+- Ena gives the first concrete objective: find Tom, regardless of who ate. Martin Crowe, an earlier guest, follows voices to the well, fights free of the roots, and collapses from physical exhaustion; he briefly warns the adventurers and Elin tends him.
 
 ## Act II — The village
 
@@ -48,7 +50,7 @@
 
 [Run this scene](adventure.md#ii-the-mill-5-min-from-village-20-min-inside).
 
-- Discover Tom imprisoned below Voss's mill. Voss claims he was protecting him; Tom contradicts him. A deliberate search reveals the private ledger and his complicity now, not a forced later reveal. The six teeth are old famine relics set out for people promised resurrection.
+- Discover Tom imprisoned below Voss's mill. Voss claims he was protecting him; Tom contradicts him. Voss may release Tom because he wrongly believes Mara is permanently bound and hopes to avoid exposure. A deliberate search reveals the private ledger and his complicity now, not a forced later reveal. The six teeth are old famine relics set out for people promised resurrection.
 - Learn about Mara's living fungal tether, the cellar anchor and the false promise that kept her under control.
 - Hester's letter mentions the boat carved under their table; the voice calls him Abel and gives the wrong memory, then can slip into Thomas's voice. These clues accumulate, rather than one nickname being decisive. Voss can confess early if confronted with convincing evidence.
 - Free Tom. His carved fox and message can prove to Mara that he is safe.
@@ -62,7 +64,7 @@
 - Enter the quarry and choose the dangerous Spore Nave or the longer Culvert bypass.
 - The Nave contains deadly supernatural spores, Famine Dead and a mature fungal Husk. White Bloom infection is separate from the supper curse.
 - Discover four living villagers in the Ossuary, bound in filaments and drained of strength.
-- Free them, awaken or carry those who cannot walk, and let Dain guide conscious survivors toward the high ridge. Record who has actually been evacuated.
+- Free them, awaken or carry those who cannot walk, and let Dain guide survivors to his protected Culvert refuge (5 min walking) then the high ridge (25 min total). Double travel time if carrying. Record the departure time and actual locations; a quick fight may end before they reach shelter. Find Thomas’s remains and Dain’s eyewitness testimony; his borrowed voice continues.
 - Discover the warding verse and interpret the mechanisms. The worn diagram/Bren offer graduated hints without a check if asked or if stuck; the full diagram is a fallback, not obligatory exposition. The party can rest briefly if it accepts the time cost.
 
 ## Act V — The Choirheart
@@ -77,16 +79,16 @@
   - **Breath:** One hero shuts the fungal vent; another operates the windlass.
   - **Silence:** One hero holds the iron brake or genuinely suppresses the bell's vibration; another operates the final windlass.
 - Safely lowering the bell contains the Choirheart. Each binding requires actual actions; speaking the answers alone is insufficient.
-- Alternatively, kill the Choirheart directly or expose and break all three protected catches. Either violent solution destroys the local node and releases a catastrophic spore cloud.
+- Alternatively, kill the Choirheart directly or expose and break all three protected catches. Either violent solution destroys the local node and normally releases a catastrophic spore cloud. A credible completed containment plan addressing the sac, its outlets and safe exits can avert it completely.
 
 ## Possible resolutions
 
-[Full endings and escape rules](adventure.md#iv-escape-and-endings-1015-table-minutes).
+[Full endings and escape rules](adventure.md#iv-escape-and-endings-20-table-minutes).
 
 - **Reseal before the fourth toll:** Greythorn is saved. The Mercy becomes dormant. The supper curse ends; infection stops progressing.
-- **Reseal after the fourth toll:** The Mercy is contained, but the contaminated lower quarter must be evacuated until safe.
-- **Destroy the Choirheart:** The Greythorn colony dies permanently. The catastrophic release of spores forces valley evacuation; survivors must escape and receive treatment.
-- **Fail to stop the Mercy:** The fourth toll spreads the colony into Greythorn. At dawn, heroes with an unbroken Supper-Bond assimilate or enter the recoverable supernatural sleep agreed before play. Unbound heroes can evacuate and return later.
+- **Reseal after the fourth toll:** The Mercy is contained, but all areas already reached by the progressive spread must be evacuated until safe.
+- **Destroy the Choirheart:** The Greythorn colony dies permanently. Uncontained destruction forces valley evacuation; survivors must escape and receive treatment. Successful containment prevents the catastrophic cloud, but earlier contamination remains.
+- **Fail to stop the Mercy:** The fourth toll spreads the colony into Greythorn: low houses immediately, square/chapel lane after 30 minutes, upper village after 90. Earlier warning and NPC rescue let villagers evacuate. At dawn, heroes with an unbroken Supper-Bond assimilate or enter the recoverable supernatural sleep agreed before play. Unbound heroes can evacuate and return later.
 
 **Ideal resolution:** Tom and Mara are reunited, Martin wakes and the surviving villagers confront their losses, all **surviving** captives reach safety, Voss acknowledges his crimes and the villagers and party decide his fate, the adventurers break their curse, and the village survives before the fourth toll. A still-tethered Mara can be rescued after the finale; she is not automatically killed. The dead Hester and Thomas cannot be restored by the Mercy.
 
@@ -95,3 +97,5 @@ The party has won. If they chose containment, deep beneath the village the Mercy
 *Waiting.*
 
 For further adventures, see [Beyond the Hollow Bell](extensions.md). For the actual encounter tracker, use the [DM running guide](running-guide.md).
+
+**DM reminders:** Voss releases Tom to avert exposure, believing Mara permanently bound. Her living voluntary withdrawal exposes the anchor; killing her leaves the stored power and all boss statistics intact. Good teamwork can finish all three bindings in three rounds.

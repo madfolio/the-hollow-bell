@@ -23,7 +23,7 @@ Give every NPC a recognizable mannerism, a want and a secret. Most are human adu
 
 - Wants: to hear his wife Hester say his real pet name again and bring her back. He appears concerned for Tom, offers the party help and genuinely protects a civilian at the graveyard if present.
 - Knows: the cave was opened, the heart is beneath the bell, the three binding plates and windlasses exist. He raised the original funeral bell from its cradle four days ago, after hearing Hester a week ago. See [the timeline](lore.md#timeline).
-- Secret: knowingly delivered captives to the Mercy and holds Tom to enforce Mara's obedience; he hopes to regain Hester in bodily form. He is infected but still capable of choosing.
+- Secret: knowingly delivered captives to the Mercy and holds Tom to enforce Mara's obedience; he hopes to regain Hester in bodily form. Under pressure he releases Tom because he mistakenly thinks Mara is permanently bound and wants to deflect suspicion, not because he has repented. He is infected but still capable of choosing.
 - First line: “Come inside. Don't leave the door open. It lets the loneliness in.”
 - Break point: the nickname discrepancy, the letter and verifiable little boat carved beneath their table, the imitation's wrong answer and its slip into Thomas's voice jointly break him. Other decisive evidence also works; do not demand a particular checklist. He offers aid without a check, but his fate is up to the villagers and party. Lesser evidence may require a check. His inspections were falsified; the six teeth on his plates are famine-era relics in a symbolic ritual of promised resurrection.
 - Stats and actions: [Keeper](bestiary.md#abel-voss).
@@ -40,7 +40,7 @@ Give every NPC a recognizable mannerism, a want and a secret. Most are human adu
 - Secret: the hearth-law requires a real escape from the Supper-Bond. If Tom is rescued and Mara sees proof, her emotional leverage breaks and she can withdraw her vital filaments. Early rescue corroborates Voss's deliberate betrayal, lets her give warnings about catastrophic spores, fire/radiant and guarded catches, halves heart regeneration and skips one unspent accelerated toll (scheduled tolls unchanged). If the heart stops while she is still tethered, she collapses unconscious, stable and recoverable after the anchor falls inert.
 - First line: “No one leaves my house hungry. There is a place for everyone.”
 - Tells: never eats her own food; the silent patrons are inert fungal forms; her expression glitches, and she briefly whispers a warning in her own voice. 
-- If attacked: normal human injury; telegraph the difference between her and the colony. The Mercy lashes from her body or retreats. Do not kill her by default.
+- If attacked: killing her leaves the anchor and its stored power intact; only her voluntary withdrawal yields early rescue. Normal human injury; telegraph the difference between her and the colony. The Mercy lashes from her body or retreats. Do not kill her by default.
 - Stats: [bound host](bestiary.md#the-last-host-mara-reed) and [cellar anchor](bestiary.md#maras-cellar-anchor).
 
 ## Ena Pike — stable hand at The Wheatsheaf
@@ -69,7 +69,7 @@ Give every NPC a recognizable mannerism, a want and a secret. Most are human adu
 
 ## Martin Crowe — earlier guest of The Wheatsheaf
 
-A travelling peddler who ate Mara's stew earlier this afternoon; he is not one of the six missing locals. A golden thread under his nail marks the Supper-Bond, distinct from White Bloom. He collapses in the square, briefly wakes to warn the heroes to assert their own identities, and sleeps under Elin's care until the source stops. If necessary she evacuates him; he wakes after rest and treatment. AC 10, HP 5 (stable, unconscious at 0 HP during the magical stupor), noncombatant. No automatic death or assimilation before dawn.
+A travelling peddler who ate Mara's stew earlier this afternoon; he is not one of the six missing locals. A golden thread under his nail marks the Supper-Bond, distinct from White Bloom. He followed voices to the well, struggled free of roots and collapses from physical exhaustion and injuries in the square; briefly wakes to warn the heroes to assert their own identities, and sleeps under Elin's care until the source stops. If necessary she evacuates him; he wakes after rest and treatment. AC 10, HP 5 (stable, unconscious at 0 HP during his collapse), noncombatant. No automatic death or assimilation before dawn.
 
 ## The four in the Ossuary
 
@@ -84,11 +84,11 @@ Use one commoner profile for each: AC 10, HP 5 (Dain starts at 1; the other thre
 | Odo Fen, ferryman (Bram's cousin if played) | Reach his boat and evacuate the valley | Knows an old high crossing to the next town | “The river is going the wrong way.” |
 | Bren Hale, smith (Rowan's former comrade if played) | Return to the forge | Can explain the binding windlasses and read the diagram | “Iron doesn't sing like that.” |
 | Jessa Vale, herbalist | Treat the sick | Recognizes this is a supernatural affliction rather than an ordinary illness | “It grows towards a voice.” |
-| Dain Holt, shepherd | Get everyone out | Knows the Culvert and the quarry trail; conscious and can guide captives | “Get them off the wall before it hears us.” |
+| Dain Holt, shepherd | Get everyone out | Witnessed Thomas die; knows the Culvert, its protected refuge (5 min walking) and high ridge (25 total); can guide awakened captives | “Get them off the wall before it hears us.” |
 
 ## Thomas Wren — missing sexton
 
-Dead before the adventure begins. His diary provides a safe route and his personal token is on a Husk in the nave. His identifying key bears a wren-shaped crest; it is distinct from Tom's carved wooden fox. His death is a consequence of the opening, not a twist that can invalidate a rescue.
+Dead before the adventure begins. Dain saw him killed by the roots while resisting. His identifiable remains lie on a separate shelf in C4 with his sexton’s coat and wren badge. His diary provides a safe route and his personal key is on a Husk in the nave or at the Culvert exit. The key alone does not prove death; the remains and Dain’s independent testimony do. The Mercy still imitates Thomas’s voice. His identifying key bears a wren-shaped crest; it is distinct from Tom's carved wooden fox. His death is a consequence of the opening, not a twist that can invalidate a rescue.
 
 ## Hester Voss — the dead wife
 

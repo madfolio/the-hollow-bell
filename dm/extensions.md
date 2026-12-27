@@ -40,7 +40,7 @@ These are story seeds, not fully statted adventures. Use the first one-shot's pa
 
 - Date / session:
 - Characters present:
-- Ending (destroyed / sealed / evacuation / retreat / other):
+- Ending (contained destruction / uncontained destruction / sealed / retreat / other):
 - Pulse count:
 - Greythorn residents saved:
 - Voss fate / confession / accountability:
@@ -51,7 +51,10 @@ These are story seeds, not fully statted adventures. Use the first one-shot's pa
 - Tom fate:
 - Mara fate / anchor disconnected:
 - Supper-Bonds cleared / sleepers:
-- Village evacuation / contamination:
+- Village evacuation / contamination (T4 time / stage reached / warned allies / stranded groups):
+- Captives (departure / shelter / ridge / rescue outstanding):
+- Thomas remains identified / Dain testimony:
+- Final containment achieved / details:
 - Heart fate:
 - Broken promises or debts:
 - Favourite NPC / clue:
