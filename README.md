@@ -26,4 +26,4 @@ The setting uses candles, iron, hand tools, horse travel and old faiths, not ind
 
 Scene art and portraits are original atmospheric illustrations; the tactical maps and written mechanics take precedence if incidental details differ. All locations, characters, narrative, monsters and setting lore are original. Standard D&D 5e terminology is used for compatibility; the cave-specific rules are explicitly marked homebrew. No official character artwork or maps are reproduced.
 
-**Version:** 1.5 — Mara's survivable late rescue, consistent voice and hospitality rules, guarded catches, escalating White Bloom compulsion, clarified captive evacuation, and original scene and character art. Encounter difficulty is an estimate; use the scaling advice and adjust to your group's experience.
+**Version:** 1.6 — stronger undead and cellar anchor, scaled tactical pressure in the Choirheart encounter, consistent encounter tables. Retains version 1.5's illustrated scenes, survivable Mara rescue, and revised lore. Encounter difficulty is an estimate; use the scaling advice and adjust to your group's experience.

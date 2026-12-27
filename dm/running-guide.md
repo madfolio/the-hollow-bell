@@ -1,4 +1,4 @@
-# DM running guide — The Hollow Bell 1.5
+# DM running guide — The Hollow Bell 1.6
 
 Keep this beside the [adventure](adventure.md). Full [lore](lore.md), [hazards and stats](bestiary.md), [handouts](handouts.md), [maps](cave-map.md).
 
@@ -44,18 +44,19 @@ Supper: voluntary bite, 3 temp HP, bond separate from Bloom. Toll 4: bound hero 
 
 | PCs | Graveyard (Re-knit once) | Nave (max 2 exposures) | Cellar anchor | Heart HP / regen / attacks / wave |
 |---|---|---|---|---|
-| 3 | 2 G | 1 H (14 HP) + 1 F | 18 | 105 / 6 / 1 / 1 |
-| 4 | 3 G | 1 H + 2 F | 18 | 135 / 8 / 1 / 2 |
-| 5 | 3 G | 1 H + 2 F | 22 | 170 / 10 / 2 / 2 |
-| 6 | 4 G | 1 H + 3 F | 26 | 205 / 12 / 2 / 3 |
+| 3 | 2 G | 1 H (20 HP) + 1 F | 25 | 105 / 6 / 1 / 1 |
+| 4 | 3 G | 1 H (24 HP) + 2 F | 25 | 135 / 8 / 1 / 2 |
+| 5 | 3 G | 1 H (28 HP) + 2 F | 30 | 170 / 10 / 2 / 2 |
+| 6 | 4 G | 1 H (28 HP) + 3 F | 35 | 205 / 12 / 2 / 3 |
 
-G: AC10 HP16, +4 1d6+2; once at 0 HP returns at 1 prone unless radiant/critical. F: AC12 HP11, +4 1d6+2, vulnerable bludgeoning; one trip DC12. H: AC12 HP18, +4 1d6+2; death puff DC12 Con within 5 ft, 1d4 poison on fail, no Bloom. Cellar anchor AC11, lash +4 1d6+2 reach10; only vulnerable after Mara sees proof Tom safe. One optional F for healthy 5–6.
+G: AC10 HP22, +4 1d6+2; once at 0 HP returns at 1 prone unless radiant/critical. F: AC12 HP13, +4 1d6+2, vulnerable bludgeoning; one trip DC12. H: AC12 HP20/24/28 by party size, +4 1d6+2; death puff DC12 Con within 5 ft, 1d4 poison on fail, no Bloom. Cellar anchor AC11, lash +4 1d6+2 reach10; only vulnerable after Mara sees proof Tom safe. One optional F for healthy 5–6.
 
 ## Finale
 
 Heart AC14, +5 1d6+3 reach20, regen suppressed by fire/radiant. Mark one phase per round maximum. Two adjacent actions at active station, different people normally. Correct tasks no roll. Next phase starts next round.
-- □ Name B6: assert own name & chalked oath, partner turns windlass. Init20 fear/psychic DC12 (13 for 5–6).
-- □ Breath K6: shut vent, partner turns windlass. Telegraph spores, init20 next round resolves; one restraining tendril.
+- **Tactical pressure:** one after a hero's turn, every round for 5–6 PCs, even rounds for 3–4. Telegraph at round start. Sweep: mark 10-ft square within 20 ft; one (two for 5–6) standing hero there Dex DC12/13 or prone. OR eruption: mark empty 5-ft square within 20 ft; blocks movement until next round or destroyed AC12 HP6. Fizzles if occupied; never block all approaches to a station or retreat. Neither causes damage or exposure. Skip if needed.
+- □ Name B6: assert own name & chalked oath, partner turns windlass. Borrowed Voice at init20 fear/psychic DC12 (13 for 5–6).
+- □ Breath K6: shut vent, partner turns windlass. Spore Eruption: telegraph spores, init20 next round resolves; one restraining tendril.
 - □ Silence E2: hold brake (or actual Silence spell), partner turns windlass. Famine Dead wave at phase start; optional single reinforcement.
 - End every second round, force next unspent toll. Successful 3 oaths = seal. Forced catches protected by guards (adjacent action to open or AC17 HP25 guard); exposed catches AC15 HP20 each; destroying all three or killing heart = destruction, not seal. Damaged catch can be repaired with adjacent action using emergency pin.
 

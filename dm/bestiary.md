@@ -39,7 +39,7 @@ Saves Wis +4, Cha +5; Deception +5, Insight +4, passive Perception 14. Common. N
 
 *Stationary fungal growth, not undead*
 
-AC 11 | HP 18 (3–4 PCs), 22 (5), 26 (6) | Speed 0; immune poison and psychic damage. The anchor occupies one 5-ft square. 
+AC 11 | HP 25 (3–4 PCs), 30 (5), 35 (6) | Speed 0; immune poison and psychic damage. The anchor occupies one 5-ft square. 
 
 **Protected filaments.** While the Choirheart is active and before Tom is freed and Mara recognizes proof of his safety, tell the players that the anchor's pale strands retract from any damage and immediately re-knot. It cannot be destroyed by HP damage until Mara withdraws her own vital filaments. When she recognizes proof, describe the strands turning brittle; the anchor can now be destroyed normally. 
 
@@ -74,7 +74,7 @@ At 0 HP use normal death saves. Infection damage can cause failed death saves as
 
 A recently buried adult animated by the Mercy's root network. It has fragments of speech and familiar gestures, but no soul or independent will. Its ordinary burial clothes distinguish it from the ancient Famine Dead below.
 
-AC 10 | HP 16 | Speed 20 ft  
+AC 10 | HP 22 | Speed 20 ft  
 STR 14 (+2), DEX 8 (−1), CON 14 (+2), INT 3 (−4), WIS 8 (−1), CHA 5 (−3)  
 Saves Con +4; darkvision 60 ft, passive Perception 9  
 Immune: poison damage, poisoned condition. Languages: understands Common; speaks brief borrowed fragments.
@@ -93,7 +93,7 @@ Immune: poison damage, poisoned condition. Languages: understands Common; speaks
 
 The remains of Greythorn's 107-year-old famine dead and the people secretly assimilated during the famine. White filaments thread their bones; scraps of coarse cloth and ancient burial tokens cling to their limbs. They can bend in ways that living bodies cannot.
 
-AC 12 | HP 11 | Speed 30 ft  
+AC 12 | HP 13 | Speed 30 ft  
 STR 10 (+0), DEX 14 (+2), CON 12 (+1), INT 5 (−3), WIS 10 (+0), CHA 5 (−3)  
 Darkvision 60 ft, passive Perception 10  
 Vulnerability: bludgeoning damage. Immunity: poison damage and poisoned condition. Languages: understands Common, cannot speak except for brief echoed words.
@@ -108,7 +108,7 @@ Vulnerability: bludgeoning damage. Immunity: poison damage and poisoned conditio
 
 *Medium undead, unaligned — mature root Husk*
 
-AC 12 | HP 18 | Speed 25 ft  
+AC 12 | HP 28 (20 for 3 PCs; 24 for 4 PCs) | Speed 25 ft  
 STR 14 (+2), DEX 10 (+0), CON 12 (+1), INT 5 (−3), WIS 10 (+0), CHA 5 (−3)  
 Saves Con +3; Perception +2; darkvision 60 ft, passive Perception 12  
 Immunities: poison damage; poisoned condition. Languages: understands Common, echoes fragments only.
@@ -146,12 +146,21 @@ Saves Con +5, Wis +4; darkvision 60 ft, passive Perception 12. Immune poison dam
 
 **Regeneration.** At the start of its turn recover 6/8/10/12 HP for 3/4/5/6 heroes, unless it has taken fire or radiant damage since its previous turn. At 0 HP it dies, releasing the catastrophic cloud. Describe visibly closing wounds, and how fire or radiant damage inhibits them. Direct damage is possible but deliberately expensive.
 
+### Tactical pressure (additional to its normal turn)
+
+In a fight against 5–6 heroes, the Choirheart has **one pressure action per round**. Against 3–4 heroes, it has one on even-numbered rounds only (2, 4, 6, and so on). Use the same cumulative finale round count as the toll clock, including across retreats. This is separate from its ordinary tendril attacks and the phase effects below; it is not an extra damaging attack. At the start of an eligible round, describe and mark the intended threat. Resolve it at the end of one hero's turn that round, at the DM's choice, after that hero's own actions. If no eligible target remains, let it fizzle. Choose only one:
+
+- **Tendril sweep.** Mark one threatened 10-ft-square patch within 20 ft of the heart's occupied space. A twitching root draws across the marked floor. When the sweep resolves, one standing hero in the patch (up to two for 5–6 PCs) must each make a DC 12 Dexterity save (DC 13 for 5–6); on failure they fall prone, on success nothing happens. No damage, no infection, no forced movement. Characters can leave the marked area before resolution. Being prone by itself does not invalidate an already-started binding task if its performer remains conscious and in position.
+- **Root eruption.** Mark one empty 5-ft square within 20 ft of the heart; describe cracks and bulging filaments. When the eruption resolves, a thick root blocks movement through that square until the start of the next round or until destroyed (AC 12, HP 6; immune poison/psychic, no regeneration). If occupied when it erupts, it fizzles rather than displacing or harming anyone. Never block a station, trap a character, cut off retreat or obstruct every approach to a binding. Keep at least two usable adjacent spaces at the active station. Only one such barrier may exist at a time; it is not a target for the binding itself.
+
+These delaying effects create genuine tactical choices while preserving the sealing route. Do not use both in the same round; do not add an extra damage or spore roll. If a small party is struggling or the session is running long, the DM can forgo a pressure action rather than extend the encounter.
+
 ### Three-phase siege
 
 Use the current binding, not three separate HP pools. One completed binding per round maximum; next phase begins next round. Correct cooperative task actions require no roll. See [the finale](adventure.md#c5-the-heart-chamber--a-three-phase-siege).
 
-- **Name:** On initiative 20, one hero (two for 5–6) who can hear within 30 ft makes a DC 12 Wisdom save (DC 13 for 5–6). Failure: 1d6 psychic damage and frightened until end of their next turn. Silence blocks the audible effect for those inside it. Once Name is bound, ongoing fear ends.
-- **Breath:** Telegraph a 10-ft-radius visible patch immediately at phase start; at initiative 20, beginning next round after the warning, resolve the patch (normal White Bloom exposure) and announce another. Never cover every path to a binding. Maximum two exposures per character in this finale, excluding the single final destruction cloud. Once during this phase, a hit with a tendril may restrain instead of damaging; an action and DC 12 Strength or Dexterity check, or destroying the root (AC 12, HP 6), frees the hero. Closing Breath releases these restraints and disperses pending patches. 
+- **Name — Borrowed voice:** On initiative 20, one hero (two for 5–6) who can hear within 30 ft makes a DC 12 Wisdom save (DC 13 for 5–6). Failure: 1d6 psychic damage and frightened until end of their next turn. Silence blocks the audible effect for those inside it. Once Name is bound, ongoing fear ends.
+- **Breath — Spore eruption:** Telegraph a 10-ft-radius visible patch immediately at phase start; at initiative 20, beginning next round after the warning, resolve the patch (normal White Bloom exposure) and announce another. Never cover every path to a binding. Maximum two exposures per character in this finale, excluding the single final destruction cloud. Once during this phase, a hit with a tendril may restrain instead of damaging; an action and DC 12 Strength or Dexterity check, or destroying the root (AC 12, HP 6), frees the hero. Closing Breath releases these restraints and disperses pending patches. 
 - **Silence:** At phase start, 1/2/2/3 Famine Dead for 3/4/5/6 PCs emerge at the burial niches, share initiative 10. On the following round, if still unbound and party healthy, one additional Famine Dead may emerge; maximum one reinforcement. No new spore patches or fear. The dead fall inert when the heart is sealed or destroyed.
 - A forced catch is protected by a hinged guard (one adjacent action to open, or AC 17 HP 25 to destroy; a closed guard gives total cover). Exposed catch AC 15 HP 20. Both immune poison/psychic. A forced catch does not count as renewal; the heart stays in its current phase. If all catches are forcibly released the bell crushes it, producing the destruction ending. Do not reset a properly renewed binding.
 
@@ -159,9 +168,9 @@ Use the current binding, not three separate HP pools. One completed binding per 
 
 | Party | Graveyard | Nave | Optional Ossuary if nave skipped | Cellar | Finale HP / regeneration / tendrils / first wave |
 |---|---|---|---|---|---|
-| 3 | 2 Gravewalkers | 1 Husk (14 HP) + 1 Famine Dead | 2 Famine Dead | Anchor 18 HP | 105 / 6 / 1 / 1 |
-| 4 | 3 Gravewalkers | 1 Husk + 2 Famine Dead | 2 Famine Dead | Anchor 18 HP | 135 / 8 / 1 / 2 |
-| 5 | 3 Gravewalkers | 1 Husk + 2 Famine Dead | 2 Famine Dead | Anchor 22 HP | 170 / 10 / 2 / 2 |
-| 6 | 4 Gravewalkers | 1 Husk + 3 Famine Dead | 3 Famine Dead | Anchor 26 HP | 205 / 12 / 2 / 3 |
+| 3 | 2 Gravewalkers | 1 Husk (20 HP) + 1 Famine Dead | 2 Famine Dead | Anchor 25 HP | 105 / 6 / 1 / 1 |
+| 4 | 3 Gravewalkers | 1 Husk (24 HP) + 2 Famine Dead | 2 Famine Dead | Anchor 25 HP | 135 / 8 / 1 / 2 |
+| 5 | 3 Gravewalkers | 1 Husk (28 HP) + 2 Famine Dead | 2 Famine Dead | Anchor 30 HP | 170 / 10 / 2 / 2 |
+| 6 | 4 Gravewalkers | 1 Husk (28 HP) + 3 Famine Dead | 3 Famine Dead | Anchor 35 HP | 205 / 12 / 2 / 3 |
 
 Use the optional cellar Famine Dead only for healthy 5–6 PC parties. No unexpected extra Husks in the finale. Choose lower monster counts before initiative if the party is depleted; never secretly inflate HP. Keep clues available and announce hazards. The difficulty is deliberately unforgiving but signposted; these numbers are estimates, not playtested balance.
