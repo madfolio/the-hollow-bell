@@ -18,7 +18,26 @@
                         south road / flooded bridge
 ```
 
-Walking between village sites is a few minutes. Mill to quarry is 15 minutes uphill. There is no hidden requirement to reach a particular site first.
+The chapel graveyard lies directly behind the chapel (north side), enclosed by a low stone wall and a gate into the village square. Walking between village sites is a few minutes. Mill to quarry is 15 minutes uphill. There is no hidden requirement to reach a particular site first.
+
+## Tactical graveyard
+
+10 × 8 squares; each square is 5 ft.
+
+```text
+     A B C D E F G H I J
+  1  # # # # # # # # # #
+  2  # g . g . . g . g #
+  3  # . Z . . . Z . . #
+  4  # g . g . . g . g #
+  5  # . . . Z Z . . . #
+  6  # g . g . . g . g #
+  7  # . . P c c P . . #
+  8  # # # D # G # # # #
+       Chapel   square
+```
+
+# = low boundary stone wall (the south wall is the chapel itself); g = grave plot and marker; . = clear path; Z = possible Gravewalker emergence; P = hero starting position, with other heroes in nearby free squares; c = civilian; D = chapel door; G = gate into square. Use C3 and G3 first, E5 and F5 for additional Gravewalkers. Hester's undisturbed grave is G6. Heroes may enter through G or begin at P if visiting the chapel. The elderly mourner starts F7; the bell-ringer starts E7. Move the civilians about 15 ft towards the nearest safe chapel doorway if the encounter starts elsewhere. Grave plots are difficult terrain; markers grant half cover to someone crouching behind them. A stone tool shed stands outside the east wall, reached by the gate and path along the wall; it can be used to contain the dead.
 
 ## Cave overview
 
@@ -42,9 +61,9 @@ Walking between village sites is a few minutes. Mill to quarry is 15 minutes uph
 ```
 
 1. C1 is clear of active spores.
-2. C2 involves the supernatural spores and Husk encounter. The ridges provide a route through.
+2. C2 combines supernatural spores, a mature Husk and the skeletal Famine Dead. The ridges provide a route through.
 3. C3 bypasses C2. The upper end is visible from the entrance junction after investigation.
-4. C4 is a safe rescue chamber and the one optional rest area.
+4. C4 is a rescue chamber and the one optional rest area. If the group avoided C2 and has time, the optional Last Volunteers skirmish can occur before a rest; the room is safe once the enemies are gone or contained.
 5. C5 contains the boss, the suspended original funeral bell over its fissure and stone cradle, three independent binding plates/windlasses, and the main sluice.
 6. After victory, retrace the Culvert; it is safe for the conscious survivors.
 
@@ -63,7 +82,7 @@ Walking between village sites is a few minutes. Mill to quarry is 15 minutes uph
          south / C1
 ```
 
-# wall, . floor, ^ narrow raised ridge, s visible spore pockets, H possible Husk. In combat mark two non-overlapping 10 × 10-ft active spore squares: H2–I3 and E3–F4 (these override individual s marks). Other dust is scenic in combat. Ridge crossing uses the single check described in the adventure, not square-by-square saves.
+# wall, . floor, ^ narrow raised ridge, s visible spore pockets, H possible enemy. Place the Husk at K5 and Famine Dead at I6, B2 and K3 as needed. These placements are on clear floor; the other H mark is a potential enemy position. For smaller parties omit the extra skeletal foes. In combat mark two non-overlapping 10 × 10-ft active spore squares: H2–I3 and E3–F4 (these override individual s marks). Other dust is scenic in combat. Ridge crossing uses the single check described in the adventure, not square-by-square saves.
 
 ## Tactical heart chamber — 12 × 12 squares (each square 5 ft)
 

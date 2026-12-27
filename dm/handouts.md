@@ -24,7 +24,7 @@ Give each piece only when it is discovered. These slips are meant to be cut apar
 
 *Optional clue. Give when the party searches the chapel archive or reads the old Ossuary inscription. The surviving document is damaged; the following is legible.*
 
-> In the third winter of the Hunger, there came food to Greythorn when none was left. Three names were scored from the living roll, though no graves were dug for them.
+> In the third winter of the Hunger, golden mushrooms sprang from the stones of the quarry. We filled baskets where the fields had filled none; our children ate and lived. Three names were scored from the living roll, though no graves were dug for them. After each went below, the mushrooms grew again.
 >
 > “Take those who come willingly, and let those above live.”
 >

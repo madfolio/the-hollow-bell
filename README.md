@@ -25,4 +25,4 @@ The setting uses candles, iron, hand tools, horse travel and old faiths, not ind
 
 All locations, characters, narrative, monsters and setting lore are original. Standard D&D 5e terminology is used for compatibility; the cave-specific rules are explicitly marked homebrew. No official character artwork or maps are reproduced.
 
-**Version:** 1.1 — expanded history and consistent bell mechanics. Encounter difficulty is an estimate; use the scaling advice and adjust to your group's experience.
+**Version:** 1.2 — graveyard zombie encounter, skeletal Famine Dead in the cave, optional crypt skirmish, encounter scaling and the Mercy's fungal famine bargain. Encounter difficulty is an estimate; use the scaling advice and adjust to your group's experience.

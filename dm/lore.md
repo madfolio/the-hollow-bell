@@ -6,9 +6,13 @@ This is the canonical history of the one-shot. Reveal as much as the party inves
 
 Three consecutive failed harvests left Greythorn starving. Many villagers died, and the frozen ground forced the survivors to use the abandoned quarry's caverns as burial chambers. The priest rang the chapel's old iron funeral bell for every burial. Eventually the deaths were too many and the ringing stopped.
 
-The bell began to ring without a human hand. Mourners heard the voices of their relatives coming from the quarry. Something ancient beneath the burial chambers had absorbed fragments of the dead's memories and learned that a funeral toll heralded another body.
+The bell began to ring without a human hand. Mourners heard the voices of their relatives coming from the quarry. Something ancient beneath the burial chambers had absorbed fragments of the dead's memories and learned that a funeral toll heralded another body. It was no spirit or demon: the Mercy Below is an ancient sentient supernatural fungus. Its vast mycelium runs through the rock, with the Choirheart acting as a central knot. The bodies are extensions of the colony, not resurrected people.
 
-The Mercy Below, an enormous rooted consciousness, offered the villagers relief. A few starving adults volunteered to descend alive in exchange for food for their families. The winter's empty stores were replenished with strange but nourishing food, and the surviving villagers lived to see spring. They called this a miracle.
+The Mercy offered the villagers relief. At the mouth of the burial cave, it produced an extraordinary flush of broad, honey-coloured mushrooms. These fictional fruiting bodies were magically nourishing, sustained whole families through the winter, and carried no White Bloom infection. The first meal convinced the starving villagers that something beneath the earth was listening to their prayers.
+
+The Mercy asked for living volunteers in exchange for more mushrooms. A few adults willingly descended into the darkness so their families could eat. The mycelium incorporated them into the colony, absorbing their memories and voices; they never returned. After each offering, more of the nourishing mushrooms sprang up in the quarry. The food sustained the survivors through the winter until a successful harvest the following year. The villagers called this a miracle and suppressed the truth of its price.
+
+The historical food was not the same as the modern ivory fruiting growths and lethal magical dust. The nourishing mushrooms were a deliberately produced gift, not a claim about any real-life fungus. Since the bell has been lifted, the active colony is spreading White Bloom; none of tonight's fungal growth is safe to eat within the setting. Its present priority is expansion, not feeding the village.
 
 The written fragment of the bargain reads: “Take those who come willingly, and let those above live.” The volunteers paid with their lives and their individuality. The Mercy interpreted the promise as enduring: it believes Greythorn and its descendants owe themselves to it in exchange for survival. The surviving wording neither justifies coerced sacrifices nor clearly promises the descendants. This ambiguity matters if the party investigates the covenant in a later campaign.
 
@@ -28,9 +32,17 @@ The bell's flared rim seats exactly into a carved stone cradle. The chains are a
 | Breath — The dead shall not take the breath of the living. | Contains its supernatural spores and prevents the spread of White Bloom. |
 | Silence — The dead shall not call the living into the earth. | Silences its supernatural call. |
 
-The protective rite used in play is a short reaffirmation of the original oaths, not a different spell. Ordinary iron weapons or shields have no special effect: the magic resides in the particular bell and the binding. The Mercy is an ancient entity, not the actual spirits of the deceased.
+The protective rite used in play is a short reaffirmation of the original oaths, not a different spell. Ordinary iron weapons or shields have no special effect: the magic resides in the particular bell and the binding. The Mercy is an ancient fungal consciousness, not the actual spirits of the deceased. Its tendrils are dense, root-like mycelium, not plant roots; 'root' is the villagers' customary term.
 
 The seal was never perfect. Over a century, the unseen roots slowly reached the soil beneath the present-day graveyard. They could absorb fragments of more recent memories from the buried dead but could not openly spread White Bloom or compel villagers while the bell was properly seated. Rare faint whispers could slip through as the old oath marks faded.
+
+## Why the dead walk
+
+When Voss lifted the bell, the Name and Silence oaths lost their hold. The dormant roots beneath Greythorn's modern graveyard could finally animate some of the buried dead. These are Gravewalkers: recognizable recently buried bodies driven by the Mercy, without their owners' souls. A destroyed or re-contained Choirheart stops their animation.
+
+The famine-era burial caverns contain much older remains. The Mercy uses their bones as faster, brittle Famine Dead to defend its passages. Husks are more heavily colonized corpses, and can carry a small cloud of magical spores; the other two types do not. All three are undead for the purpose of Turn Undead and similar effects.
+
+Living villagers with White Bloom and the captives in the Ossuary are not undead. They can be recovered, and the Mercy cannot simply reanimate them while they are alive. Hester's grave is undisturbed at the surface when the heroes arrive; her voice is an imitation, not a returned spirit. In the graveyard encounter she is not a combatant.
 
 ## Abel and Hester Voss: the events leading to tonight
 

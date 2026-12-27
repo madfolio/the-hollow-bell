@@ -4,7 +4,7 @@ All creatures and the spore mechanic are original homebrew compatible with 2014 
 
 ## Supernatural spores (homebrew)
 
-The Mercy's dust is magical, not a real-world fungus. It can kill adventurers and is visible as ivory drifting particles. Explain these rules before a player commits to a hazardous route.
+The Mercy is a fictional supernatural sentient fungus; its White Bloom dust is magical and not a real-world hazard. The magically nourishing mushrooms it once gave famine survivors were a separate, noninfectious fruiting form; all present-day ivory growths are unsafe to consume in the fiction. It can kill adventurers and is visible as ivory drifting particles. Explain these rules before a player commits to a hazardous route.
 
 **Exposure:** DC 13 Constitution save. On a failure take 2d6 poison damage and gain one level of the fictional *White Bloom* infection. On success take half damage and gain no infection. A character who neither breathes nor has physical contact with the dust is immune to exposure. Divine Health protects against ordinary disease, but does not prevent this explicitly magical curse-like infection; this is a scenario-specific rule. Ward-cloths grant advantage on the save while worn over mouth and nose; they require a free interaction to put on or remove. They are consecrated fictional gear supplied at the chapel. The spores do not spread via player-to-player contact.
 
@@ -21,9 +21,45 @@ At 0 HP use normal death saves. Infection damage can cause failed death saves as
 
 **GM:** Outside encounter-specific exposure events, never roll saves repeatedly merely for being in a passage. Natural airflow, cloth wards, the alternate route, and non-violent tactics all give choices. Three successive failed exposures can be lethal; if an inexperienced group is struggling, reduce DC to 12 and final infection damage to 1d4.
 
+## Gravewalker
+
+*Medium undead, unaligned — homebrew zombie*
+
+A recently buried adult animated by the Mercy's root network. It has fragments of speech and familiar gestures, but no soul or independent will. Its ordinary burial clothes distinguish it from the ancient Famine Dead below.
+
+AC 10 | HP 16 | Speed 20 ft  
+STR 14 (+2), DEX 8 (−1), CON 14 (+2), INT 3 (−4), WIS 8 (−1), CHA 5 (−3)  
+Saves Con +4; darkvision 60 ft, passive Perception 9  
+Immune: poison damage, poisoned condition. Languages: understands Common; speaks brief borrowed fragments.
+
+**Slam.** Melee weapon attack +4 to hit, reach 5 ft, one target. Hit 1d6+2 bludgeoning (average 5).
+
+**Re-knit (once per Gravewalker).** If damage other than radiant or a critical hit would reduce it to 0 HP, it instead drops prone at 1 HP as pale threads pull it back together. It cannot take reactions until the start of its next turn. Describe the visible threads so players know what happened. This feature is then expended. A hit dealing radiant damage or a critical hit that reduces it to 0 HP destroys it normally; no re-knit. This is a simple one-time homebrew revival, not repeated Undead Fortitude. A previously destroyed Gravewalker cannot return.
+
+**Behaviour.** Shuffles towards voices and lights, occasionally performing a recognizable human gesture. Attacks standing threats. The corpse is already dead; it cannot be cured through healing or White Bloom treatment. Turn Undead works normally.
+
+**Running multiple Gravewalkers:** Give them a shared initiative, track their HP separately, and mark each one's single Re-knit when used. For a quick fight, treat them as staggered (already re-knit) or reduce the count before initiative, rather than adding reinforcements.
+
+## Famine Dead
+
+*Medium undead, unaligned — homebrew skeletal infantry*
+
+The remains of Greythorn's 107-year-old famine dead and the volunteers who entered the cavern. White filaments thread their bones; scraps of coarse cloth and ancient burial tokens cling to their limbs. They can bend in ways that living bodies cannot.
+
+AC 12 | HP 11 | Speed 30 ft  
+STR 10 (+0), DEX 14 (+2), CON 12 (+1), INT 5 (−3), WIS 10 (+0), CHA 5 (−3)  
+Darkvision 60 ft, passive Perception 10  
+Vulnerability: bludgeoning damage. Immunity: poison damage and poisoned condition. Languages: understands Common, cannot speak except for brief echoed words.
+
+**Bone rake.** Melee weapon attack +4 to hit, reach 5 ft, one target. Hit 1d6+2 slashing (average 5).
+
+**Root-pull (once per creature).** Instead of making a Bone Rake attack, the Famine Dead attempts to trip one creature within 5 ft; the target must succeed on a DC 12 Strength or Dexterity saving throw (target's choice) or fall prone. This does not cause damage, move the target or trigger a spore save. A downed or unconscious creature is not targeted.
+
+**Behaviour.** These brittle, faster undead obstruct safe paths. They do not re-knit or create additional spores. Turn Undead works normally. They collapse permanently at 0 HP.
+
 ## Husk of the Mercy
 
-*Medium creature (undead), unaligned*
+*Medium undead, unaligned — mature root Husk*
 
 AC 12 | HP 18 (4d8) | Speed 25 ft  
 STR 14 (+2), DEX 10 (+0), CON 12 (+1), INT 5 (−3), WIS 10 (+0), CHA 5 (−3)  
@@ -36,7 +72,7 @@ Immunities: poison damage; poisoned condition. Languages: understands Common, ec
 
 **Death puff.** When reduced to 0 HP, dust seeps from it. Telegraph this after the first Husk is seen breathing dust. Creatures within 5 ft make a DC 12 Con save, taking 1d4 poison on failure, none on success. No infection level from this puff.
 
-Tactics: stagger towards the nearest light, never attack a downed hero unless players have explicitly opted into highly lethal play. These are no longer living villagers; destroying them doesn't kill a recoverable captive. A cleric's Turn Undead works normally.
+Tactics: stagger towards the nearest light, never attack a downed hero unless players have explicitly opted into highly lethal play. More heavily colonized than the Gravewalkers, these Husks are already dead; destroying them doesn't kill a recoverable captive. A cleric's Turn Undead works normally.
 
 ## Abel Voss
 
@@ -70,13 +106,13 @@ Immune poison damage and poisoned condition; resistant necrotic. Languages Commo
 
 **Tactics:** It speaks first; it wants communion, not the deaths of useful hosts. Use the first round to telegraph a spore patch and attacks. Never conceal the location of the bindings. It targets standing creatures, not downed PCs. At half HP its voice loses all resemblance to the dead.
 
-### Finale scaling (use actual number of PCs)
+### Encounter scaling (use actual number of PCs)
 
-| Party | Nave | Finale |
-|---|---|---|
-| 3 | 1 Husk, HP 14 | Choirheart HP 45, only one tendril attack even before Name, no additional Husks. Name reduces its attack reach to 10 ft. |
-| 4 | 1 Husk, HP 18 | Choirheart HP 56, two attacks, no additional Husks. |
-| 5 | 2 Husks | Choirheart HP 72, one Husk at entrance if the party has plenty of HP. |
-| 6 | 2 Husks | Choirheart HP 84, one Husk at entrance; second Husk on round 3 only if party is clearly winning. |
+| Party | Graveyard | Nave | Optional Ossuary (only if nave skipped) | Finale |
+|---|---|---|---|---|
+| 3 | 2 Gravewalkers | 1 Husk (14 HP) + 1 Famine Dead | 2 Famine Dead | Choirheart HP 45, only one tendril attack even before Name, no additional Husks. Name reduces its attack reach to 10 ft. |
+| 4 | 3 Gravewalkers | 1 Husk + 2 Famine Dead | 2 Famine Dead | Choirheart HP 56, two attacks, no additional Husks. |
+| 5 | 3 Gravewalkers | 1 Husk + 2 Famine Dead | 2 Famine Dead | Choirheart HP 72, one Husk at entrance if party has plenty of HP. |
+| 6 | 4 Gravewalkers | 1 Husk + 3 Famine Dead | 3 Famine Dead | Choirheart HP 84, one Husk at entrance; second Husk on round 3 only if party is clearly winning and table time permits. |
 
-For all sizes: if many PCs arrive with infection 2 or low HP, no added Husks and offer the chalk treatment before combat. If a tactical stalemate lasts four rounds, reiterate the bindings and give a vivid hint. Do not inflate HP mid-fight. This is designed as a dangerous but solvable finale, not a mathematically guaranteed balanced encounter. No playtest has been conducted.
+All counts are estimates, not guaranteed balance; choose lower counts if the party is depleted before a fight. For all sizes: if many PCs arrive with infection 2 or low HP, no added Husks and offer the chalk treatment before combat. If a tactical stalemate lasts four rounds, reiterate the bindings and give a vivid hint. Do not inflate HP mid-fight. This is designed as a dangerous but solvable finale, not a mathematically guaranteed balanced encounter. No playtest has been conducted.
