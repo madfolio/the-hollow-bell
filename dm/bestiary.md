@@ -66,7 +66,7 @@ Immune poison damage and poisoned condition; resistant necrotic. Languages Commo
 
 **Spore pulse (environmental action at initiative 20, losing ties).** At initiative 20 point out a 10-ft-radius patch of visibly swirling dust on the map. At initiative 20 next round, creatures in that patch that were warned test exposure, then choose a new patch. A creature can gain at most one infection level per round and at most two from this action over the entire finale. Once **Breath** is marked or released, all pending patches disperse and this action ends. Never place the patch over all paths to a binding.
 
-**Bindings:** Three plates and adjacent chain releases are described in the adventure. Each affects the Choirheart immediately. When all three bindings are marked/released, the boss is neutralized; GM does not need to play out its HP.
+**Bindings:** Three oath plates stand beside the anchored chain windlasses. See [lore](lore.md#how-the-raised-bell-works-in-the-final-chamber) and the adventure. Restoring an oath or forcing its raised-position catch has the listed immediate effect. When all three bindings are marked/released, the bell descends and the boss is neutralized; GM does not need to play out its HP. Ordinary iron does not confer a special advantage against this creature.
 
 **Tactics:** It speaks first; it wants communion, not the deaths of useful hosts. Use the first round to telegraph a spore patch and attacks. Never conceal the location of the bindings. It targets standing creatures, not downed PCs. At half HP its voice loses all resemblance to the dead.
 

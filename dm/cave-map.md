@@ -45,7 +45,7 @@ Walking between village sites is a few minutes. Mill to quarry is 15 minutes uph
 2. C2 involves the supernatural spores and Husk encounter. The ridges provide a route through.
 3. C3 bypasses C2. The upper end is visible from the entrance junction after investigation.
 4. C4 is a safe rescue chamber and the one optional rest area.
-5. C5 contains the boss, three independent bindings and the main sluice.
+5. C5 contains the boss, the suspended original funeral bell over its fissure and stone cradle, three independent binding plates/windlasses, and the main sluice.
 6. After victory, retrace the Culvert; it is safe for the conscious survivors.
 
 ## Tactical nave — 12 × 7 squares (each square 5 ft)
@@ -84,7 +84,7 @@ Walking between village sites is a few minutes. Mill to quarry is 15 minutes uph
               entry from C4
 ```
 
-C = Choirheart's four occupied squares; N = Name (B6); B = Breath (K6); S = Silence (E2). Each plate also has its chain release in the same square. H = optional Husk (B11). Party begins at E12, F12, G12 and immediately adjacent open squares as needed. The edges of the chamber and plates are raised above the water. Every floor square is normal terrain until the source stops or pulse 4; do not create difficult terrain arbitrarily.
+C = Choirheart's four occupied squares; N = Name (B6); B = Breath (K6); S = Silence (E2). Each plate also has its hand-windlass, bedrock anchor and raised-position catch in the same square. The bell hangs mouth-down over the central C squares; its circular stone cradle surrounds the fissure below. The chains lead out to the three plates. They are overhead and do not impede floor movement. H = optional Husk (B11). Party begins at E12, F12, G12 and immediately adjacent open squares as needed. The edges of the chamber and plates are raised above the water. Every floor square is normal terrain until the source stops or pulse 4; do not create difficult terrain arbitrarily.
 
 The growth's attacks extend 20 ft from occupied space, leaving peripheral approaches available. Place spore warning circles where they can be avoided by changing position; never block all routes. The north, east and west exits are walls. The party can use the same map for all approaches.
 

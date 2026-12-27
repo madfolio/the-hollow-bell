@@ -14,11 +14,11 @@ These are story seeds, not fully statted adventures. Use the first one-shot's pa
 
 ### If the players sealed the bell
 - Sister Elin requests a formal watch at the quarry; a visiting antiquarian disputes the original ward.
-- One marked chain grows warm on the night of a full moon.
+- One marked chain grows warm on the night of a full moon. A fragment from the old famine archive names two other villages that made similar bargains.
 - Voss, if redeemed, volunteers to guard the gate and becomes a key recurring witness.
 
 ### If the players destroyed the heart
-- The abbot of the regional order learns that the group has broken an ancient covenant and sends an emissary.
+- The abbot of the regional order learns that the group ended the local node and sends an emissary who claims that the ancient famine covenant is still binding. The group can challenge that claim using the surviving bargain fragment.
 - A dormant fragment of the root is found in a century-old relic chest.
 - Let saved Greythorn be a genuine victory, not an immediate undoing of the adventure.
 

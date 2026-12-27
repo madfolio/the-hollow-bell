@@ -8,6 +8,7 @@ Black winter rain has cut off the upland village of Greythorn. For three nights 
 
 **DM only — contains spoilers.**
 - [Run the adventure](dm/adventure.md) — scene-by-scene story, clues, decisions, encounters and endings.
+- [The Long Hunger: canonical lore](dm/lore.md) — the 107-year-old famine, the bargain, the bell's construction, the binding oaths and Voss's timeline.
 - [Creatures and hazards](dm/bestiary.md) — original monsters, supernatural spore rules and scaling.
 - [Cast of characters](dm/cast.md) — NPC motives, secrets and quick stats.
 - [Discovery handouts](dm/handouts.md) — printable clues to reveal during play.
@@ -24,4 +25,4 @@ The setting uses candles, iron, hand tools, horse travel and old faiths, not ind
 
 All locations, characters, narrative, monsters and setting lore are original. Standard D&D 5e terminology is used for compatibility; the cave-specific rules are explicitly marked homebrew. No official character artwork or maps are reproduced.
 
-**Version:** 1.0 — initial adventure. Encounter difficulty is an estimate; use the scaling advice and adjust to your group's experience.
+**Version:** 1.1 — expanded history and consistent bell mechanics. Encounter difficulty is an estimate; use the scaling advice and adjust to your group's experience.

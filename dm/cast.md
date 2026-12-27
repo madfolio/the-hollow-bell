@@ -7,18 +7,18 @@ Give every NPC a recognizable mannerism, a want and a secret. All are human adul
 **Look:** grey wool habit, iron key at her belt, ink-black fingernails. **Voice:** slow, clipped, with the habit of repeating a name before answering.
 
 - Wants: rescue the missing and keep the village alive.
-- Knows: the old bell sealed a dangerous burial cavern; her predecessor's archive describes the ward.
+- Knows: the original funeral bell was lowered over a fissure in the burial cavern and the three oath chains held it in place; her predecessor's archive describes the ward. She initially knows only the sanitized famine story.
 - Secret: she cut the binding chains' maintenance funding a year ago to buy food during a poor harvest. She fears she made the disaster possible, but Voss deliberately opened the gate.
 - First line: “We cannot afford to bury anyone else. And we cannot afford to leave them unburied.”
 - If pressed: confesses, gives the verse and supplies, offers to escort Tom to safety.
 - Stats: AC 11, HP 12, speed 30; STR 10, DEX 12, CON 12, INT 13, WIS 15, CHA 12. Medicine +4, Religion +3, Insight +4, passive Perception 12. Staff +2, 1d6 bludgeoning. Not an adventuring cleric; no combat spellcasting.
 
-## Abel Voss — miller and keeper of the quarry
+## Abel Voss — miller and keeper of the quarry (age 52)
 
 **Look:** unwashed linen, bloody knuckles from breaking stones, a wedding ribbon tied to his wrist. **Voice:** desperate politeness; always refers to his late wife in the present tense.
 
 - Wants: to hear his wife Hester say his real pet name again.
-- Knows: the cave was opened, the heart is beneath the bell, the three binding plates exist.
+- Knows: the cave was opened, the heart is beneath the bell, the three binding plates and windlasses exist. He raised the original funeral bell from its cradle four days ago, after hearing Hester a week ago. See [the timeline](lore.md#abel-and-hester-voss-the-events-leading-to-tonight).
 - Secret: abducted Tom to satisfy the voice; believed the other villagers went willingly. He is infected but still capable of choosing.
 - First line: “Come inside. Don't leave the door open. It lets the loneliness in.”
 - Break point: hearing an imitation fail to match how Hester addressed him.
@@ -61,17 +61,17 @@ Dead before the adventure begins. His diary provides a safe route and his person
 
 ## Hester Voss — the dead wife
 
-She died of an ordinary winter illness before Voss opened the cavern. The Mercy copied her memories from Voss and the burial network. Any apparent Hester in the cave is an imitation. She used “Voss” as a joking pet name. The imitation calls him Abel.
+She died six months ago of an ordinary illness and was buried in the present-day chapel graveyard. The Mercy had quietly extended roots beneath the graveyard as its seal weakened; through them it absorbed fragments of Hester's memories and later learned more from Voss. Any apparent Hester in the cave is an incomplete imitation. She habitually used “Voss” as a joking pet name. The imitation calls him Abel. Her death was not caused by the Mercy, and her soul is not imprisoned in it.
 
 ## The Mercy Below / Choirheart
 
 **Look:** a pale root system shaped as though something were growing a human throat around an iron bell. **Voice:** many imperfectly synchronized voices; slight echoes syllables before the speaker says them.
 
-- Wants: all living things to merge; interprets grief as a fault to be corrected.
+- Wants: all living things to merge; interprets grief as a fault to be corrected. It believes the living descendants owe themselves to it under the bargain made 107 years ago.
 - Knows: what the absorbed dead remembered and what infected villagers have spoken; not the private thoughts of uninfected heroes.
 - Secret: this organism is one node in an older network. Destroying it ends Greythorn's crisis, not necessarily all supernatural trouble.
 - First line: “There is room. There has always been room.”
-- Bargain: promises companionship and the voices of the dead. Cannot restore the dead to life.
+- Bargain: promises companionship and the voices of the dead. Cannot restore the dead to life. Remembers the famine volunteers and thinks their promise binds everyone who came after them; the surviving text does not establish that.
 - Full stats: [Choirheart](bestiary.md#choirheart).
 
 [Back to adventure](adventure.md)
