@@ -2,7 +2,7 @@
 
 You are travellers in a land of small kingdoms, muddy lanes, walled towns, priests, herbalists and blacksmiths. Most villagers have never seen a spell cast. The year grows dark, winter approaches, and you have taken the less travelled road through an upland valley.
 
-You arrive in **Greythorn** at dusk. The frozen valley lies under heavy rain; the river has risen, and the south road is impassable until morning. A lantern still burns above a little inn, The Last Candle. Its open door promises warmth, a hot supper and beds for weary travellers. Somewhere beneath your boots, you hear a muffled bell. The innkeeper welcomes the group and asks you to take a seat.
+You arrive in **Greythorn** at dusk. The frozen valley lies under heavy rain; the river has risen, and the south road is impassable until morning. A lantern still burns above a little inn, The Wheatsheaf. Its open door promises warmth, a hot supper and beds for weary travellers. Somewhere beneath your boots, you hear a muffled bell. The innkeeper welcomes the group and asks you to take a seat.
 
 You have agreed to travel together. Decide how you know one other hero: former comrades, fellow pilgrims, family friends, or strangers who survived the same storm.
 

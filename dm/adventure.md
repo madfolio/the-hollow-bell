@@ -24,7 +24,7 @@ See [canonical lore](lore.md) for the agreed history and [the DM running guide](
 
 | Table time | Scene |
 |---|---|
-| 0:00–0:20 | The Last Candle: a meal and a hint of Mara's captivity |
+| 0:00–0:20 | The Wheatsheaf: a meal and a hint of Mara's captivity |
 | 0:20–0:55 | Village clues and graveyard fight |
 | 0:55–1:20 | The mill: Voss, Hester's letter, Tom |
 | 1:20–1:45 | Optional return to the inn: rescue Mara or press on |
@@ -61,11 +61,11 @@ Dawn is 10 in-world hours after arrival. If the Supper-Bond has not been broken 
 
 > The road turns from mud to black slate. Greythorn stands in the valley like a village carved from wet ash. Little smoke rises from the chimneys. Each door carries a little bundle of dried rowan and a strip of linen. A bell sounds somewhere far below your feet. A woman at the roadside looks up. “Tell me you heard that.”
 
-A painted sign swings over the brightest house on the lane: **The Last Candle**. The river has flooded the south road and the ferryman has vanished; the village offers the best available shelter until morning. Invite the adventurers to introduce themselves as they approach the inn. They may choose to go elsewhere, in which case run the alternative below.
+A painted sign depicting a golden sheaf of wheat swings over the brightest house on the lane: **The Wheatsheaf**. The river has flooded the south road and the ferryman has vanished; the village offers the best available shelter until morning. Invite the adventurers to introduce themselves as they approach the inn. They may choose to go elsewhere, in which case run the alternative below.
 
-### Prologue: A supper at The Last Candle (20 in-world minutes)
+### Prologue: A supper at The Wheatsheaf (20 in-world minutes)
 
-![Mara offers a steaming bowl of golden mushroom stew](images/scenes/last-candle.jpg)
+![Mara offers a steaming bowl of golden mushroom stew](images/scenes/wheatsheaf.jpg)
 
 *Scene art — show only when this location is revealed. Use the tactical map for exact positioning.*
 
@@ -99,7 +99,7 @@ This is the first hint she is a prisoner, not the full explanation. If a hero al
 >
 > A tremor passes through her fingers. “But every guest must be told the way out.”
 
-The original priest consecrated the village's hearths before sealing the quarry. The Last Candle still bears this ward: a supernatural meal offered at its hearth cannot successfully bind a guest unless the host discloses a genuine way out. The Mercy cannot withhold the riddle and retain the bond; its carving supplies the release if Mara cannot speak. The colony expects the heroes to fail or surrender in the quarry. If nobody ate, instead she says the old rhyme is the only reason the village's dead can be kept from the living, and challenges the party to see what the bell has become. Nobody is threatened with a meal's curse merely for listening.
+The original priest consecrated the village's hearths before sealing the quarry. The Wheatsheaf still bears this ward: a supernatural meal offered at its hearth cannot successfully bind a guest unless the host discloses a genuine way out. The Mercy cannot withhold the riddle and retain the bond; its carving supplies the release if Mara cannot speak. The colony expects the heroes to fail or surrender in the quarry. If nobody ate, instead she says the old rhyme is the only reason the village's dead can be kept from the living, and challenges the party to see what the bell has become. Nobody is threatened with a meal's curse merely for listening.
 
 #### The riddle of the bell
 
@@ -145,7 +145,7 @@ Essential information is free when players actually inspect the relevant locatio
 | Place | What players learn without a check | Successful check |
 |---|---|---|
 | Chapel and bell archive | Old quarry north of village; the original funeral bell was bound with three oaths. Elin produces the [warding verse](handouts.md#handout-the-warding-verse). A famine memorial shows baskets of golden mushrooms. | DC 12 Religion or History: the oaths renew the ward and must operate in their original sequence. Searching the archive uncovers the [famine record](handouts.md#handout-the-famine-record), without another check. Elin remembers Hester always addressed her husband privately as ‘Voss’. |
-| Inn, The Last Candle | Ena Pike saw Voss moving a captive towards the mill and heard Tom's voice. She knows the mill's cellar door and has seen white filaments under the inn's kitchen trapdoor. Mara's riddle remains carved at the hearth. | DC 12 Insight: Ena remembers Mara pleading for her brother before the personality change; reassurance earns an oil flask. Ena knows Hester's habit of calling Abel 'Voss'. No check is needed to find the mill. |
+| Inn, The Wheatsheaf | Ena Pike saw Voss moving a captive towards the mill and heard Tom's voice. She knows the mill's cellar door and has seen white filaments under the inn's kitchen trapdoor. Mara's riddle remains carved at the hearth. | DC 12 Insight: Ena remembers Mara pleading for her brother before the personality change; reassurance earns an oil flask. Ena knows Hester's habit of calling Abel 'Voss'. No check is needed to find the mill. |
 | Abandoned Thomas house | A trail of white dust leads to the mill. In a diary, Thomas describes hearing the dead speaking from a crack by the old quarry. | DC 13 Investigation: a sketch shows a dry bypass around the Spore Nave. Mark it on the map. |
 | Well and infirmary | The unconscious villager carries the same strange mark as a second patient. Elin notes the dust reacts to the ringing. | DC 12 Medicine or Nature: identify the supernatural infection; rinsing and covering a face with warded cloth helps. Hand out the spore rules aloud as soon as they meet the hazard. |
 
@@ -199,7 +199,7 @@ Voss has knowingly endangered others. He refuses to release Tom at first because
 
 **Tom:** Free him with an action (no check). He saw the other four captives in the quarry before Voss brought him back to the mill. He is terrified for Mara and asks the party to save her. He can go to Elin, who can meet them at the mill to keep him safe. Tom gives his distinctive carved wooden wren (a childhood token he and Mara share) and a message to carry back. He need not enter the cellar or cave himself. Ena or Elin can vouch for his safety. If the heroes learn the truth but skip Tom's rescue, Mara remains controlled and cannot be safely disconnected.
 
-### Optional rescue: The root beneath The Last Candle
+### Optional rescue: The root beneath The Wheatsheaf
 
 ![The golden filaments and anchor beneath the inn](images/scenes/cellar.jpg)
 

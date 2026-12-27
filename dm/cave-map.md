@@ -9,7 +9,7 @@
                              |
                         hillside trail
                              |
-           [Chapel]---[Village square]---[Last Candle Inn]
+           [Chapel]---[Village square]---[Wheatsheaf Inn]
                             /   \
                          [Well]  [Thomas house]
                            |
@@ -18,7 +18,7 @@
                         south road / flooded bridge
 ```
 
-The Last Candle has a main door onto the village lane, a common room with six tables, a hearth bearing the ancient inscription and a kitchen with an old root-tangled cellar. The stable stands beside the inn and Ena remains outside. The cellar contains Mara's anchor and is not an alternate entrance to the quarry. The chapel graveyard lies directly behind the chapel (north side), enclosed by a low stone wall and a gate into the village square. Walking between village sites is a few minutes. Mill to quarry is 15 minutes uphill. There is no hidden requirement to reach a particular site first.
+The Wheatsheaf has a main door onto the village lane, a common room with six tables, a hearth bearing the ancient inscription and a kitchen with an old root-tangled cellar. The stable stands beside the inn and Ena remains outside. The cellar contains Mara's anchor and is not an alternate entrance to the quarry. The chapel graveyard lies directly behind the chapel (north side), enclosed by a low stone wall and a gate into the village square. Walking between village sites is a few minutes. Mill to quarry is 15 minutes uphill. There is no hidden requirement to reach a particular site first.
 
 ## Tactical inn cellar
 

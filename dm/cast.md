@@ -43,7 +43,7 @@ Give every NPC a recognizable mannerism, a want and a secret. Most are human adu
 - If attacked: normal human injury; telegraph the difference between her and the colony. The Mercy lashes from her body or retreats. Do not kill her by default.
 - Stats: [bound host](bestiary.md#the-last-host-mara-reed) and [cellar anchor](bestiary.md#maras-cellar-anchor).
 
-## Ena Pike — stable hand at The Last Candle
+## Ena Pike — stable hand at The Wheatsheaf
 
 <img src="images/portraits/ena.jpg" width="200" alt="Portrait of Ena Pike" />
 

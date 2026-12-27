@@ -2,7 +2,7 @@
 
 *A folk-horror adventure for D&D 5e (2014 rules), for 3–6 level-3 characters, playable in a single 3½–4-hour evening.*
 
-Black winter rain has cut off the upland village of Greythorn. For three nights a bell has sounded beneath the old quarry. You reach the village as the fourth night begins, and find your only welcoming light at The Last Candle Inn.
+Black winter rain has cut off the upland village of Greythorn. For three nights a bell has sounded beneath the old quarry. You reach the village as the fourth night begins, and find your only welcoming light at The Wheatsheaf Inn.
 
 ## Start here
 
