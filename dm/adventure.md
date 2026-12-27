@@ -79,7 +79,7 @@ A painted sign depicting a golden sheaf of wheat swings over the brightest house
 
 Let the heroes introduce themselves, converse, inspect the inn and decide individually whether to eat. The meal is free and genuinely satisfying; anyone who accepts gains 3 temporary HP, but knowingly accepting a meal in-character is not the same as informed consent to assimilation. Taking a mouthful marks that character with the fictional [Supper-Bond](bestiary.md#the-supper-bond-homebrew). No save forces a meal. Refusing avoids the bond without ending the adventure.
 
-**Fair clues:** before a character commits, describe that Mara watches the spoon rather than her guest's face and that a seated patron repeats exactly the same laugh. An iron bell token hangs by the hearth under the faded hospitality law. On a closer look, the filaments in a bowl move against the steam. DC 12 Insight reveals that Mara is struggling to control her expression; DC 12 Arcana or Religion recognizes an old supernatural hospitality rite; Detect Magic reveals the meal's binding aura, not its full rules. An actual inspection yields a warning even if the roll fails. Do not announce every sinister detail before interaction; do not hide obvious danger to trap players.
+**Fair clues:** before a character commits, describe that Mara watches the spoon rather than her guest's face and that a seated patron repeats exactly the same laugh. An iron bell token hangs by the hearth under the faded hospitality law. The three oath words are visible on the [fireplace lintel](#the-riddle-of-the-bell) to anyone who looks. On a closer look, the filaments in a bowl move against the steam. DC 12 Insight reveals that Mara is struggling to control her expression; DC 12 Arcana or Religion recognizes an old supernatural hospitality rite; Detect Magic reveals the meal's binding aura, not its full rules. An actual inspection yields a warning even if the roll fails. Do not announce every sinister detail before interaction; do not hide obvious danger to trap players.
 
 After the first individual has made their choice, Mara's smile freezes for a second. Read (or perform it during an offering if everyone refused):
 
@@ -103,6 +103,10 @@ The original priest consecrated the village's hearths before sealing the quarry.
 
 #### The riddle of the bell
 
+![The Wheatsheaf's stone fireplace, its lintel carved with NAME, BREATH and SILENCE](images/scenes/wheatsheaf-hearth.jpg)
+
+*Show the fireplace illustration when the heroes first inspect the hearth. The three carved words are plainly legible, left to right: **NAME — BREATH — SILENCE**. No check is required. Do not explain how the oaths work yet. The full riddle is inscribed separately on a stone beside the hearth, so it remains discoverable even if Mara cannot speak.*
+
 Give the [riddle handout](handouts.md#handout-the-riddle-of-the-bell):
 
 > What was given you first, yet no other may claim?  
@@ -119,9 +123,9 @@ Give the [riddle handout](handouts.md#handout-the-riddle-of-the-bell):
 
 **Solution:** Name, Breath and Silence, in that order. Each word gives a practical instruction to a cooperating pair, not a password. One asserts their identity while another ratchets the Name chain; one closes the fungal air vent while another ratchets Breath; one braces the vibrating bell while another operates Silence. The bell must be lowered into its cradle with all three renewed. It ends the bond; destroying the source also ends it, at much greater cost.
 
-Do not require the players to solve everything here. Give the candidates and practical clues gradually:
-- The hearth has three etched pictures: a speaker by a winch, a cloth forced into a mouth-like vent, a brace restraining a bell. The sequence is marked clearly but the names are worn.
-- Elin knows the three ancient oath words, not the mechanical details. Voss's old drawing shows the Name/Breath windlasses. The smith Bren and the Ossuary diagram explain the brake at Silence.
+Do not require the players to solve everything here. Give the practical clues gradually:
+- The hearth's inscription supplies the three words in order. The mystery is what they mean and how two heroes must enact each oath to lower the bell.
+- Elin recognises and confirms the three ancient oath words, but does not know the mechanical details. Voss's old drawing shows the Name/Breath windlasses. The smith Bren and the Ossuary diagram explain the brake at Silence.
 - The actual mechanisms remain legible and provide an extra hint if someone makes a sensible but unsuccessful attempt. An appropriate DC 12 skill check reveals one clue when requested; failure costs neither a toll nor a mandatory obstacle. No riddle stall.
 
 **Talking to Mara:** The Mercy knows Voss has Tom and deliberately keeps Mara ignorant of his condition. She is compelled to say Voss may guide the party below. A brief genuine whisper is “Tom. Please.” Her physical tether is not obvious from upstairs; a close inspection glimpses pale threads disappearing beneath the kitchen trapdoor. She cannot safely explain it while being controlled. The stable hand Ena has seen her distress. Voss will disclose the hostage and anchor at the mill.
@@ -132,7 +136,7 @@ Do not require the players to solve everything here. Give the candidates and pra
 
 ### Outside the inn: Elin's appeal
 
-**Sister Elin Marsh**, the village priest, intercepts the party as they leave the inn (or meets them in the square if they bypass it). She offers 50 gp total from parish funds, food, shelter and whatever aid she can give if the adventurers find the missing and stop the bell. If a hero is marked, she recognizes the old vow and explains that the fourth toll threatens the village while dawn is the Supper-Bond deadline. She reveals the three oath words, not how to operate the old machinery. Her sanctuary offers safe ordinary food, but she cannot permanently break the supper curse.
+**Sister Elin Marsh**, the village priest, intercepts the party as they leave the inn (or meets them in the square if they bypass it). She offers 50 gp total from parish funds, food, shelter and whatever aid she can give if the adventurers find the missing and stop the bell. If a hero is marked, she recognizes the old vow and explains that the fourth toll threatens the village while dawn is the Supper-Bond deadline. She confirms the three oath words (or reveals them if the party missed the hearth), not how to operate the old machinery. Her sanctuary offers safe ordinary food, but she cannot permanently break the supper curse.
 
 A man crosses the village square carrying a candle upside-down. He stands still in front of the dry well, whispers “I know where you sleep,” and collapses. Examining him reveals a branching white mark beneath his tongue. He breathes, but cannot be woken. The well water smells of wet wool. Don't roll initiative here unless someone deliberately attacks.
 
@@ -149,7 +153,7 @@ Essential information is free when players actually inspect the relevant locatio
 | Abandoned Thomas house | A trail of white dust leads to the mill. In a diary, Thomas describes hearing the dead speaking from a crack by the old quarry. | DC 13 Investigation: a sketch shows a dry bypass around the Spore Nave. Mark it on the map. |
 | Well and infirmary | The unconscious villager carries the same strange mark as a second patient. Elin notes the dust reacts to the ringing. | DC 12 Medicine or Nature: identify the supernatural infection; rinsing and covering a face with warded cloth helps. Hand out the spore rules aloud as soon as they meet the hazard. |
 
-**Clue redundancy:** Elin, Ena, the tracks and Thomas's diary lead to the quarry. The riddle/hearth pictures give the practical principle; Voss's drawing, Bren, and the Ossuary diagram explain the machinery. The plates themselves provide last-resort physical hints rather than a demanded answer check. No single missed clue blocks the ritual or Mara's rescue.
+**Clue redundancy:** Elin, Ena, the tracks and Thomas's diary lead to the quarry. The hearth inscription gives the three oath words and the riddle gives the practical principle; Voss's drawing, Bren, and the Ossuary diagram explain the machinery. The plates themselves provide last-resort physical hints rather than a demanded answer check. No single missed clue blocks the ritual or Mara's rescue.
 
 **Gear at the chapel:** Elin supplies six reusable ward-cloths (see [hazard rules](bestiary.md#supernatural-spores-homebrew)), a pouch of consecrated chalk sufficient to mark three bindings, a lantern, and three separate consecrated treatment doses (see the hazard rules). A DC 12 Persuasion check or a convincing plan earns two extra healing draughts for the group.
 

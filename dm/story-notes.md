@@ -30,7 +30,7 @@
 - The adventurers arrive during a storm and meet Mara, who offers a delicious golden mushroom stew.
 - Anyone who voluntarily eats is marked with the **Supper-Bond**. Refusal avoids it; the village remains endangered.
 - Mara briefly resists the Mercy's control and attempts to warn them.
-- Because of the ancient hearth ward, the Mercy must disclose a genuine way out: the riddle of the bell.
+- Because of the ancient hearth ward, the Mercy must disclose a genuine way out: the riddle of the bell. The fireplace lintel shows the words **NAME — BREATH — SILENCE**; the party must discover how to enact them.
 - Bound heroes must break the curse before dawn. The fourth toll threatens the village but is not instant assimilation.
 
 ## Act II — The village

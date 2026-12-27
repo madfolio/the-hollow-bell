@@ -4,7 +4,7 @@ Give each piece only when it is discovered. These slips are meant to be cut apar
 
 ## Handout: the riddle of the bell
 
-*Give to the party at the inn, after they decide whether to eat; or reveal it inscribed on the hearth or an iron token if they bypass the hostess. Do not provide the answers on the same slip.*
+*Give to the party at the inn, after they decide whether to eat; or reveal it inscribed on the stone beside the hearth or on an iron token if they bypass the hostess. The [fireplace illustration](adventure.md#the-riddle-of-the-bell) shows the three oath words in order; keep the practical solution below for the DM.*
 
 > What was given you first, yet no other may claim?  
 > Give it freely while another bears the weight.
