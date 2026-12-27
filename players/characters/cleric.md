@@ -63,7 +63,7 @@ A = action · BA = bonus action · R = reaction · concentration: only one at a 
 - **Spiritual Weapon** — BA; 60 ft; 1 min, no concentration. Melee spell attack +5, hit 1d8+3 force. Later BA move 20 ft and attack.
 - **Protection from Poison** — A; touch; 1 hour. Neutralize one poison, advantage on saves against poison, resistance to poison damage.
 - **Silence** — A; 120 ft; concentration 10 min (ritual). 20-ft-radius sphere, no sound, thunder immunity inside; no verbal spells inside.
-- **Sanctuary (1st)** — undefined
+- **Sanctuary (1st)** — BA; 30 ft; 1 min. Attacker targeting warded creature must make Wis save or choose another target/lose attack; ends if warded creature attacks, casts harmful spell or deals damage.
 
 ## Equipment
 Chain mail, shield bearing a sunburst, mace, light crossbow & 20 bolts, holy symbol, vestments, prayer book, healer's kit (10 uses), 50 ft rope, 10 gp, healing draught, torch. Languages: Common, Celestial.

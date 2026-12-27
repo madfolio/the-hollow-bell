@@ -17,7 +17,8 @@ Black winter rain has cut off the upland village of Greythorn. For three nights 
 **Player-safe — share only these links with players.**
 - [Introduction and handouts](players/briefing.md)
 - [Choose a character](players/characters.md)
-- [Printable character sheets](players/sheets.html) — open the downloaded HTML file in a browser, then print; one page per adventurer.
+- [Printable character sheets (PDF)](players/character-sheets.pdf) — six A4 pages, one per adventurer.
+- [Editable HTML character sheets](players/sheets.html) — download and open locally in a browser to print.
 
 The setting uses candles, iron, hand tools, horse travel and old faiths, not industrial technology. The tone is oppressive and supernatural, with fictional spore infection, isolation and body horror. Set boundaries with the group before play; horror is adjustable without changing the core mystery.
 
