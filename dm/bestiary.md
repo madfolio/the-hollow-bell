@@ -6,7 +6,7 @@ All creatures and the spore mechanic are original homebrew compatible with 2014 
 
 The Mercy's dust is magical, not a real-world fungus. It can kill adventurers and is visible as ivory drifting particles. Explain these rules before a player commits to a hazardous route.
 
-**Exposure:** DC 13 Constitution save. On a failure take 2d6 poison damage and gain one level of the fictional *White Bloom* infection. On success take half damage and gain no infection. A character who neither breathes nor has physical contact with the dust is immune to exposure. Ward-cloths grant advantage on the save while worn over mouth and nose; they require a free interaction to put on or remove. They are consecrated fictional gear supplied at the chapel. The spores do not spread via player-to-player contact.
+**Exposure:** DC 13 Constitution save. On a failure take 2d6 poison damage and gain one level of the fictional *White Bloom* infection. On success take half damage and gain no infection. A character who neither breathes nor has physical contact with the dust is immune to exposure. Divine Health protects against ordinary disease, but does not prevent this explicitly magical curse-like infection; this is a scenario-specific rule. Ward-cloths grant advantage on the save while worn over mouth and nose; they require a free interaction to put on or remove. They are consecrated fictional gear supplied at the chapel. The spores do not spread via player-to-player contact.
 
 | Infection | Effect |
 |---|---|

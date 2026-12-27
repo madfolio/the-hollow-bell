@@ -10,6 +10,7 @@ Black winter rain has cut off the upland village of Greythorn. For three nights 
 - [Run the adventure](dm/adventure.md) — scene-by-scene story, clues, decisions, encounters and endings.
 - [Creatures and hazards](dm/bestiary.md) — original monsters, supernatural spore rules and scaling.
 - [Cast of characters](dm/cast.md) — NPC motives, secrets and quick stats.
+- [Discovery handouts](dm/handouts.md) — printable clues to reveal during play.
 - [Cave map](dm/cave-map.md) — keyed map and tactical chamber layouts.
 - [Beyond the bell](dm/extensions.md) — branching follow-up adventures and campaign record.
 

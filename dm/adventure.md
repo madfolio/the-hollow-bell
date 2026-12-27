@@ -63,14 +63,14 @@ Essential information is free when players actually inspect the relevant locatio
 
 | Place | What players learn without a check | Successful check |
 |---|---|---|
-| Chapel and bell archive | Old burial quarry north of village; the seal was an iron bell with three retaining chains. Elin produces the [warding verse](../players/briefing.md#handout-the-warding-verse). | DC 12 Religion or History: the three clauses match three iron bindings in the heart chamber; the old ward is usable by anyone. |
+| Chapel and bell archive | Old burial quarry north of village; the seal was an iron bell with three retaining chains. Elin produces the [warding verse](handouts.md#handout-the-warding-verse). | DC 12 Religion or History: the three clauses match three iron bindings in the heart chamber; the old ward is usable by anyone. |
 | Inn, The Last Candle | Mara Reed heard her missing brother Tom's voice calling from the mill race. Voss ordered a cart and lantern from the inn yesterday. | DC 12 Insight: she fears Voss, not the adventurers. She gives a spare oil flask and tells them the mill has a hidden cellar door. |
 | Abandoned Thomas house | A trail of white dust leads to the mill. In a diary, Thomas describes hearing the dead speaking from a crack by the old quarry. | DC 13 Investigation: a sketch shows a dry bypass around the Spore Nave. Mark it on the map. |
 | Well and infirmary | The unconscious villager carries the same strange mark as a second patient. Elin notes the dust reacts to the ringing. | DC 12 Medicine or Nature: identify the supernatural infection; rinsing and covering a face with warded cloth helps. Hand out the spore rules aloud as soon as they meet the hazard. |
 
 **Clue redundancy:** The route to the quarry is known by Elin, Mara, the tracks and the diary. The verse is duplicated in the Ossuary. The heart's weakness is inscribed on the iron bindings themselves. The party can complete the adventure if they miss any single clue.
 
-**Gear at the chapel:** Elin supplies six reusable ward-cloths (see [hazard rules](bestiary.md#supernatural-spores-homebrew)), a pouch of consecrated chalk sufficient to mark three bindings, and a lantern. A DC 12 Persuasion check or a convincing plan earns two extra healing draughts for the group.
+**Gear at the chapel:** Elin supplies six reusable ward-cloths (see [hazard rules](bestiary.md#supernatural-spores-homebrew)), a pouch of consecrated chalk sufficient to mark three bindings, a lantern, and three separate consecrated treatment doses (see the hazard rules). A DC 12 Persuasion check or a convincing plan earns two extra healing draughts for the group.
 
 ## II. The mill
 
