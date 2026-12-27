@@ -79,7 +79,7 @@ A painted sign depicting a golden sheaf of wheat swings over the brightest house
 
 Let the heroes introduce themselves, converse, inspect the inn and decide individually whether to eat. The meal is free and genuinely satisfying; anyone who accepts gains 3 temporary HP, but knowingly accepting a meal in-character is not the same as informed consent to assimilation. Taking a mouthful marks that character with the fictional [Supper-Bond](bestiary.md#the-supper-bond-homebrew). No save forces a meal. Refusing avoids the bond without ending the adventure.
 
-**Fair clues:** before a character commits, describe that Mara watches the spoon rather than her guest's face and that a seated patron repeats exactly the same laugh. An iron bell token hangs by the hearth under the faded hospitality law. The three oath words are visible on the [fireplace lintel](#the-riddle-of-the-bell) to anyone who looks. On a closer look, the filaments in a bowl move against the steam. DC 12 Insight reveals that Mara is struggling to control her expression; DC 12 Arcana or Religion recognizes an old supernatural hospitality rite; Detect Magic reveals the meal's binding aura, not its full rules. An actual inspection yields a warning even if the roll fails. Do not announce every sinister detail before interaction; do not hide obvious danger to trap players.
+**Fair clues:** before a character commits, describe that Mara watches the spoon rather than her guest's face and that a seated patron repeats exactly the same laugh. An iron bell token hangs by the hearth under the faded hospitality law. An old blessing is carved into the [fireplace lintel](#the-riddle-of-the-bell), with three words cut larger than the rest: NAME, BREATH, SILENCE. On a closer look, the filaments in a bowl move against the steam. DC 12 Insight reveals that Mara is struggling to control her expression; DC 12 Arcana or Religion recognizes an old supernatural hospitality rite; Detect Magic reveals the meal's binding aura, not its full rules. An actual inspection yields a warning even if the roll fails. Do not announce every sinister detail before interaction; do not hide obvious danger to trap players.
 
 After the first individual has made their choice, Mara's smile freezes for a second. Read (or perform it during an offering if everyone refused):
 
@@ -103,9 +103,15 @@ The original priest consecrated the village's hearths before sealing the quarry.
 
 #### The riddle of the bell
 
-![The Wheatsheaf's stone fireplace, its lintel carved with NAME, BREATH and SILENCE](images/scenes/wheatsheaf-hearth.jpg)
+![The Wheatsheaf's stone fireplace with the carved blessing: Keep thy NAME. Guard thy BREATH. Honour the SILENCE.](images/scenes/wheatsheaf-hearth.jpg)
 
-*Show the fireplace illustration when the heroes first inspect the hearth. The three carved words are plainly legible, left to right: **NAME — BREATH — SILENCE**. No check is required. Do not explain how the oaths work yet. The full riddle is inscribed separately on a stone beside the hearth, so it remains discoverable even if Mara cannot speak.*
+*Show the fireplace illustration when the heroes first inspect the hearth. The inscription looks like an old blessing; the three oath words are conspicuously larger and deeper than the others.*
+
+> Keep thy **NAME**.  
+> Guard thy **BREATH**.  
+> Honour the **SILENCE**.
+
+*No check is required to read it. Do not explain how the oaths work yet. The full riddle is inscribed separately on a stone beside the hearth, so it remains discoverable even if Mara cannot speak.*
 
 Give the [riddle handout](handouts.md#handout-the-riddle-of-the-bell):
 
