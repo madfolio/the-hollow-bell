@@ -4,16 +4,20 @@ Give every NPC a recognizable mannerism, a want and a secret. Most are human adu
 
 ## Sister Elin Marsh — village priest
 
+<img src="images/portraits/elin.jpg" width="200" alt="Portrait of Sister Elin Marsh" />
+
 **Look:** grey wool habit, iron key at her belt, ink-black fingernails. **Voice:** slow, clipped, with the habit of repeating a name before answering.
 
 - Wants: rescue the missing and keep the village alive.
 - Knows: the original funeral bell was lowered over a fissure in the burial cavern and the three oath chains held it in place; her predecessor's archive describes the ward. She knows the oath words and Hester's private habit of calling Abel 'Voss', not how to operate the windlasses. She initially knows only the sanitized famine story. When the Gravewalkers rise, she recognizes the dead but insists their souls have not returned and directs villagers into the chapel.
-- Secret: she cut the binding chains' maintenance funding a year ago to buy food during a poor harvest. She fears she made the disaster possible, but Voss deliberately opened the gate.
+- Secret: she cut the binding chains' maintenance funding a year ago to buy food during a poor harvest. She fears she made the disaster possible, but Voss deliberately raised the bell.
 - First line: “We cannot afford to bury anyone else. And we cannot afford to leave them unburied.”
 - If pressed: confesses, gives the verse and supplies, offers to escort Tom to safety.
 - Stats: AC 11, HP 12, speed 30; STR 10, DEX 12, CON 12, INT 13, WIS 15, CHA 12. Medicine +4, Religion +3, Insight +4, passive Perception 12. Staff +2, 1d6 bludgeoning. Not an adventuring cleric; no combat spellcasting.
 
 ## Abel Voss — miller and keeper of the quarry (age 52)
+
+<img src="images/portraits/voss.jpg" width="200" alt="Portrait of Abel Voss" />
 
 **Look:** unwashed linen, bloody knuckles from breaking stones, a wedding ribbon tied to his wrist. **Voice:** desperate politeness; always refers to his late wife in the present tense.
 
@@ -21,23 +25,27 @@ Give every NPC a recognizable mannerism, a want and a secret. Most are human adu
 - Knows: the cave was opened, the heart is beneath the bell, the three binding plates and windlasses exist. He raised the original funeral bell from its cradle four days ago, after hearing Hester a week ago. See [the timeline](lore.md#timeline).
 - Secret: knowingly delivered captives to the Mercy and holds Tom to enforce Mara's obedience; he hopes to regain Hester in bodily form. He is infected but still capable of choosing.
 - First line: “Come inside. Don't leave the door open. It lets the loneliness in.”
-- Break point: hearing an imitation fail to match how Hester addressed him.
+- Break point: incontrovertible proof (Hester's letter alongside the voice calling him Abel) makes him break down, confess and offer help without a check; he is not automatically forgiven. Lesser evidence may require a check.
 - Stats and actions: [Keeper](bestiary.md#abel-voss).
 
 ## Mara Reed — the Last Host
+
+<img src="images/portraits/mara.jpg" width="200" alt="Portrait of Mara Reed" />
 
 **Look:** the remembered body of the innkeeper, broad-shouldered and warm-eyed, her hair threaded with pale fungal blooms. Her smile goes on for half a moment too long. **Voice:** charming, intimate, hospitable; asks questions as though the answers are already part of the room.
 
 - Before the opening: Mara surrendered herself two nights ago when the Mercy promised to free her brother Tom. It broke that promise and controls her through a cellar anchor; Tom remains captive at the mill. Her mind is conscious and intermittently breaks through.
 - Wants: Mara desperately wants Tom safe. The Mercy uses her to bind travellers and lure them below.
 - Knows: the hearth-law, riddle, quarry and her tether. She cannot explain freely while Tom is threatened.
-- Secret: the hearth-law requires a real escape from the Supper-Bond. If Tom is rescued and Mara sees proof, she can withdraw her vital filaments so the heroes can destroy the anchor and save her.
+- Secret: the hearth-law requires a real escape from the Supper-Bond. If Tom is rescued and Mara sees proof, her emotional leverage breaks and she can withdraw her vital filaments. Early rescue allows her to warn the party about the catastrophic spores, fire/radiant suppression of regeneration, and guarded catches. If the heart stops while she is still tethered, she collapses unconscious, stable and recoverable after the anchor falls inert.
 - First line: “No one leaves my house hungry. There is a place for everyone.”
 - Tells: never eats her own food; the silent patrons are inert fungal forms; her expression glitches, and she briefly whispers a warning in her own voice. 
 - If attacked: normal human injury; telegraph the difference between her and the colony. The Mercy lashes from her body or retreats. Do not kill her by default.
 - Stats: [bound host](bestiary.md#the-last-host-mara-reed) and [cellar anchor](bestiary.md#maras-cellar-anchor).
 
 ## Ena Pike — stable hand at The Last Candle
+
+<img src="images/portraits/ena.jpg" width="200" alt="Portrait of Ena Pike" />
 
 **Look:** mud-stained apron, a pitch-dark lantern, one mitten missing. **Voice:** terse until someone shows kindness.
 
@@ -49,15 +57,21 @@ Give every NPC a recognizable mannerism, a want and a secret. Most are human adu
 
 ## Tom Reed — abducted carpenter
 
+<img src="images/portraits/tom.jpg" width="200" alt="Portrait of Tom Reed" />
+
 **Look:** split thumbnail, rope marks on his wrists. **Voice:** very quiet; panics when the wheel creaks.
 
 - Wants: to escape and save his sister. He gives the party a carved wooden wren and message as proof he is safe; Elin or Ena can confirm his release.
 - Knows: four captives are in the Ossuary; their voices rose together; he witnessed the captive transfers before Voss held him at the mill.
-- Secret: Voss begged Tom to call him by his wife's pet name. Tom refused, and the thing under the mill said it anyway.
+- Secret: Voss begged Tom to call him by his wife's pet name. Tom refused; the thing under the mill called him ‘Abel’ again, even though Voss wanted ‘my dear Voss’.
 - First line: “Don't answer when something says your name down there.”
 - Stats: AC 10, HP 7 (starts at 4), speed 30 once freed; STR 14, DEX 10, CON 11, INT 10, WIS 12, CHA 10. Athletics +4, carpenter's tools +4. Unarmed +4, 3 bludgeoning.
 
 ## The four in the Ossuary
+
+![Four living villagers in the Ossuary](images/scenes/ossuary.jpg)
+
+*Show this image only after the party discovers the captives; it is atmosphere rather than a literal tactical map.*
 
 Use one commoner profile for each: AC 10, HP 5 (starts at 1), speed 30 after waking; all ability scores 10, proficiency +2 if their trade is relevant. Unconscious captives are stable; they are not combatants.
 
@@ -74,14 +88,18 @@ Dead before the adventure begins. His diary provides a safe route and his person
 
 ## Hester Voss — the dead wife
 
+<img src="images/portraits/hester.jpg" width="200" alt="Portrait of Hester Voss" />
+
 She died six months ago of an ordinary illness and was buried in the present-day chapel graveyard. The Mercy had quietly extended roots beneath the graveyard as its seal weakened; through them it absorbed fragments of Hester's memories and later learned more from Voss. Any apparent Hester in the cave is an incomplete imitation. She habitually used “Voss” as a joking pet name. The imitation calls him Abel. Her death was not caused by the Mercy, and her soul is not imprisoned in it.
 
 ## The Mercy Below / Choirheart
 
+![The Choirheart beneath the raised bell](images/scenes/choirheart.jpg)
+
 **Look:** a pale fungal mycelium, thickened into root-like tendrils, shaped as though something were growing a human throat around an iron bell. **Voice:** many imperfectly synchronized voices; slight echoes syllables before the speaker says them.
 
 - Wants: all living things to merge; interprets grief as a fault to be corrected. It believes gratitude for its freely given famine food is a debt of companionship; no human agreed to that bargain.
-- Knows: what the absorbed dead remembered and what infected villagers have spoken; not the private thoughts of uninfected heroes.
+- Knows: memories of the absorbed dead and deeply connected hosts, and what people have spoken near its roots. It speaks audibly through root vibrations to the unconnected, and whispers mentally only to supper-bound/Bloom-infected characters; cannot read either's private thoughts absent deep tethering.
 - Secret: this organism is one node in an older network; the Last Host is a living captive of one of its extensions. Destroying it ends Greythorn's crisis, not necessarily all supernatural trouble.
 - First line: “There is room. There has always been room.”
 - Bargain: promises companionship and the voices of the dead. Cannot restore the dead to life. It gave nutritious golden mushrooms freely, then secretly assimilated people; it now mistakes gratitude and consumption for consent. It mixes memories and cannot resurrect souls.

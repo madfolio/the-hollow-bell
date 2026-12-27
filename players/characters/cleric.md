@@ -1,5 +1,7 @@
 # Agnes Wick — Cleric 3
 
+<img src="../images/portraits/cleric.jpg" width="220" alt="Portrait of Agnes Wick" />
+
 *Life Domain · Human · Acolyte · The last light*
 
 You tended the sick in a village whose chapel fell silent after an inexplicable winter. Greythorn's bell makes you uneasy. You believe no one should die alone.

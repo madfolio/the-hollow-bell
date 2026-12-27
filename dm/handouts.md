@@ -46,6 +46,8 @@ Give each piece only when it is discovered. These slips are meant to be cut apar
 >
 > Then three disappeared. I found them beneath the quarry, alive but speaking with one borrowed tongue. No one had promised them. The thing said our gratitude was a vow.
 >
+> I blessed the hearths of our village. Let no enchanted meal hold its guest without a true way home.
+>
 > I removed the clapper from our old bell. We swore the three oaths and lowered it across the breach. Let no child of ours mistake such mercy for kindness.
 >
 > — The priest's account, 107 years ago
@@ -80,9 +82,9 @@ Give each piece only when it is discovered. These slips are meant to be cut apar
 >
 > Tom saw me taking the others. The voice wants him held at the mill. Mara went to it willingly, believing she could buy his freedom. He is to stay until she has fed the next guests.
 >
-> The root beneath her hearth keeps her obedient. The vital filaments must be withdrawn before we cut the knot or close the bell. Tell her nothing of her brother. She must believe he is still in our hands.
+> The root beneath her hearth keeps her obedient. She can withdraw the vital filaments only if she believes Tom is safe. If the heart stops first, she will fall unconscious and the slack filaments can be cut; someone must care for her. Tell her nothing of her brother. She must believe he is still in our hands.
 >
-> First windlass: the Name plate takes the first load. Next shut the breathing vent before the second windlass moves. The last brake is linked to the bell's rim.
+> One man can wind it up; two hands must renew each oath as the weight lowers. First windlass: the Name plate takes the first load. Next shut the breathing vent before the second windlass moves. The last brake is linked to the bell's rim.
 
 ## Handout: the binding diagram
 
@@ -101,4 +103,4 @@ Give each piece only when it is discovered. These slips are meant to be cut apar
 > One stills the iron, another takes the load.
 > Only in this order shall the bell seat safely.
 >
-> Break the catches without the vows, and the breath of the deep shall escape.
+> The raised catches are behind hinged iron guards. Break the exposed catches without the vows, and the breath of the deep shall escape.

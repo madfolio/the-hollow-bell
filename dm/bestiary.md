@@ -6,7 +6,7 @@ All creatures and the spore mechanic are original homebrew compatible with 2014 
 
 The Mercy's magical hospitality pact through Mara is a separate curse from White Bloom: a willing mouthful of her fictional golden mushroom stew marks the guest. No real substance or preparation is involved in this mechanic. A guest who only touches, smells or refuses it is not marked; do not use an ability check to decide whether a character accepts the meal. A previously protected character with a specific immunity to curses is exempt at the DM's discretion; protection from poison or immunity to ordinary disease alone does not prevent the magical vow.
 
-**On accepting:** Write “Supper-Bond” beside the character's name on the DM tracker. Gain 3 temporary HP (normal non-stacking rules); no damage or condition. Describe a faint golden thread below a fingernail, and a whispered name from an empty place at the inn.
+**On accepting:** Write “Supper-Bond” beside the character's name on the DM tracker. Gain 3 temporary HP (normal non-stacking rules); no damage or condition. Describe a faint golden thread below a fingernail, and a whispered name heard inside the guest's head. The bond enables these whispers but not unrestricted access to their private memories.
 
 **Progression:** Use only the main four-toll clock. Every marked hero feels the following once at each existing pulse; never roll additional pulses or impose additional infection levels for eating.
 
@@ -21,7 +21,7 @@ The Mercy's magical hospitality pact through Mara is a separate curse from White
 
 **Treatment:** This is a magical vow, not a poison or ordinary disease. Lesser Restoration, Lay on Hands, ward-cloths and ordinary healing do not remove it. Remove Curse, if somehow available, does break the individual bond (not the village's wider danger). Detect Magic can recognize its aura. Distance from the inn or quarry alone has no effect.
 
-**Dawn:** If the source remains active, a still-bound guest is assimilated into the colony in the epilogue. They retain normal player control until then. If permanent PC loss was not agreed in advance, their body instead falls into a supernatural sleep while their mind is absorbed; possible rescue becomes a sequel. Destroying or resealing the heart before dawn immediately clears all marked heroes. Do not change the curse countdown because of failed checks, missed clues, or the optional rest.
+**Dawn:** If the source remains active, a still-bound guest is assimilated into the colony in the epilogue. They retain normal player control until then. If permanent PC loss was not agreed in advance, their body instead falls into a supernatural sleep while their mind is absorbed; possible rescue becomes a sequel. Destroying or resealing the heart before dawn immediately clears all marked heroes. No extra toll occurs just because of a failed check; a short rest still advances scheduled elapsed time normally.
 
 ## The Last Host (Mara Reed)
 
@@ -41,11 +41,11 @@ Saves Wis +4, Cha +5; Deception +5, Insight +4, passive Perception 14. Common. N
 
 AC 11 | HP 18 (3–4 PCs), 22 (5), 26 (6) | Speed 0; immune poison and psychic damage. The anchor occupies one 5-ft square. 
 
-**Protected filaments.** Before Tom is freed and Mara recognizes proof of his safety, tell the players that the anchor's pale strands retract from any damage and immediately re-knot. It cannot be destroyed by HP damage until Mara withdraws her own vital filaments. When she recognizes proof, describe the strands turning brittle; the anchor can now be destroyed normally. 
+**Protected filaments.** While the Choirheart is active and before Tom is freed and Mara recognizes proof of his safety, tell the players that the anchor's pale strands retract from any damage and immediately re-knot. It cannot be destroyed by HP damage until Mara withdraws her own vital filaments. When she recognizes proof, describe the strands turning brittle; the anchor can now be destroyed normally. 
 
 **Defensive lash.** On initiative 10, +4 to hit, reach 10 ft, 1d6+2 bludgeoning against one standing threat. One Famine Dead may defend the anchor for a healthy 5–6-person party; otherwise the anchor alone. No extra exposure save.
 
-**Severed:** At 0 HP after the condition is met, Mara becomes stable at 1 HP, conscious and no longer controlled. Elin or Ena can care for her. No attack is required against Mara herself.
+**Severed:** At 0 HP after the condition is met, Mara becomes stable at 1 HP, conscious and no longer controlled. Elin or Ena can care for her. No attack is required against Mara herself. If the Choirheart stops first, the anchor becomes inert: Mara falls unconscious and stable at 0 HP (unless already dead). One action releases the slack filaments; a healing spell or Lay on Hands restores HP and wakes her, or Elin's hour of care restores 1 HP. See [late rescue](adventure.md#late-rescue-mara-reed).
 
 ## Supernatural spores (homebrew)
 
@@ -58,11 +58,13 @@ The Mercy is a fictional supernatural sentient fungus; its White Bloom dust is m
 | 0 | Uninfected |
 | 1 | A white vein appears at the wrist; voices whisper. No mechanical penalty. |
 | 2 | Poisoned (disadvantage on attacks and ability checks). |
-| 3 | At the end of each of the infected creature's turns, take 1d6 necrotic damage until lowered below 3. Out of combat use one roll per minute. No further infection levels beyond 3. |
+| 3 | Still poisoned. Hear increasingly commanding internal voices; at the start of each turn make a DC 12 Wisdom save (see Compulsion). At the end of each turn take 1d6 necrotic damage. Out of combat resolve one interval per minute. Maximum infection level 3. |
 
-At 0 HP use normal death saves. Infection damage can cause failed death saves as usual; warn the party at level 2. Helpers can drag or carry allies clear. No automatic death or control of the character.
+At 0 HP use normal death saves. Infection damage can cause failed death saves as usual; warn the party at level 2 that level 3 adds both life-threatening damage and loss of control. Helpers can drag or carry allies clear. White Bloom never causes automatic assimilation; the Supper-Bond remains separate.
 
-**Treatment:** Lesser restoration or 5 points of Lay on Hands spent to cure this disease lowers infection by 1 (and therefore removes the Poisoned condition if infection drops below 2); if used to neutralize ordinary poison, it doesn't erase the infection itself. This is a scenario-specific interpretation. A healthy ally can spend one action and use one of the chapel's supplied chalk doses mixed with holy water to lower infection by 1 (three dedicated treatment doses provided separately from ritual chalk; each dose consumed). An infected creature receives only one chalk treatment per round. When the heart is stopped, level-3 damage ceases and one hour resting in fresh air under Elin's care removes all infection. Healing restores HP but not infection. Ordinary healing draughts do not cure it.
+**Compulsion at level 3:** A conscious character starts each turn with a DC 12 Wisdom save; only resolve one command on a failure. Track consecutive failed saves while at level 3 (successful save resets the streak). First failure: the character drops one held object of their choice (not worn gear) at their feet, or loses reactions until their next turn if no object can be dropped. Second consecutive failure: they compulsively spend up to half their movement moving toward the nearest visible fungal growth or audible source along a safe route; if no safe route exists they hesitate instead and lose reactions. Third and subsequent consecutive failures: hesitation prevents attacking or operating a binding that turn, but they retain movement and can defend themselves, retreat, rescue, heal, or seek treatment. Never force attacks on allies or movement into known dangerous terrain, lethal falls or other guaranteed harm. A successful save allows full control for that turn. If level 3 persists outside combat, resolve one save and damage interval per minute, with analogous brief safe urges. If a creature is unconscious, skip compulsion. Lower infection below 3 or stop the heart to end all compulsions immediately and reset the streak. A creature still at level 3 after the heart stops does not suffer damage or compulsion; it can recover at camp. The Mercy can speak internally to any Bloom-infected or supper-bound hero but cannot read their private thoughts.
+
+**Treatment:** Lesser restoration or 5 points of Lay on Hands spent to cure this disease lowers infection by 1 (and therefore removes the Poisoned condition if infection drops below 2); if used to neutralize ordinary poison, it doesn't erase the infection itself. This is a scenario-specific interpretation. A healthy ally can spend one action and use one of the chapel's supplied chalk doses mixed with holy water to lower infection by 1 (three dedicated treatment doses provided separately from ritual chalk; each dose consumed). An infected creature receives only one chalk treatment per round. When the heart is stopped, level-3 damage and compulsion cease and one hour resting in fresh air under Elin's care removes all infection. Healing restores HP but not infection. Ordinary healing draughts do not cure it.
 
 **GM:** Outside encounter-specific exposure events, never roll saves repeatedly merely for being in a passage. Natural airflow, cloth wards, the alternate route, and non-violent tactics all give choices. Three successive failed exposures can be lethal; if an inexperienced group is struggling, reduce DC to 12 and final infection damage to 1d4.
 
@@ -138,7 +140,7 @@ Not a major combat encounter. He is redeemable. Surrenders under half HP if offe
 
 AC 14 | HP by party size below | Speed 0 ft  
 STR 16 (+3), DEX 8 (−1), CON 16 (+3), INT 13 (+1), WIS 14 (+2), CHA 16 (+3)  
-Saves Con +5, Wis +4; darkvision 60 ft, passive Perception 12. Immune poison damage and poisoned; resistant necrotic. Common, telepathy within chamber (no mind reading).
+Saves Con +5, Wis +4; darkvision 60 ft, passive Perception 12. Immune poison damage and poisoned; resistant necrotic. Speaks Common audibly by vibrating roots and iron. Can whisper internally to supper-bound or Bloom-infected creatures; not to unconnected creatures. Cannot read their private thoughts.
 
 **Root reach.** One tendril attack (3–4 PCs), two (5–6), +5 to hit, reach 20 ft from its space, 1d6+3 bludgeoning (average 6) each. Target standing threats, never downed creatures. 
 
@@ -151,7 +153,7 @@ Use the current binding, not three separate HP pools. One completed binding per 
 - **Name:** On initiative 20, one hero (two for 5–6) who can hear within 30 ft makes a DC 12 Wisdom save (DC 13 for 5–6). Failure: 1d6 psychic damage and frightened until end of their next turn. Silence blocks the audible effect for those inside it. Once Name is bound, ongoing fear ends.
 - **Breath:** Telegraph a 10-ft-radius visible patch immediately at phase start; at initiative 20, beginning next round after the warning, resolve the patch (normal White Bloom exposure) and announce another. Never cover every path to a binding. Maximum two exposures per character in this finale, excluding the single final destruction cloud. Once during this phase, a hit with a tendril may restrain instead of damaging; an action and DC 12 Strength or Dexterity check, or destroying the root (AC 12, HP 6), frees the hero. Closing Breath releases these restraints and disperses pending patches. 
 - **Silence:** At phase start, 1/2/2/3 Famine Dead for 3/4/5/6 PCs emerge at the burial niches, share initiative 10. On the following round, if still unbound and party healthy, one additional Famine Dead may emerge; maximum one reinforcement. No new spore patches or fear. The dead fall inert when the heart is sealed or destroyed.
-- A forced catch does not count as renewal; the heart stays in its current phase. If all catches are forcibly released the bell crushes it, producing the destruction ending. Do not reset a properly renewed binding.
+- A forced catch is protected by a hinged guard (one adjacent action to open, or AC 17 HP 25 to destroy; a closed guard gives total cover). Exposed catch AC 15 HP 20. Both immune poison/psychic. A forced catch does not count as renewal; the heart stays in its current phase. If all catches are forcibly released the bell crushes it, producing the destruction ending. Do not reset a properly renewed binding.
 
 ### Encounter scaling (use actual number of PCs)
 

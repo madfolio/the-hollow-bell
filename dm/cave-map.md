@@ -80,7 +80,7 @@ D = stair from kitchen; P = entry; A = exposed anchor (E5); Z = optional Famine 
 2. C2 combines supernatural spores, a mature Husk and the skeletal Famine Dead. The ridges provide a route through.
 3. C3 bypasses C2. The upper end is visible from the entrance junction after investigation.
 4. C4 is a rescue chamber and the one optional rest area. If the group avoided C2 and has time, the optional Last of the Hungry skirmish can occur before a rest; the room is safe once the enemies are gone or contained.
-5. C5 contains the boss, the suspended original funeral bell over its fissure and stone cradle, three independent binding plates/windlasses, and the main sluice.
+5. C5 contains the boss, the suspended original funeral bell over its fissure and stone cradle, three independent binding plates/windlasses with guarded catches, and the main sluice.
 6. After sealing, retrace the Culvert; if the heart was destroyed, the escape challenge represents the cloud racing out. High ridge above the quarry is the evacuation point.
 
 ## Tactical nave — 12 × 7 squares (each square 5 ft)
@@ -119,7 +119,7 @@ D = stair from kitchen; P = entry; A = exposed anchor (E5); Z = optional Famine 
               entry from C4
 ```
 
-C = Choirheart's four occupied squares; N = Name (B6); B = Breath (K6); S = Silence (E2). Each plate also has its hand-windlass, bedrock anchor and raised-position catch in the same square. The bell hangs mouth-down over the central C squares; its circular stone cradle surrounds the fissure below. The chains lead out to the three plates. They are overhead and do not impede floor movement. Z = Famine Dead emergence points (B3, K3, B10; use nearest free niche for one optional reinforcement). Party begins at E12, F12, G12 and immediately adjacent open squares as needed. The edges of the chamber and plates are raised above the water. Every floor square is normal terrain unless the adventure explicitly describes a collapse; toll 4 affects the village, not terrain here.
+C = Choirheart's four occupied squares; N = Name (B6); B = Breath (K6); S = Silence (E2). Each plate also has its hand-windlass, bedrock anchor and raised-position catch in the same square. The catch is behind a hinged iron guard (adjacent action to open or attack AC 17 HP 25; closed guard gives total cover); the ratchet handle remains accessible. The bell hangs mouth-down over the central C squares; its circular stone cradle surrounds the fissure below. The chains lead out to the three plates. They are overhead and do not impede floor movement. Z = Famine Dead emergence points (B3, K3, B10; use nearest free niche for one optional reinforcement). Party begins at E12, F12, G12 and immediately adjacent open squares as needed. The edges of the chamber and plates are raised above the water. Every floor square is normal terrain unless the adventure explicitly describes a collapse; toll 4 affects the village, not terrain here.
 
 The growth's attacks extend 20 ft from occupied space, leaving peripheral approaches available. Place spore warning circles where they can be avoided by changing position; never block all routes. The north, east and west exits are walls. The party can use the same map for all approaches.
 

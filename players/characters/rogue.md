@@ -1,5 +1,7 @@
 # Nell Rook — Rogue 3
 
+<img src="../images/portraits/rogue.jpg" width="220" alt="Portrait of Nell Rook" />
+
 *Thief · Human · Criminal · The unseen hand*
 
 You made a living finding what other people hid. Your last employer paid you in a coin cut from an ancient bell. You came to Greythorn seeking its maker.

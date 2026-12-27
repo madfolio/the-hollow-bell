@@ -1,5 +1,7 @@
 # Bram Fen — Ranger 3
 
+<img src="../images/portraits/ranger.jpg" width="220" alt="Portrait of Bram Fen" />
+
 *Hunter · Human · Outlander · The pathfinder*
 
 Your kin once drove sheep along the ridge above Greythorn. The animals would never cross the old quarry. A cousin sent you a frightened letter, then nothing.

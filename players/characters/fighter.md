@@ -1,5 +1,7 @@
 # Rowan Blackwood — Fighter 3
 
+<img src="../images/portraits/fighter.jpg" width="220" alt="Portrait of Rowan Blackwood" />
+
 *Battle Master · Human · Soldier · The scarred shield*
 
 Once a foot soldier in the border wars, you walked away from a lord who abandoned his wounded. You have seen ordinary cruelty; you want to know what is worse.

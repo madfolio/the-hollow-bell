@@ -1,4 +1,4 @@
-# DM running guide — The Hollow Bell 1.4
+# DM running guide — The Hollow Bell 1.5
 
 Keep this beside the [adventure](adventure.md). Full [lore](lore.md), [hazards and stats](bestiary.md), [handouts](handouts.md), [maps](cave-map.md).
 
@@ -23,9 +23,9 @@ Direct nave arrival ~115 min (one toll); rescue plus nave ~145 min (two tolls). 
 
 Elapsed minutes _____   Tolls already rung: 1 □  2 □  3 □  4 □
 
-Scheduled at 60 / 120 / 180 / 240 minutes; in C5 force the next unspent toll at the end of rounds 2, 4, 6, etc. Never ring a spent toll again. Fourth = lower village contaminated, not automatic defeat. Dawn = 600 min; still-bound heroes assimilated (or sleep if agreed). 
+Scheduled at 60 / 120 / 180 / 240 minutes; in C5 force the next unspent toll at the end of rounds 2, 4, 6, etc. Never ring a spent toll again. Count finale rounds cumulatively across exit/re-entry. Same clock for all party sizes. Fourth = lower village contaminated, not automatic defeat. Dawn = 600 min; still-bound heroes assimilated (or sleep if agreed). 
 
-| Hero | Supper-Bond | Bloom 0–3 | Nave exposures (max 2) | Finale exposures (max 2) |
+| Hero | Supper-Bond | Bloom 0–3 / compulsion streak | Nave exposures (max 2) | Finale exposures (max 2) |
 |---|---|---|---|---|
 | | □ | | | |
 | | □ | | | |
@@ -34,11 +34,11 @@ Scheduled at 60 / 120 / 180 / 240 minutes; in C5 force the next unspent toll at 
 | | □ | | | |
 | | □ | | | |
 
-Tom free □  Proof delivered □  Anchor destroyed □  Mara safe □  
-Voss redeemed □  Four captives evacuated □  Thomas confirmed dead □  
+Tom free □  Proof delivered □  Early anchor destroyed □  Mara safe □  Late rescue needed □  
+Voss redeemed □  Captives evacuated (0–4) _____  Thomas confirmed dead □  
 Ward cloths _____  Treatment doses _____  Chalk for 3 oaths □
 
-Supper: voluntary bite, 3 temp HP, bond separate from Bloom. Toll 4: bound hero Wis DC12 once, advantage if Name renewed; restrained on fail, repeat end of turns or adjacent ally action to free. Bond clears on seal/destruction, not simply answering the riddle. White Bloom exposure: Con DC13 (ward cloth advantage); fail 2d6 poison +1 Bloom, success half and no Bloom. 2 = poisoned, 3 = 1d6 necrotic each turn/minute; 1 chalk dose, Lesser Restoration or 5 Lay on Hands points lowers by one. Warn before lethal exposure. On source stopped prior level-3 damage ceases; residual infection treated at camp.
+Supper: voluntary bite, 3 temp HP, bond separate from Bloom. Toll 4: bound hero Wis DC12 once, advantage if Name renewed; restrained on fail, repeat end of turns or adjacent ally action to free. Bond clears on seal/destruction, not simply answering the riddle. White Bloom exposure: Con DC13 (ward cloth advantage); fail 2d6 poison +1 Bloom, success half and no Bloom. 2 = poisoned, 3 = still poisoned plus 1d6 necrotic end of each turn/minute and DC12 Wis at start: first consecutive failure drop held item (or no reactions), second move half speed toward growth on safe path (or no reactions), third+ hesitate (no attack or binding, may defend/heal/rescue). Success resets streak; no attacks on allies. 1 chalk dose, Lesser Restoration or 5 Lay on Hands points lowers by one. Warn before lethal exposure. On source stopped prior level-3 damage and compulsion cease; residual infection treated at camp.
 
 ## Fights at a glance
 
@@ -57,8 +57,8 @@ Heart AC14, +5 1d6+3 reach20, regen suppressed by fire/radiant. Mark one phase p
 - □ Name B6: assert own name & chalked oath, partner turns windlass. Init20 fear/psychic DC12 (13 for 5–6).
 - □ Breath K6: shut vent, partner turns windlass. Telegraph spores, init20 next round resolves; one restraining tendril.
 - □ Silence E2: hold brake (or actual Silence spell), partner turns windlass. Famine Dead wave at phase start; optional single reinforcement.
-- End every second round, force next unspent toll. Successful 3 oaths = seal. Forced catches AC15 HP20 each; destroying all three or killing heart = destruction, not seal. Damaged catch can be repaired with adjacent action using emergency pin.
+- End every second round, force next unspent toll. Successful 3 oaths = seal. Forced catches protected by guards (adjacent action to open or AC17 HP25 guard); exposed catches AC15 HP20 each; destroying all three or killing heart = destruction, not seal. Damaged catch can be repaired with adjacent action using emergency pin.
 
 ## Endings
 
-Seal before 4: village saved; local node dormant. Seal after 4: evacuate low quarter. Destroy at any toll: node permanently dead, catastrophic cloud, one final exposure and group escape DC12, valley evacuation. Mara only survives if first disconnected. Rescue Tom and the four captives independently. Unbroken supper bond at dawn = agreed assimilation/sleep. Advance to level 4 only if continuing; record [campaign hooks](extensions.md).
+Seal before 4: village saved; local node dormant. Seal after 4: evacuate low quarter. Destroy at any toll: node permanently dead, catastrophic cloud, one final exposure and group escape DC12, valley evacuation. Mara free if early rescue, otherwise unconscious stable at 0 HP; return to release inert strands with one action and heal or let Elin treat (one hour). Never automatic death. Dain guides awakened captives only; wake or carry others; rescue Tom independently. Unbroken supper bond at dawn = agreed assimilation/sleep. Advance to level 4 only if continuing; record [campaign hooks](extensions.md).

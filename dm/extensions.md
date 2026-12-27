@@ -29,7 +29,7 @@ These are story seeds, not fully statted adventures. Use the first one-shot's pa
 
 ### If a supper-bound hero was assimilated
 - If the group agreed to the supernatural-sleep outcome, the Iron Vigil knows of another bell whose ward may help retrieve a mind from the network. The sleeping hero can become the focus of a voluntary rescue adventure; agree whether the player plays a temporary hero or a replacement character.
-- If Mara remains linked after an unsuccessful session, the party can return to free Tom and sever the anchor while the heart is active. If she was rescued, she can become an ally with fragmented memories of the network. If she died, honor that loss; do not resurrect her as a living innkeeper.
+- If Mara remains linked after an unsuccessful session, the party can return to free Tom and sever the anchor while the heart is active. If the heart stopped first, Mara is alive but unconscious and needs release and care; late rescue can be a short epilogue or a sequel. If she recovers, she can become an ally with fragmented memories of the network. If she was actually killed in play, honor that loss; the source stopping does not resurrect her.
 
 ### Recurring factions
 - **The Iron Vigil:** an order of bell founders and watchmen. Some sincerely protect people; others conceal the truth.

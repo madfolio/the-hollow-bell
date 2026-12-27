@@ -1,5 +1,7 @@
 # Sir Idren Thorn — Paladin 3
 
+<img src="../images/portraits/paladin.jpg" width="220" alt="Portrait of Sir Idren Thorn" />
+
 *Oath of Devotion · Human · Noble · The oath in the dark*
 
 Your family's land lies just beyond the valley. You carry a rusted token from an ancestor who swore to protect these hills. You have no idea why the token bears a bell.

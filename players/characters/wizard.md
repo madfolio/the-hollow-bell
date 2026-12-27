@@ -1,5 +1,7 @@
 # Merrin Ash — Wizard 3
 
+<img src="../images/portraits/wizard.jpg" width="220" alt="Portrait of Merrin Ash" />
+
 *School of Evocation · Human · Sage · The forbidden scholar*
 
 You translated a fragment of a manuscript that referred to voices sealed beneath the hills. Your tutor told you to burn it. Instead you kept a copy.
