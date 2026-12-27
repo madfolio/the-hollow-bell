@@ -4,6 +4,8 @@
 
 Black winter rain has cut off the upland village of Greythorn. For three nights a bell has sounded beneath the old quarry. You reach the village as the fourth night begins, and find your only welcoming light at The Wheatsheaf Inn.
 
+[Visit the spoiler-free adventure website](https://madfolio.github.io/the-hollow-bell/)
+
 ## Start here
 
 **DM only — contains spoilers.**
@@ -19,7 +21,7 @@ Black winter rain has cut off the upland village of Greythorn. For three nights 
 - [Cave map](dm/cave-map.md) — keyed map and tactical chamber layouts.
 - [Beyond the bell](dm/extensions.md) — branching follow-up adventures and campaign record.
 
-**Player-safe — distribute the player files rather than the private repository links unless players already have access; do not share the DM files.**
+**Player-safe — share the adventure website or individual player files. The repository is intended for public access, so DM spoilers are not access-restricted. Players should avoid the DM files.**
 - [Player introduction](players/briefing.md)
 - [Choose a character](players/characters.md) — six portraits and individual illustrated character sheets.
 - [Printable character sheets (PDF)](players/character-sheets.pdf) — six A4 pages, one per adventurer.
