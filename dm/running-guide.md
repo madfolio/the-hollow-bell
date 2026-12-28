@@ -21,11 +21,21 @@ Keep the [at-table reference](at-table.md) open or [print the two-sided A4 PDF](
 
 ## Story checkpoints
 
-Ask yourself, not the party: have they heard these facts in play? A missed checkpoint means volunteer one short line in the next relevant scene; never charge game time, require a roll or wait for the perfect question. The players still own the conclusions and choices.
+Ask yourself, not the party: have they heard these facts in play? **If they miss a clue or misunderstand it, have a knowledgeable character spell it out.** Use a direct sentence in the next relevant scene, not another cryptic hint. No roll, extra time or player question is needed. If that NPC is absent, invite a PC who already knows the clue to explain; if nobody knows, state the meaning of an available record or mechanism in narration. Do not control a PC or invent NPC knowledge. If the players are stuck on the riddle, give the actual action needed at the current station (and the full instructions if still stuck). They still choose what to do.
+
+Quick dialogue:
+- Ena: “Six are missing. Everyone else is frightened to come out.”
+- Elin: “The mushrooms saved us from famine, then took our people. The bell was built into a seal to imprison the thing that fed us.”
+- Tom: “Voss held me. Mara surrendered to save me. We have to help her.”
+- Dain: “Thomas is dead. That voice is only a copy.”
+- Bren: “Hold the iron brake steady while someone else turns the windlass.”
+- Mercy: “I fed your ancestors and took them into myself. The priest imprisoned me beneath the bell.” 
+
+[More dialogue and fallback guidance](adventure.md#deliver-the-history-even-if-the-party-asks-no-questions).
 
 - □ **Empty village (arrival / inn):** six locals missing in three days; everyone else is hiding. Ena pleads for Tom.
 - □ **Old famine (village / mill):** 107 years ago, miraculous golden mushrooms fed the starving; diners disappeared; the priest sealed the source using the old bell. Elin tells them or the keeper's open account illustrates it.
-- □ **Present crisis (mill):** Tom volunteers Voss's captive transfers and Mara's surrender. Bell raised four nights ago (annotated keeper's drawing). Betrayal and Hester's deception still require evidence.
+- □ **Present crisis (mill):** Tom volunteers Voss's captive transfers and Mara's surrender. Bell raised four days ago (annotated keeper's drawing). Betrayal and Hester's deception still require evidence.
 - □ **True threat (Ossuary / C5):** fungus claims saving people means joining them; it imitates the dead, not resurrects them. Choirheart is the local source. The bell is a seal. If history is still missing, use the short Mercy speech in [C5](adventure.md#c5-the-heart-chamber--a-three-phase-siege).
 
 See [the first live playtest](playtest-2026-12-28.md). Use the story cues alongside the printed quick reference; no need to repeat information already delivered.
