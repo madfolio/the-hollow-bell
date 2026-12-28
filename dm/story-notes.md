@@ -2,6 +2,16 @@
 
 **Spoilers throughout.** Read this before running the session or use it to reorient yourself mid-game. This is the likely story, not a required route: the heroes can refuse the stew, bypass encounters, change the order of investigations, delay rescues or choose a different ending. The [full adventure](adventure.md), [canonical lore](lore.md) and [running guide](running-guide.md) take precedence for precise rules and timing.
 
+## Essential story beats — not optional questions
+
+In the first [live playtest](playtest-2026-12-28.md), the heroes followed the immediate danger and rescued Tom rather than asking about the deserted village. Let the clues come to them naturally; do not make the history depend on investigative questions.
+
+- **Arrival:** deserted streets, hurriedly barred shutters, six locals missing in three days. Ena tells them the others are hiding.
+- **Before the mill:** Elin volunteers the 107-year-old famine, miraculous mushrooms and the disappearances, and explains the old bell was a seal. If skipped, the mill's open keeper's account delivers the same history.
+- **Tom's rescue:** Tom volunteers the captive transfers and Mara's surrender; the keeper's annotated drawing dates the raised bell to four nights ago. Let the party establish Voss's culpability from evidence.
+- **Quarry:** the old relief and living captives reveal the price the Mercy attached to its gift; the Choirheart is the local fungal centre. Where earlier scenes were bypassed, its own brief speech explains its false mercy, the priest's seal and the stolen voices.
+- **Finale:** the heroes choose the bindings or dangerous destruction. Confirm they understand what they are stopping and why without giving away every answer or demanding dialogue.
+
 ## Backstory: 107 years ago
 
 - Greythorn suffers a devastating famine after three successive failed harvests.
