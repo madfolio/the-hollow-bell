@@ -19,6 +19,17 @@ Keep the [at-table reference](at-table.md) open or [print the two-sided A4 PDF](
 
 **Four-hour core:** aim for one substantial pre-finale combat (graveyard or nave); give a quick or non-combat resolution to the other where needed, without invalidating players' choices. Reserve 60–75 minutes for C5 with six/new players. At 2:25, condense travel, supply necessary clues at next discovery and skip optional combat. Extended evening: add full village investigation, both battles, full cellar fight, optional Ossuary skirmish and longer epilogue. No obligatory scene order; never remove Tom/Mara choices or skip binding phases. Direct nave arrival ~115 min (one toll); early rescue + nave ~145 (two); safe Culvert adds 10; short rest +60. Tell players the costs.
 
+## Story checkpoints
+
+Ask yourself, not the party: have they heard these facts in play? A missed checkpoint means volunteer one short line in the next relevant scene; never charge game time, require a roll or wait for the perfect question. The players still own the conclusions and choices.
+
+- □ **Empty village (arrival / inn):** six locals missing in three days; everyone else is hiding. Ena pleads for Tom.
+- □ **Old famine (village / mill):** 107 years ago, miraculous golden mushrooms fed the starving; diners disappeared; the priest sealed the source using the old bell. Elin tells them or the keeper's open account illustrates it.
+- □ **Present crisis (mill):** Tom volunteers Voss's captive transfers and Mara's surrender. Bell raised four nights ago (annotated keeper's drawing). Betrayal and Hester's deception still require evidence.
+- □ **True threat (Ossuary / C5):** fungus claims saving people means joining them; it imitates the dead, not resurrects them. Choirheart is the local source. The bell is a seal. If history is still missing, use the short Mercy speech in [C5](adventure.md#c5-the-heart-chamber--a-three-phase-siege).
+
+See [the first live playtest](playtest-2026-12-28.md). Use the story cues alongside the printed quick reference; no need to repeat information already delivered.
+
 ## Tracker
 
 Elapsed minutes _____   Tolls already rung: 1 □ 2 □ 3 □ 4 □
