@@ -4,11 +4,11 @@
 
 ## Essential story beats — not optional questions
 
-In the first [live playtest](playtest-2026-12-28.md), the heroes followed the immediate danger and rescued Tom rather than asking about the deserted village. Let the clues come to them naturally; do not make the history depend on investigative questions.
+In the first [live playtest](playtest-2026-12-28.md), the heroes followed the immediate danger and rescued Tom rather than asking about the deserted village. Let the clues come to them naturally; do not make the history depend on investigative questions. **If players miss or misinterpret an essential clue, have a character who knows the relevant fact spell it out in plain language.** If no suitable NPC is present, invite a knowledgeable PC to share it or explicitly explain an existing document or mechanism. Do this without rolls or extra time. Let them attempt the riddle first, but explain the practical action or full solution if they are stuck; the choice of resolution is still theirs. See [ready-to-read dialogue](adventure.md#deliver-the-history-even-if-the-party-asks-no-questions).
 
 - **Arrival:** deserted streets, hurriedly barred shutters, six locals missing in three days. Ena tells them the others are hiding.
 - **Before the mill:** Elin volunteers the 107-year-old famine, miraculous mushrooms and the disappearances, and explains the old bell was a seal. If skipped, the mill's open keeper's account delivers the same history.
-- **Tom's rescue:** Tom volunteers the captive transfers and Mara's surrender; the keeper's annotated drawing dates the raised bell to four nights ago. Let the party establish Voss's culpability from evidence.
+- **Tom's rescue:** Tom volunteers the captive transfers and Mara's surrender; the keeper's annotated drawing dates the raised bell to four days ago. Let the party establish Voss's culpability from evidence.
 - **Quarry:** the old relief and living captives reveal the price the Mercy attached to its gift; the Choirheart is the local fungal centre. Where earlier scenes were bypassed, its own brief speech explains its false mercy, the priest's seal and the stolen voices.
 - **Finale:** the heroes choose the bindings or dangerous destruction. Confirm they understand what they are stopping and why without giving away every answer or demanding dialogue.
 
